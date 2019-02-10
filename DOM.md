@@ -64,3 +64,29 @@ btn[2].addEventListener('click', function(){
     alert('Вы опять нажали 3-юю кнопку'); 
 }); 
 ```
+```javascript
+
+var btn = document.querySelectorAll('button')
+    link = document.querySelector('a'); 
+
+btn[0].addEventListener('click', function(event){
+    console.log('Произошло событие '+ event.type + ' по объекту ' + event.target);
+}); 
+
+btn[1].addEventListener('click', function(e){
+    var target = e.target; //Получили элемент с которым произошло событие
+    target.style.display = "none"; //Назначили ему стили
+    console.log('Произошло событие ' + e.type);
+}); 
+
+link.addEventListener('click', function(event){
+    event.preventDefault();
+    console.log('Произошло событие '+ event.type + 'по объекту ' + event.target);
+}); 
+
+btn.forEach(function(item){
+    item.addEventListener('mouseleave', function(event){
+        console.log('Вышли'); 
+    });
+}); 
+```
