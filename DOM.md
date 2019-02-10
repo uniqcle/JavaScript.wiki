@@ -1,4 +1,4 @@
-Работа с элементами на странице
+#### Работа с элементами на странице
 ```javascript
 window.onload = function() {
     
@@ -39,4 +39,28 @@ document.body.removeChild(circle[2]); //Удалить дочерний
 document.body.replaceChild(btn[2], circle[1]); //btn[2] - что ставим, circle[1] - куда ставим
 
 }
+```
+#### События
+```javascript
+var btn = document.getElementsByTagName('button'); 
+
+btn[0].onclick = function(){
+    alert('Вы опять нажали первую кнопку');
+}
+//В этом случае новая ф-ия затирает старую
+btn[0].onclick = function(){
+    alert('Вы опять нажали первую кнопку');
+}
+//Не затирает ф-ию, а идет одна за другой
+btn[1].addEventListener('click', function(){
+    alert('Вы нажали вторую кнопку');  
+    alert('Вы опять нажали первую кнопку'); //В этом случае ф-ия идет одна за другой
+}); 
+//или так
+btn[2].addEventListener('click', function(){
+    alert('Вы нажали 3-юю кнопку'); 
+}); 
+btn[2].addEventListener('click', function(){
+    alert('Вы опять нажали 3-юю кнопку'); 
+}); 
 ```
