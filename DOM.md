@@ -1,13 +1,15 @@
 Получение данных со страницы
 ```javascript
-var box    = document.getElementById('box'), 
-    btn    = document.getElementsByTagName('circle'), 
-    circle = document.getElementsByClassName('heart'),
-    heart  = document.querySelectorAll('#heart'),
-    heart  = document.querySelectorAll('.heart');
+window.onload = function() {
 
-console.log(box);
-console.log(btn[0]);
-console.log(heart[1])
+var box    = document.getElementById('box'), 
+    btn    = document.getElementsByTagName('button'), 
+    circle = document.getElementsByClassName('cicle'), 
+    heart  = document.querySelectorAll('.heart'), 
+    heart1  = document.querySelector('.heart');
+
+console.log(heart1)
+
+}
 ```
 Работа с элементами на странице
