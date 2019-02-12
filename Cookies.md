@@ -1,3 +1,4 @@
+```javascript
 $(document).ready(function(){
 
 	let the_cookie5 = $.cookie('the_cookie5');   
@@ -33,3 +34,4 @@ if ( the_cookie5 != 'test1')  {
 
 
 });
+```
