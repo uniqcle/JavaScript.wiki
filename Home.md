@@ -2,7 +2,7 @@ Welcome to JavaScript wiki!
 
 * Basic
   - [Variables](https://github.com/uniqcle/JavaScript/wiki/Variables)
-  - [Arrays]()
+  - [Arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays)
   - [Functions]()
   - [Objects]()
 * Dom
