@@ -69,3 +69,21 @@ delete hotel.name;
 hotel.name = '';
 ``` 
 **Создание нескольких объектов**
+
+Функция в качестве шаблона для создания объектов
+```js
+function Hotel(hotel, rooms, booked){
+	this.name = hotel;
+	this.rooms = rooms; 
+	this.booked = booked; 
+
+	this.checkAvailable = function(){
+		return this.rooms - this.booked; 
+	}
+}
+```
+Создание экземпляра объекта с помощью функции конструктора
+```js
+var quayHotel = Hotel('Тула', 50, 20);
+var parkHotel = Hotel('Пляж', 45, 15);  
+```
