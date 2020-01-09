@@ -24,4 +24,20 @@ var hotelName = hotel['name'];
 ```
 ### Создание объектов при помощи литеральной нотации
 ```js
+// Создаем объект
+var hotel = {
+  name : 'Тула',
+  rooms : 40,
+  booked : 25,
+  checkAvailability : function() {
+    return this.rooms - this.booked; // Указываем слово "this", так как внутри функции
+	}
+};
+
+// Обновляем HTML
+var elName = document.getElementById('hotelName'); // Получаем элемент
+elName.textContent = hotel.name;                   // Обновляем HTML со свойством объекта
+
+var elRooms = document.getElementById('rooms');    // Получаем элемент
+elRooms.textContent = hotel.checkAvailability();   // Обновляем HTML со свойством объект
 ```
