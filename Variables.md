@@ -43,3 +43,4 @@ var elNote = document.getElementById('note');
 // Заменяем содержимое этого элемента.
 elNote.textContent = message;
 ```
+### Использование кавычек внутри строки
