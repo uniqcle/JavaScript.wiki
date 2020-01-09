@@ -115,3 +115,4 @@ var details2 = parkHotel.name + ', свободно номеров: ';
 var elHotel2 = document.getElementById('hotel2');
 elHotel2.textContent = details2;
 ```
+### Добавление и удаление свойств
