@@ -18,5 +18,5 @@
 * jQuery
 * Ajax & JSON
 * API Interfaces
-* Frameworks
+* Libs & Frameworks
   - [jQuery](https://github.com/uniqcle/jQuery/wiki)
