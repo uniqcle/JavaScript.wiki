@@ -34,6 +34,11 @@ delete hotel.name;
 
 //Очистка свойств
 hotel.name = '';
+
+//Добавление метода
+hotel.checkAvailable = function(){
+   return this.rooms-this.booked;
+};
 ``` 
 #### Пример создание объектов при помощи литеральной нотации
 ```js
