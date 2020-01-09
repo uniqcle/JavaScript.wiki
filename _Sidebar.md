@@ -1,5 +1,5 @@
 * Basic
-  - [Variables]()
+  - [Variables](https://github.com/uniqcle/JavaScript/wiki/Variables)
   - [Arrays]()
   - [Functions]()
   - [Objects]()
