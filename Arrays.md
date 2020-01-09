@@ -36,7 +36,7 @@ el.textContent = colors[0];
 el.innerHTML = colors[0];
 */
 ```
-
+### Методы работы с массивами
 ```javascript
 //length - кол-во элементов в массиве
 var myArray = [34, 23, 54, 99]; 
