@@ -89,4 +89,30 @@ var parkHotel = Hotel('Пляж', 45, 15);
 ```
 #### Пример создания объектов и доступ к ним при помощи нотации конструктора
 ```js
+// Создаем шаблон для объектов отелей
+function Hotel(name, rooms, booked) {
+  this.name = name;
+  this.rooms = rooms;
+  this.booked = booked;
+  this.checkAvailability = function() {
+    return this.rooms - this.booked;
+  };
+}
+
+
+// Создаем два объекта отелей
+var quayHotel = new Hotel('Тула', 40, 25);
+var parkHotel = new Hotel('Пляж', 120, 77);
+
+
+// Обновляем HTML-контент страницы
+var details1 = quayHotel.name + ', свободно номеров: ';
+    details1 += quayHotel.checkAvailability();
+var elHotel1 = document.getElementById('hotel1');
+elHotel1.textContent = details1;
+
+var details2 = parkHotel.name + ', свободно номеров: ';
+    details2 += parkHotel.checkAvailability();
+var elHotel2 = document.getElementById('hotel2');
+elHotel2.textContent = details2;
 ```
