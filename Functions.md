@@ -27,6 +27,7 @@ var volumeOne = getSize(3, 2, 1)[1];
 ```
 ### Функция выражение. Именованная
 ```js
-fsda
+function get(){
+}
 //sdf
 ```
