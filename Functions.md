@@ -25,9 +25,19 @@ function getSize(width, height, depth){
 var areaOne = getSize(3, 2, 5)[0]; 
 var volumeOne = getSize(3, 2, 1)[1];
 ```
-### Функция выражение. Именованная
+### Функция-выражение. Именованная.
 ```js
-function get(){
+function getSize(width, height){
+	return width * height; 
 }
-//sdf
+
+var size = getSize(2, 3); 
+```
+### Функция-выражение. Анонимная.
+```js
+var size = function(width, height){
+	return width*height; 
+}
+
+var area = size(3, 3); 
 ```
