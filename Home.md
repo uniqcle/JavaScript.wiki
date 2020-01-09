@@ -1,1 +1,1 @@
-sdffds
+Welcome to JavaScript wiki!
