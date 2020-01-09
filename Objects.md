@@ -41,3 +41,28 @@ elName.textContent = hotel.name;                   // Обновляем HTML с
 var elRooms = document.getElementById('rooms');    // Получаем элемент
 elRooms.textContent = hotel.checkAvailability();   // Обновляем HTML со свойством объект
 ```
+### Создание объекта. Нотация конструктора
+```js
+var hotel = new Object(); 
+
+hotel.name = 'Пляж'; 
+hotel.rooms = 70; 
+hotel.booked = 12; 
+
+hotel.checkAvailable = function(){
+	return this.rooms-this.booked; 
+}; 
+```
+> Такой синтаксис можно использовать для добавления свойств и методов к любому созданному вами объекту. 
+```js
+//Обновление
+hotel.name = 'Наутилус';
+// или
+hotel['name'] = 'Пляж';
+
+//Удаление свойств
+delete hotel.name; 
+
+//Очистка свойств
+hotel.name = '';
+``` 
