@@ -4,5 +4,5 @@ Welcome to JavaScript wiki!
   - [Variables](https://github.com/uniqcle/JavaScript/wiki/Variables)
   - [Arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays)
   - [Functions]()
-  - [Objects]()
+  - [Objects](https://github.com/uniqcle/JavaScript/wiki/Objects)
 * Dom
