@@ -7,7 +7,7 @@
 * **Objects**
   - [Create,Update,Delete](https://github.com/uniqcle/JavaScript/wiki/Create,Update,Delete-Properties-and-Methods)
   - [Keyword **this**](https://github.com/uniqcle/JavaScript/wiki/Keyword-this-in-Object)
-  - Window
+  - [Window](https://github.com/uniqcle/JavaScript/wiki/Window-Object)
   - Document
   - String
   - Number
