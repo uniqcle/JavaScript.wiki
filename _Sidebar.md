@@ -10,7 +10,7 @@
 * **BOM Objects**
   - [Window](https://github.com/uniqcle/JavaScript/wiki/Window-Object)
   - [Document](https://github.com/uniqcle/JavaScript/wiki/Document-Object)
-  - History
+  - [History](https://github.com/uniqcle/JavaScript/wiki/History-Object)
   - Location
   - Navigator
   - Screen
