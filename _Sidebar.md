@@ -9,7 +9,7 @@
   - [Keyword **this**](https://github.com/uniqcle/JavaScript/wiki/Keyword-this-in-Object)
 * **BOM Objects**
   - [Window](https://github.com/uniqcle/JavaScript/wiki/Window-Object)
-  - Document
+  - [Document](https://github.com/uniqcle/JavaScript/wiki/Document-Object)
   - History
   - Location
   - Navigator
