@@ -16,7 +16,7 @@
   - [Navigator](https://github.com/uniqcle/JavaScript/wiki/Navigator-Object)
   - [Screen](https://github.com/uniqcle/JavaScript/wiki/Screen-Object)
 * **JS Objects**
-  - String
+  - [String](https://github.com/uniqcle/JavaScript/wiki/String-Object)
   - Number
   - Math
   - Date
