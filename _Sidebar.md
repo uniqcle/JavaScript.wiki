@@ -11,7 +11,7 @@
   - [Window](https://github.com/uniqcle/JavaScript/wiki/Window-Object)
   - [Document](https://github.com/uniqcle/JavaScript/wiki/Document-Object)
   - [History](https://github.com/uniqcle/JavaScript/wiki/History-Object)
-  - Location
+  - [Location](https://github.com/uniqcle/JavaScript/wiki/Location-Object)
   - Navigator
   - Screen
 * **JS Objects**
