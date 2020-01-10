@@ -12,7 +12,7 @@
   - [Document](https://github.com/uniqcle/JavaScript/wiki/Document-Object)
   - [History](https://github.com/uniqcle/JavaScript/wiki/History-Object)
   - [Location](https://github.com/uniqcle/JavaScript/wiki/Location-Object)
-  - Navigator
+  - [Navigator](https://github.com/uniqcle/JavaScript/wiki/Navigator-Object)
   - Screen
 * **JS Objects**
   - String
