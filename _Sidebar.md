@@ -3,7 +3,7 @@
   - [Arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays)
   - [Functions](https://github.com/uniqcle/JavaScript/wiki/Functions)
   - Operands
-  - for, while, do()while{}
+  - for, while, do while
   - if...else, switch
 * **Objects**
   - [Create,Update,Delete](https://github.com/uniqcle/JavaScript/wiki/Create,Update,Delete-Properties-and-Methods)
