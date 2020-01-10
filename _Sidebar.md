@@ -14,7 +14,7 @@
   - [History](https://github.com/uniqcle/JavaScript/wiki/History-Object)
   - [Location](https://github.com/uniqcle/JavaScript/wiki/Location-Object)
   - [Navigator](https://github.com/uniqcle/JavaScript/wiki/Navigator-Object)
-  - Screen
+  - [Screen](https://github.com/uniqcle/JavaScript/wiki/Screen-Object)
 * **JS Objects**
   - String
   - Number
