@@ -19,7 +19,6 @@
   - Number
   - Math
   - Date
-* DOM
 * Events
 * jQuery
 * Ajax & JSON
