@@ -4,5 +4,5 @@ var num = Number("32");
 ```
 В контексте обычной функции (то есть, без оператора new), объект Number может использоваться для явного приведения типов. 
 ```js
-var foo = new Number(value);
+var num = new Number(value);
 ```
