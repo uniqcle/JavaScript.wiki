@@ -45,3 +45,8 @@ var el = document.getElementById('info');
 // Записываем число в элемент
 el.innerHTML = '<h2>случайное число</h2><p>' + randomNum + '</p>';
 ```
+Случайное число 
+```js
+var max = 100, min = 50;
+document.write(Math.floor(Math.random() * (max - min + 1) + min));
+```
