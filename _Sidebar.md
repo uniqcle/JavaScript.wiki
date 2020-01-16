@@ -17,7 +17,7 @@
   - [Screen](https://github.com/uniqcle/JavaScript/wiki/Screen-Object)
 * **JS Objects**
   - [String](https://github.com/uniqcle/JavaScript/wiki/String-Object)
-  - Number
+  - [Number](https://github.com/uniqcle/JavaScript/wiki/Number-Object)
   - Math
   - Date
 * Events
