@@ -19,7 +19,7 @@
   - [String](https://github.com/uniqcle/JavaScript/wiki/String-Object)
   - [Number](https://github.com/uniqcle/JavaScript/wiki/Number-Object)
   - [Math](https://github.com/uniqcle/JavaScript/wiki/Math-Object)
-  - Date
+  - [Date](https://github.com/uniqcle/JavaScript/wiki/Date-Object)
 * Events
 * jQuery
 * Ajax & JSON
