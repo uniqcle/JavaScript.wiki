@@ -28,3 +28,5 @@
   - [jQuery](https://github.com/uniqcle/jQuery/wiki)
 * **Links**
   - [Учебник JavaScript](https://itchief.ru/javascript/)
+* **Tasks**
+  - 
