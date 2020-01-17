@@ -19,3 +19,25 @@ var date=new Date(миллисекунды);
 | **setMinutes**(min [, [sec, ms])               |  устаналивает минуты от 0 до 59 (дополнительно можно установить ещё секунды и миллисекунды) |
 | **setSeconds**(sec, [ms])                      | устанавливает секунды от 0 до 59 (дополнительно можно установить ещё миллисекунды) |
 | **setMilliseconds**(ms)                        | устанавливает миллисекунды (от 0 до 999) |
+```js
+// создадим экземпляр объекта Date, содержащий текущую дату
+var newDate = new Date();
+
+// установим год
+newDate.setFullYear(2019);
+// установим год и месяц
+newDate.setFullYear(2019, 08);
+// установим 20.09.2019
+newDate.setFullYear(2019, 08, 20);
+// установим месяц
+newDate.setMonth(05);
+// установим месяц и число
+newDate.setMonth(05, 15);
+// установим число
+newDate.setDate(28);
+// установим час
+newDate.setHours(13);
+//установим час и минуты
+newDate.setHours(13,20);
+```
+> В JavaScript установка даты и времени в часовом поясе UTC+0 осуществляется с помощью следующих методов: ```setUTCFullYear()```, ```setUTCMonth()```, ```setUTCDate()```, ```setUTCHours()```, ```setUTCMinutes()```, ```setUTCSecondes()```, ```setUTCMilliseconds()```.
