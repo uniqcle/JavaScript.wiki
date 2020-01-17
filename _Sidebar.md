@@ -29,4 +29,4 @@
 * **Links**
   - [Учебник JavaScript](https://itchief.ru/javascript/)
 * **Tasks**
-  - 
+  - Функции, Методы, Объекты
