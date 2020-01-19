@@ -2,7 +2,7 @@
 * [условный оператор **if...else** с двумя ветвями](https://github.com/uniqcle/JavaScript/wiki/if...else,-switch()#ifelse)
 * [условный оператор **else if...** с несколькими ветвями](https://github.com/uniqcle/JavaScript/wiki/if...else,-switch()#else-if)
 * [тернарный оператор **?:**](https://github.com/uniqcle/JavaScript/wiki/if...else,-switch()#ternarny-operator-)
-* [оператор выбора **switch**]()
+* [оператор выбора **switch**](https://github.com/uniqcle/JavaScript/wiki/if...else,-switch()#switch)
 * [Логические операторы]()
 ### if
 (одно условие)
