@@ -200,3 +200,10 @@ true || true // true
 'строка' || undefined // 'строка'
 'строка1' || 'строка2' // 'строка1'
 ```
+### !
+```js
+!false // true
+!true // false
+!'строка' // false
+!5 // false'
+```
