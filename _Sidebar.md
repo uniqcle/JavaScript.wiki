@@ -2,9 +2,8 @@
   - [Variables](https://github.com/uniqcle/JavaScript/wiki/Variables)
   - [Arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays)
   - [Functions](https://github.com/uniqcle/JavaScript/wiki/Functions)
-  - Operands
-  - for, while, do while
   - if...else, switch
+  - for, while, do while
 * **Objects**
   - [Create,Update,Delete](https://github.com/uniqcle/JavaScript/wiki/Create,Update,Delete-Properties-and-Methods)
   - [Keyword **this**](https://github.com/uniqcle/JavaScript/wiki/Keyword-this-in-Object)
