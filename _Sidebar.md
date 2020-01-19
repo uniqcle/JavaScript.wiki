@@ -29,4 +29,4 @@
 * **Links**
   - [Учебник JavaScript](https://itchief.ru/javascript/)
 * **Tasks**
-  - Функции, Методы, Объекты
+  - [Спец.акция на отель](https://github.com/uniqcle/JavaScript/wiki/Sale-Hotel)
