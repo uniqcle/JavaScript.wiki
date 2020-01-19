@@ -68,3 +68,26 @@
 // Завершаем выражение функции, вызванной сразу после создания
 }());
 ```
+```example.html```
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+  <meta charset="UTF-8">
+  <title>JavaScript и jQuery - Глава 3</title>
+    <link rel="stylesheet" href="css/c03.css" />
+  </head>
+  <body>
+    <h1>Ростуризм</h1>
+    <div id="info">
+      <h2>специальное предложение</h2>
+      <div id="hotelName"></div>
+      <div id="roomRate"></div>
+      <div id="specialRate"></div>
+      <p>за номер при бронировании 2 и более ночей</p>
+      <div id="offerEnds"></div>
+    </div>
+    <script src="js/example.js"></script>
+  </body>
+</html>
+```
