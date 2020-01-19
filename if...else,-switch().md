@@ -1,5 +1,5 @@
 * [условный оператор **if** с одной ветвью](https://github.com/uniqcle/JavaScript/wiki/if...else,-switch()#if)
-* условный оператор if...else (с двумя ветвями);
+* [условный оператор **if...else** с двумя ветвями](https://github.com/uniqcle/JavaScript/wiki/if...else,-switch()#ifelse)
 * условный оператор else if... (с несколькими ветвями);
 * тернарный оператор (?:);
 * оператор выбора switch 
