@@ -1,7 +1,7 @@
 * **Basic**
-  - [Variables](https://github.com/uniqcle/JavaScript/wiki/Variables)
-  - [Arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays)
-  - [Functions](https://github.com/uniqcle/JavaScript/wiki/Functions)
+  - [variables](https://github.com/uniqcle/JavaScript/wiki/Variables)
+  - [arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays)
+  - [functions](https://github.com/uniqcle/JavaScript/wiki/Functions)
   - [if...else, switch](https://github.com/uniqcle/JavaScript/wiki/if...else,-switch())
   - for, while, do while
 * **Objects**
