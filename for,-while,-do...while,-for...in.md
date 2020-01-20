@@ -49,3 +49,73 @@ while (a <= 8) {
   a++;
 }
 ```
+###do...while
+```js
+do {
+  /* тело цикла */
+} while (условие)
+```
+### for...in
+
+**Для перебора перечисляемых имён свойств объекта.**
+```js
+// key – переменная, которая будет принимать имена свойств объекта
+//  object – объект, который нужно перебрать
+for (key in object) {
+  /* тело цикла */
+}
+```
+Переберём свойства объекта, созданного с помощью литеральной записи
+```js
+let car = {
+  manufacturer: 'Ford',
+  model: 'Fiesta',
+  color: 'black'
+};
+for (let propName in car) {
+  // propName – имя свойства
+  // car[propName] – значение свойства
+  console.log(propName + ' = ' + car[propName]);
+}
+// в консоль будет выведено: manufacturer = Ford, model = Fiesta, color = black
+```
+Кроме этого, следует отметить, что цикл for...in проходит не только по перечисляемых свойствам этого объекта, но и наследуемых.
+```js
+let item = {
+  a: 1,
+  b: 2
+}
+let newItem = Object.create(item);
+newItem.c = 3;
+newItem.d = 4;
+for (let propName in newItem) {
+  console.log(propName);
+}
+// в консоли будет выведено: a, b, c, d
+```
+Если вам наследуемые свойства не нужно учитывать, то их можно пропустить:
+```js
+for (let propName in newItem) {
+  // переходим к следующей итерации, если текущее свойство не принадлежит этому объекту
+  if(!newItem.hasOwnProperty(propName)) {
+    continue;
+  }
+  console.log(propName);
+}
+// в консоли будет выведено: c, d
+```
+
+**for... in для перебора массива. **
+
+В массиве свойствами являются числовые индексы.
+```js
+// массив
+var arr = ["Rock", "Jazz", "Classical", "Hip Hop"];
+// перебор массива с помощью цикла for in
+for (let index in arr) {
+  // index - индекс элемента массива
+  // arr[index] – значение элемента
+  console.log(arr[index]);
+}
+// в результате в консоль будет выведено: "Rock", "Jazz", "Classical", "Hip Hop" 
+```
