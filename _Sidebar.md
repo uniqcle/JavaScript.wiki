@@ -19,6 +19,10 @@
   - [Number](https://github.com/uniqcle/JavaScript/wiki/Number-Object)
   - [Math](https://github.com/uniqcle/JavaScript/wiki/Math-Object)
   - [Date](https://github.com/uniqcle/JavaScript/wiki/Date-Object)
+* DOM
+  - Типы узлов и связи
+  - Методы для поиска узлов
+  - Работа с атрибутами и свойствами
 * Events
 * jQuery
 * Ajax & JSON
