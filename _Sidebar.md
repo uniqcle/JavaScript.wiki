@@ -3,7 +3,7 @@
   - [arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays)
   - [functions](https://github.com/uniqcle/JavaScript/wiki/Functions)
   - [if...else, switch](https://github.com/uniqcle/JavaScript/wiki/if...else,-switch())
-  - for, while, do while
+  - [for, while, do while](https://github.com/uniqcle/JavaScript/wiki/for,-while,-do...while,-for...in)
 * **Objects**
   - [Create,Update,Delete](https://github.com/uniqcle/JavaScript/wiki/Create,Update,Delete-Properties-and-Methods)
   - [Keyword **this**](https://github.com/uniqcle/JavaScript/wiki/Keyword-this-in-Object)
