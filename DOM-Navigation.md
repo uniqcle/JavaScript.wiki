@@ -86,7 +86,6 @@ for (var i=0; i<elementsList.length; i++) {
 
 Возвращает все найденные элементы в документе, имеющих указанный тег.
 
-Пример
 ```js
 //Получить коллекцию элементов LI
       var elementsList = document.getElementsByTagName("LI");
@@ -95,7 +94,7 @@ for (var i=0; i<elementsList.length; i++) {
         //изменить цвет фона элемента
         elementsList[i].style.backgroundColor = "pink";
 ```
-Пример
+еще
 ```js
 //Получить коллекцию элементов UL
 var elementsUL = document.getElementsByTagName("UL");
@@ -111,6 +110,7 @@ for (var i=0; i<elementsLI.length; i++) {
 ```
 
 ```getElementsByName()```
+
 Возвращает все найденные элементы в документе, имеющих указанное имя (значение атрибута name), в виде объекта NodeList (коллекции узлов).
 ```js
 <html>
