@@ -3,6 +3,8 @@
   - getElementById()
   - getElementsByClassName()
 - **Поиск по CSS-селектору (querySelector/querySelectorAll)**
+  - querySelector()
+  - querySelectorAll()
 
 ### Ручной обход дерева
 
@@ -69,11 +71,11 @@ nodeText3.nodeValue = " HTML, CSS AND JAVASCRIPT!"; //#text " HTML, CSS AND JAVA
 
 ### Поиск по ID, тегу или названию класса
 
-```getElementById()```
+### ```getElementById()```
 
 Возвращает элемент в документе, имеющий указанный идентификатор (id="elementID"), в виде объекта Node (узла).
 
-```getElementsByClassName()```
+### ```getElementsByClassName()```
 
 Возвращает объект NodeList, представляющий собой коллекцию элементов (узлов), имеющих указанное в параметре этого метода имя класса.
 ```js
@@ -84,7 +86,7 @@ for (var i=0; i<elementsList.length; i++) {
 ```
 > Если вы хотите получить элементы, имеющие несколько указанных классов, то их необходимо в параметре данного метода разделить с помощью пробела. Например, получить коллекцию узлов, имеющих классы classl и class2. ```document.getElementsByClassName("classl class2");```
 
-```getElementsByTagName()```
+### ```getElementsByTagName()```
 
 Возвращает все найденные элементы в документе, имеющих указанный тег.
 
@@ -136,5 +138,35 @@ for (var i=0; i<elementsLI.length; i++) {
   </body>
 </html>
 ```
-### Поиск по CSS-селектору (querySelector/querySelectorAll)
-querySelector()
+### Поиск по CSS-селектору
+
+### ```querySelector()```
+
+Возвращает первый найденный элемент в документе (для document) или среди дочерних узлов (для node), который соответствует CSS селектору, указанному в качестве параметра данного метода. 
+```js
+ //Получить первый найденный элемент, соответствующий селектору #main p
+      var elementP = document.querySelector("#main p");
+      //изменить цвет текста элемента
+      elementP.style.color = "blue";
+```
+еще
+```js
+//Получить коллекцию элементов DIV
+var elementsDIV = document.getElementsByTagName("DIV");
+//Получить 1 узел в этой коллекции
+var elementDIV = elementsDIV[0]; 
+//Получить узел p, расположенный сразу же после узла h1 
+//Поиск узла производить среди дочерних узлов узла, который хранится в переменной elementDIV
+var elementP = elementDIV.querySelector("h1+p");
+//изменить размер шрифта элемента
+elementP.style.fontSize = "30px";
+```
+### ```querySelectorAll()```
+
+Возвращает все найденные элементы в документе (для document) или среди дочерних узлов (для node), которые соответствуют CSS селектору, указанному в качестве параметра данного метода, в виде объекта NodeList (коллекции узлов). Обращение к узлам в коллекции осуществляется по индексу. 
+```js
+var elementsList = document.querySelectorAll("#main p");
+for (var i=0; i<elementsList.length; i++) {
+ //elementsList[i] - i узел в коллекции NodeList
+}
+```
