@@ -6,7 +6,7 @@
   - [getElementsByName()](https://github.com/uniqcle/JavaScript/wiki/DOM-Navigation#getelementsbyname)
 - **Поиск по CSS-селектору (querySelector/querySelectorAll)**
   - [querySelector()](https://github.com/uniqcle/JavaScript/wiki/DOM-Navigation#queryselector)
-  - querySelectorAll()
+  - [querySelectorAll()](https://github.com/uniqcle/JavaScript/wiki/DOM-Navigation#queryselectorall)
 
 ### Ручной обход дерева
 
