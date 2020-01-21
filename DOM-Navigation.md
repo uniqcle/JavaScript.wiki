@@ -1,6 +1,6 @@
 - **Ручной обход дерева, начиная с корневого элемента**
 - **Поиск по ID, тегу или названию класса**
-  - getElementById()
+  - [getElementById()](https://github.com/uniqcle/JavaScript/wiki/DOM-Navigation#getelementbyid)
   - getElementsByClassName()
   - getElementsByTagName()
   - getElementsByName()
