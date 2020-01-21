@@ -64,3 +64,5 @@ nodeText3.nodeValue = " HTML, CSS AND JAVASCRIPT!"; //#text " HTML, CSS AND JAVA
 * ```parentElement``` (родительский узел-элемент);
 * ```nextElementSibling``` (следующий соседний узел-элемент);
 * ```previousElementSibling``` (предыдущий соседний узел-элемент).
+
+### Поиск по ID, тегу или названию класса
