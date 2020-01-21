@@ -66,3 +66,18 @@ nodeText3.nodeValue = " HTML, CSS AND JAVASCRIPT!"; //#text " HTML, CSS AND JAVA
 * ```previousElementSibling``` (предыдущий соседний узел-элемент).
 
 ### Поиск по ID, тегу или названию класса
+
+```getElementById()```
+
+Возвращает элемент в документе, имеющий указанный идентификатор (id="elementID"), в виде объекта Node (узла).
+
+```getElementsByClassName()```
+
+Возвращает объект NodeList, представляющий собой коллекцию элементов (узлов), имеющих указанное в параметре этого метода имя класса.
+```js
+var elementsList = document.getElementsByClassName("list");
+for (var i=0; i<elementsList.length; i++) {
+ //elementsList[i] - i узел в коллекции NodeList
+}
+```
+> Если вы хотите получить элементы, имеющие несколько указанных классов, то их необходимо в параметре данного метода разделить с помощью пробела. Например, получить коллекцию узлов, имеющих классы classl и class2. ```document.getElementsByClassName("classl class2");```
