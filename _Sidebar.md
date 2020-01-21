@@ -20,9 +20,9 @@
   - [Math](https://github.com/uniqcle/JavaScript/wiki/Math-Object)
   - [Date](https://github.com/uniqcle/JavaScript/wiki/Date-Object)
 * **DOM**
-  - Типы узлов и связи
-  - Методы для поиска узлов
-  - Атрибуты HTML и св-ва DOM
+  - Nodes
+  - Navigation
+  - Manipulation
 * Events
 * jQuery
 * Ajax & JSON
