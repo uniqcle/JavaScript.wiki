@@ -2,6 +2,8 @@
 - **Поиск по ID, тегу или названию класса**
   - getElementById()
   - getElementsByClassName()
+  - getElementsByTagName()
+  - getElementsByName()
 - **Поиск по CSS-селектору (querySelector/querySelectorAll)**
   - querySelector()
   - querySelectorAll()
