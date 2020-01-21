@@ -21,7 +21,7 @@
   - [Date](https://github.com/uniqcle/JavaScript/wiki/Date-Object)
 * **DOM**
   - [Nodes](https://github.com/uniqcle/JavaScript/wiki/DOM-Nodes)
-  - Navigation
+  - [Navigation](https://github.com/uniqcle/JavaScript/wiki/DOM-Navigation)
   - Manipulation
 * Events
 * jQuery
