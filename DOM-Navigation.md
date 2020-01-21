@@ -109,7 +109,7 @@ for (var i=0; i<elementsLI.length; i++) {
 }
 ```
 
-```getElementsByName()```
+### ```getElementsByName()```
 
 Возвращает все найденные элементы в документе, имеющих указанное имя (значение атрибута name), в виде объекта NodeList (коллекции узлов).
 ```js
@@ -134,3 +134,5 @@ for (var i=0; i<elementsLI.length; i++) {
   </body>
 </html>
 ```
+### Поиск по CSS-селектору (querySelector/querySelectorAll)
+querySelector()
