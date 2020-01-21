@@ -3,7 +3,7 @@
   - [getElementById()](https://github.com/uniqcle/JavaScript/wiki/DOM-Navigation#getelementbyid)
   - [getElementsByClassName()](https://github.com/uniqcle/JavaScript/wiki/DOM-Navigation#getelementsbyclassname)
   - [getElementsByTagName()](https://github.com/uniqcle/JavaScript/wiki/DOM-Navigation#getelementsbytagname)
-  - getElementsByName()
+  - [getElementsByName()](https://github.com/uniqcle/JavaScript/wiki/DOM-Navigation#getelementsbyname)
 - **Поиск по CSS-селектору (querySelector/querySelectorAll)**
   - querySelector()
   - querySelectorAll()
