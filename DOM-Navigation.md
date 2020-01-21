@@ -28,3 +28,23 @@ nodeText3.nodeType //3
 nodeText3.nodeName //#text
 nodeText3.nodeValue = " HTML, CSS AND JAVASCRIPT!"; //#text " HTML, CSS AND JAVASCRIPT!"
 ```
+**Отношение "родитель-ребёнок"**
+
+```html
+...
+<p>I <strong>LOVE</strong> JAVASCRIPT</p>
+...
+```
+```js
+//узелP - переменная, хранящая ссылку на узел p
+узелP.childNodes[0]; //1 дочерний узел (ребёнок) #text "I "
+узелP.childNodes[1]; //2 дочерний узел (ребёнок) strong
+узелP.childNodes[2]; //3 дочерний узел( ребёнок) #text " JAVASCRIPT"
+```
+у узла р в массиве childNodes будет 3 узла.
+
+Для того чтобы обратиться к первому или последнему элементу массива ```childNodes``` в JavaScript доступны следующие свойства: 
+- ```firstChild``` (первый элемент в массиве ```childNodes```) 
+- ```lastChild``` (последний элемент в массиве ```childNodes```).
+
+Кроме этого, каждый узел в дереве имеет родительский узел, обратиться к которому можно с помощью свойства ```parentNode```. 
