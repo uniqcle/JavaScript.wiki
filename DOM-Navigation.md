@@ -81,3 +81,16 @@ for (var i=0; i<elementsList.length; i++) {
 }
 ```
 > Если вы хотите получить элементы, имеющие несколько указанных классов, то их необходимо в параметре данного метода разделить с помощью пробела. Например, получить коллекцию узлов, имеющих классы classl и class2. ```document.getElementsByClassName("classl class2");```
+
+```getElementsByTagName()```
+
+Возвращает все найденные элементы в документе, имеющих указанный тег.
+
+```js
+//Получить коллекцию элементов LI
+      var elementsList = document.getElementsByTagName("LI");
+      //перебрать все элементы в коллекции
+      for (var i=0; i<elementsList.length; i++) {
+        //изменить цвет фона элемента
+        elementsList[i].style.backgroundColor = "pink";
+```
