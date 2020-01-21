@@ -1,5 +1,7 @@
 - **Ручной обход дерева, начиная с корневого элемента**
 - **Поиск по ID, тегу или названию класса**
+  - getElementById()
+  - getElementsByClassName()
 - **Поиск по CSS-селектору (querySelector/querySelectorAll)**
 
 ### Ручной обход дерева
