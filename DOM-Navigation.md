@@ -86,6 +86,7 @@ for (var i=0; i<elementsList.length; i++) {
 
 Возвращает все найденные элементы в документе, имеющих указанный тег.
 
+Пример
 ```js
 //Получить коллекцию элементов LI
       var elementsList = document.getElementsByTagName("LI");
@@ -93,4 +94,43 @@ for (var i=0; i<elementsList.length; i++) {
       for (var i=0; i<elementsList.length; i++) {
         //изменить цвет фона элемента
         elementsList[i].style.backgroundColor = "pink";
+```
+Пример
+```js
+//Получить коллекцию элементов UL
+var elementsUL = document.getElementsByTagName("UL");
+//Получить 1 узел в этой коллекции
+var elementUL = elementsUL[0]; 
+//Получить коллекцию Дочерних элементов LI узла elementUL
+var elementsLI = elementUL.getElementsByTagName("LI");
+//перебрать все элементы в коллекции
+for (var i=0; i<elementsLI.length; i++) {
+  //изменить цвет фона элемента
+  elementsLI[i].style.fontSize = "30px";
+}
+```
+
+```getElementsByName()```
+Возвращает все найденные элементы в документе, имеющих указанное имя (значение атрибута name), в виде объекта NodeList (коллекции узлов).
+```js
+<html>
+  <head></head>
+  <body>
+    Phone:
+    <input type="text" name="phone">
+    Another phone:
+    <input type="text" name="phone">
+    <p>...</p>
+    <p>...</p>
+    <script>
+      //Получить коллекцию элементов, имеющих атрибут name со значением phone
+      var elementsList = document.getElementsByName("phone");
+      //перебрать все элементы в коллекции
+      for (var i=0; i<elementsList.length; i++) {
+        //изменить цвет фона элемента
+        elementsList[i].style.backgroundColor = "pink";
+      }
+    </script>
+  </body>
+</html>
 ```
