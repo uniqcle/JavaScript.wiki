@@ -7,6 +7,8 @@
 - **Поиск по CSS-селектору (querySelector/querySelectorAll)**
   - [querySelector()](https://github.com/uniqcle/JavaScript/wiki/DOM-Navigation#queryselector)
   - [querySelectorAll()](https://github.com/uniqcle/JavaScript/wiki/DOM-Navigation#queryselectorall)
+- **Выбор эл-в из коллекции NodeList**
+
 
 ### Ручной обход дерева
 
@@ -172,3 +174,4 @@ for (var i=0; i<elementsList.length; i++) {
  //elementsList[i] - i узел в коллекции NodeList
 }
 ```
+### Выбор эл-в из коллекции NodeList
