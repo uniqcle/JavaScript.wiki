@@ -3,7 +3,7 @@
   - [getElementById()](https://github.com/uniqcle/JavaScript/wiki/Get-Elements#getelementbyid)
   - [getElementsByClassName()](https://github.com/uniqcle/JavaScript/wiki/Get-Elements#getelementsbyclassname)
   - [getElementsByTagName()](https://github.com/uniqcle/JavaScript/wiki/Get-Elements#getelementsbytagname)
-  - [getElementsByName()](https://github.com/uniqcle/JavaScript/wiki/DOM-Navigation#getelementsbyname)
+  - [getElementsByName()](https://github.com/uniqcle/JavaScript/wiki/Get-Elements#getelementsbyname)
 - **Поиск по CSS-селектору (querySelector/querySelectorAll)**
   - [querySelector()](https://github.com/uniqcle/JavaScript/wiki/DOM-Navigation#queryselector)
   - [querySelectorAll()](https://github.com/uniqcle/JavaScript/wiki/DOM-Navigation#queryselectorall)
