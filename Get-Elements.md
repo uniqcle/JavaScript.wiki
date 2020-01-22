@@ -9,7 +9,7 @@
   - [querySelectorAll()](https://github.com/uniqcle/JavaScript/wiki/DOM-Navigation#queryselectorall)
 - **Выбор эл-в из коллекции NodeList**
   - [Метод item()](https://github.com/uniqcle/JavaScript/wiki/Get-Elements#item)
-  - Синтаксис массивов
+  - [Синтаксис массивов](https://github.com/uniqcle/JavaScript/wiki/Get-Elements#elements)
 
 
 ### Ручной обход дерева
