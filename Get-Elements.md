@@ -187,5 +187,14 @@ if(elements.length > 1){
   firstElement = elements.item(0);
 }
 ```
-#### **```[]```***
-asf
+#### **```elements[]```**
+
+В квадратных скобках указывается индекс искомого элемента. 
+```js
+var elements = document.getElementsByClassName('hot');
+
+if(elements.length > 1){
+	firstElement = elements[0];
+	console.log(firstElement); 
+}
+```
