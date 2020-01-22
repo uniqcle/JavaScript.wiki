@@ -1,7 +1,7 @@
 - **Ручной обход дерева, начиная с корневого элемента**
 - **Поиск по ID, тегу или названию класса**
   - [getElementById()](https://github.com/uniqcle/JavaScript/wiki/Get-Elements#getelementbyid)
-  - [getElementsByClassName()](https://github.com/uniqcle/JavaScript/wiki/DOM-Navigation#getelementsbyclassname)
+  - [getElementsByClassName()](https://github.com/uniqcle/JavaScript/wiki/Get-Elements#getelementsbyclassname)
   - [getElementsByTagName()](https://github.com/uniqcle/JavaScript/wiki/DOM-Navigation#getelementsbytagname)
   - [getElementsByName()](https://github.com/uniqcle/JavaScript/wiki/DOM-Navigation#getelementsbyname)
 - **Поиск по CSS-селектору (querySelector/querySelectorAll)**
