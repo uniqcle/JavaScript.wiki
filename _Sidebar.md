@@ -22,7 +22,7 @@
 * **DOM**
   - [Nodes](https://github.com/uniqcle/JavaScript/wiki/DOM-Nodes)
   - [Navigation](https://github.com/uniqcle/JavaScript/wiki/DOM-Navigation)
-  - [Manipulation](https://github.com/uniqcle/JavaScript/wiki/DOM-Manipulation)
+  - [Attributes & Props](https://github.com/uniqcle/JavaScript/wiki/DOM-Attributes-&-Props)
 * Events
 * jQuery
 * Ajax & JSON
