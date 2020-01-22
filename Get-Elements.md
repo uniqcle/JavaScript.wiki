@@ -177,3 +177,13 @@ for (var i=0; i<elementsList.length; i++) {
 }
 ```
 ### Выбор эл-в из коллекции NodeList
+
+#### **```item()```**
+
+Возвращает конкретный узел из NodeList. Необходимо указать номер искомого элемента в качестве параметра. 
+```js
+var elements = document.getElementsByClassName('hot');
+if(elements.length > 1){
+  firstElement = elements.item(0);
+}
+```
