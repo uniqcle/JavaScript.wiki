@@ -5,7 +5,7 @@
   - [getElementsByTagName()](https://github.com/uniqcle/JavaScript/wiki/Get-Elements#getelementsbytagname)
   - [getElementsByName()](https://github.com/uniqcle/JavaScript/wiki/Get-Elements#getelementsbyname)
 - **Поиск по CSS-селектору (querySelector/querySelectorAll)**
-  - [querySelector()](https://github.com/uniqcle/JavaScript/wiki/DOM-Navigation#queryselector)
+  - [querySelector()](https://github.com/uniqcle/JavaScript/wiki/Get-Elements#queryselector)
   - [querySelectorAll()](https://github.com/uniqcle/JavaScript/wiki/DOM-Navigation#queryselectorall)
 - **Выбор эл-в из коллекции NodeList**
   - [Метод item()](https://github.com/uniqcle/JavaScript/wiki/Get-Elements#item)
