@@ -1,4 +1,11 @@
-
+- Доступ к тексту
+  - nodeValue
+  - textContent
+  - innerText
+  - outerText
+  - innerHTML
+  - outerHTML
+ 
 ### nodeValue   
 Доступ к текстовому узлу
 
