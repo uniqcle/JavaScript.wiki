@@ -1,10 +1,11 @@
-- **Доступ к тексту**
+- **Доступ к тексту и html**
   - [nodeValue](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#nodevalue)
   - [textContent](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#textcontent)
   - [innerText](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#innertext)
   - [outerText](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#outertext)
   - [innerHTML](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#innerhtml)
   - [outerHTML](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#outerhtml)
+- **Добавление элементов**
  
 #### ```nodeValue```   
 Доступ к текстовому узлу. Св-во nodeValue применимо к текстовому узлу, а не к элементу, содержащему этот текст. 
