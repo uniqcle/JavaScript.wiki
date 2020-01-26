@@ -31,6 +31,13 @@ node.textContent
 //Установить узлу текстовый контент "Text":
 node.textContent = "Text"
 ```
+```html
+<li id="one" class="hot">Я люблю <em>свежий</em> инжир</li>
+```
+```js
+var one = document.getElementById('one'); 
+console.log(one.textContent); //Я люблю свежий инжир
+```
 
 #### ```innerText```   
 Устанавливает/получает только текст
