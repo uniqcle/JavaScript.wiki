@@ -15,6 +15,7 @@
 var elementLi = document.getElementById('one'); 
 var em = elementLi.firstChild.nodeValue; 
 console.log(em);  //Я люблю 
+```
 ```js
 var elementLi = document.getElementById('one'); 
 var em = elementLi.firstChild.nextSibling.nextSibling.nodeValue; 
