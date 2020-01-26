@@ -1,6 +1,6 @@
 - **Доступ к тексту**
   - [nodeValue](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#nodevalue)
-  - textContent
+  - [textContent](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#textcontent)
   - innerText
   - outerText
   - innerHTML
