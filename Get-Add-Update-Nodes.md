@@ -2,7 +2,7 @@
   - [nodeValue](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#nodevalue)
   - [textContent](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#textcontent)
   - [innerText](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#innertext)
-  - outerText
+  - [outerText](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#outertext)
   - innerHTML
   - outerHTML
  
@@ -49,7 +49,7 @@ console.log(one.textContent); //Я люблю свежий инжир
  - ```innerText``` умеет считывать стили и не возвращает содержимое скрытых элементов, тогда как ```textContent``` этого не делает.
 
 #### ```outerText```
-Подставляет только текст, убирая теги в элементы, в котором он заключен. 
+Подставляет только текст, убирая теги в элементе, в котором он заключен. 
 ```js
 var one = document.getElementById('one'); 
 one.outerText = 'Какой то текст'; 
