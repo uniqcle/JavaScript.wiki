@@ -1,5 +1,5 @@
 - **Доступ к тексту**
-  - nodeValue
+  - [nodeValue](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#nodevalue)
   - textContent
   - innerText
   - outerText
