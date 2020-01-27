@@ -35,3 +35,4 @@
   - [Учебник JavaScript](https://itchief.ru/javascript/)
 * **Tasks**
   - [Спец.акция на отель](https://github.com/uniqcle/JavaScript/wiki/Sale-Hotel)
+  - [JS Examples](https://www.tutorialrepublic.com/javascript-examples.php)
