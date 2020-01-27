@@ -76,8 +76,11 @@ var one = document.getElementById('one');
 one.outerHTML = "<li id = 'test'>Обучный текст <strong>Жирный</strong></li>"; 
 ```
 ### Добавление элементов
-### ```createElement()```
+1. ```createElement()```
+Для начала мы создаем новый элемент при помощи метода ```createElement()```. Этот узел элемента сохраняется в переменной. 
 
-### ```createTextNode()```
+Созданный таким образом узел не входит в состав DOM он попадает на этапе 3. 
 
-### ```appendChild()```
+2. ```createTextNode()```
+
+3. ```appendChild()```
