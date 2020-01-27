@@ -75,3 +75,9 @@ var one = document.getElementById('one');
 
 one.outerHTML = "<li id = 'test'>Обучный текст <strong>Жирный</strong></li>"; 
 ```
+### Добавление элементов
+### ```createElement()```
+
+### ```createTextNode()```
+
+### ```appendChild()```
