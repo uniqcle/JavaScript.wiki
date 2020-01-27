@@ -7,7 +7,7 @@
   - [outerHTML](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#outerhtml)
 - [**Adding Elements**](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#adding-elements)
     ```createElement()```, ```createTextNode()```, ```appendChild()```/```insertBefore()```
-- **Removing Elements**
+- [**Removing Elements**](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#removing-elements)
 
  
 #### ```nodeValue```   
