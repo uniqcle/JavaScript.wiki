@@ -6,6 +6,10 @@
   - [innerHTML](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#innerhtml)
   - [outerHTML](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#outerhtml)
 - **Добавление элементов**
+  - createElement()
+  - createTextNode()
+  - appendChild()
+
  
 #### ```nodeValue```   
 Доступ к текстовому узлу. Св-во nodeValue применимо к текстовому узлу, а не к элементу, содержащему этот текст. 
