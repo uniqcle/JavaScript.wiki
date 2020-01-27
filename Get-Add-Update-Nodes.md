@@ -130,4 +130,39 @@ containerEl.removeChild(removeEl);
 ### Replacing and Cloning
 #### ```replaceChild```
 
+Заменяет один дочерний узел другим. 
+```js
+parentnode.replaceChild(newnode,oldnode).
+```
+Пример
+```js
+//Создать новый элемент li
+var elementLI = document.createElement("LI");
+//Создать новый текстовый узел, содержащий текст "Смартфон"
+var textSmartPhone = document.createTextNode("Cмapтфoн");
+//добавить к только что созданному элементу li текстовый узел, содержащий текст "Смартфон"
+elementLI.appendChild(textSmartPhone);
+//получить элемент ul с id="myTech"
+var myTech = document.getElementById("myTech");
+//заменим первый дочерний узел (элемент li с индексом О) элемента ul на только что созданный узел
+myTech.replaceChild(elementLI,myTech.childNodes[0]);
+```
 #### ```cloneNode```
+Создаёт копию узла, который он возвращает в качестве результата. Обычно следующим действием после клонирования узла является его вставка в документ с помощью метода ```appendChild()``` или ```insertBefore()```.
+
+Данный метод имеет один необязательный параметр ```(deep)```, который может принимать одно из следующих значений:
+
+- ```true``` - клонирует узел, его атрибуты и всех его потомков.
+- ```false``` (по умолчанию) - клонирует только узел и его атрибуты.
+
+Пример, клонировать первый узел списка и вставить его в конец.
+```js
+//получить элемент, имеющий id="myTech"
+var myTech = document.getElementById("myTech");
+//получить узел, который мы хотим клонировать
+var myPhone = myTech.firstChild;
+//клонировать узел
+var myClone = myPhone.cloneNode(true);
+//вставить узел в конец списка
+myTech.appendChild(myClone);
+```
