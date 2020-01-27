@@ -1,5 +1,5 @@
 - Properties 
-- Methods (read, update, delete)
+- Read, Update, Delete
 - Attributes and methods
 
 ### Properties
@@ -36,7 +36,7 @@ console.log(brandImg.alt); // "логотип сайта"
 ```
 При этом даже если мы в HTML-коде не укажем атрибут ```checked``` для элемента ```input``` с типом ```checkbox```, то для него в DOM всё равно будет создано свойство ```checked```, но оно будет равно ```false```.
 
-### Properties and methods (read, update, delete)
+### Read, Update, Delete
 Работа со свойствами элементов в JavaScript осуществляется как со свойствами объектов, для этого нужно сначала получить элемент.
 ```html
 <div id="alert" class="alert alert-info" title="Текст подсказки...">
