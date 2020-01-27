@@ -6,9 +6,9 @@
   - [innerHTML](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#innerhtml)
   - [outerHTML](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#outerhtml)
 - **Добавление элементов**
-  - createElement()
-  - createTextNode()
-  - appendChild()
+  1. createElement()
+  2. createTextNode()
+  3. appendChild()
 
  
 #### ```nodeValue```   
@@ -76,11 +76,17 @@ var one = document.getElementById('one');
 one.outerHTML = "<li id = 'test'>Обучный текст <strong>Жирный</strong></li>"; 
 ```
 ### Добавление элементов
-1. ```createElement()```
+
+### 1 шаг. ```createElement()```
+
 Для начала мы создаем новый элемент при помощи метода ```createElement()```. Этот узел элемента сохраняется в переменной. 
 
 Созданный таким образом узел не входит в состав DOM он попадает на этапе 3. 
 
-2. ```createTextNode()```
+### 2 шаг. ```createTextNode()```
 
-3. ```appendChild()```
+Создает новый текстовый узел. Он, опять же, сохраняется в переменной. 
+
+### 3 шаг. ```appendChild()```
+
+Прикрепляется к дереву DOM. Позволяет указать к какому элементу вы хотите добавить в качестве дочернего. 
