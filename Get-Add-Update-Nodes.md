@@ -122,7 +122,7 @@ position.appendChild(newEl);
 var removeEl = document.getElementsByTagName('li')[3];
 
 // Определяем элемент, содержащий удаляемый объект.
-var containerEl = document.getElementsByTagName('ul')[0];
+var containerEl = document.getElementsByTagName('ul')[0]; // аналог var containerEl  = removeEl.parentNode; 
 
 // Удаляем элемент.
 containerEl.removeChild(removeEl);
