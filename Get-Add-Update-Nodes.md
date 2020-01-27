@@ -1,4 +1,4 @@
-- **Доступ к тексту и html**
+- **Access to text and html**
   - [nodeValue](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#nodevalue)
   - [textContent](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#textcontent)
   - [innerText](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#innertext)
@@ -8,6 +8,7 @@
 - [**Adding Elements**](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#adding-elements)
     ```createElement()```, ```createTextNode()```, ```appendChild()```/```insertBefore()```
 - [**Removing Elements**](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#removing-elements)
+- **Replacing and Cloning** ```replaceChild()```, ```cloneNode```
 
  
 #### ```nodeValue```   
@@ -126,3 +127,7 @@ var containerEl = document.getElementsByTagName('ul')[0];
 // Удаляем элемент.
 containerEl.removeChild(removeEl);
 ```
+### Replacing and Cloning
+#### ```replaceChild```
+
+#### ```cloneNode```
