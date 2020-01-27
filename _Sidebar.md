@@ -23,7 +23,7 @@
   - [Nodes](https://github.com/uniqcle/JavaScript/wiki/DOM-Nodes)
   - [Get Elements](https://github.com/uniqcle/JavaScript/wiki/Get-Elements)
   - [Get/Add/Update Nodes](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes)
-  - [Attributes & Props](https://github.com/uniqcle/JavaScript/wiki/DOM-Attributes-&-Props)
+  - [Props & Attributes](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes)
 * Events
 * jQuery
 * Ajax & JSON
