@@ -30,6 +30,7 @@
 * API Interfaces
 * **Libs & Frameworks**
   - [jQuery](https://github.com/uniqcle/jQuery/wiki)
+  - NodeJS
 * **Links**
   - [Учебник JavaScript](https://itchief.ru/javascript/)
 * **Tasks**
