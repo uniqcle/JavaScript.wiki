@@ -1,7 +1,7 @@
 - [Properties](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes#properties) 
 - [Read, Update, Delete](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes#read-update-delete)
 - [Attributes and methods](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes#attributes-and-methods)
-- Examples
+- [Examples](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes#examples)
 
 ### Properties
 Когда браузер запрашивает некоторую страницу, он получает её исходный HTML-код. После этого он парсит этот код и строит на его основании DOM. Во время этого процесса HTML-атрибуты элементов переводятся в соответствующие DOM-свойства.
