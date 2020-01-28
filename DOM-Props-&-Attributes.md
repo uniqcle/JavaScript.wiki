@@ -1,5 +1,5 @@
 - [Properties](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes#properties) 
-- [Read, Update, Delete Props](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes#read-update-delete-props)
+- [Get & Set Props](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes#read-update-delete-props)
 - classList
 - style
 - [Attributes and methods](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes#attributes-and-methods)
