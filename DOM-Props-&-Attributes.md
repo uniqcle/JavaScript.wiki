@@ -95,6 +95,71 @@ if (sideBar.classList.contains('hidden-lg') {
 > Объект ```classList``` является псевдомассивом, т.е. его можно перебрать как массив.
 
 ### ```.style``` property
+У каждого элемента есть свойство ```.style```, с помощь которого мы можем управлять стилями элемента. 
+
+#### Добавление стиля
+
+Имена свойств объекта ```style``` обычно совпадают с названиями CSS-свойств. Исключение составляют только те CSS-свойства, в которых используется дефис. 
+
+Например, ```background-color```. В этом случае дефис и следующая за ним буква заменяется на прописную, как ```backgroundColor```. 
+
+А, например, CSS-свойство с браузерным префиксом ```-webkit-border-radius``` - как ```WebkitBorderRadius```.
+```js
+<div class="square">Квадрат</div>
+
+<script>
+var square = document.querySelector('.square');
+square.style.width = '170px';
+square.style.height = '170px';
+square.backgroundColor = 'green';
+</script>
+```
+
+#### Удаление стиля
+
+Просто присвоить пустую строку. 
+```js
+document.body.style.backgroundColor = '';
+```
+```js
+<p id="introtext" style="font-weigth: bold;">...</p>
+<p>...</p>
+<p>...</p>
+
+<script>
+// установим элементу с id = "introtext" с использованием style красный цвет текста 
+document.querySelector('#introtext').style.color = 'red';
+
+// установим всем элементам p на странице с использованием style зелёный цвет текста
+var paragraphs = document.querySelectorAll("p");
+for (var i = 0, length = paragraphs.length; i < length; i++) { 
+  paragraphs[i].style.backgroundColor = 'green';
+}
+
+// выведем в консоль все CSS свойства элемента с идентификатором "introtext"
+var styleElem = document.querySelector('#introtext').style;
+for (var i = 0, length = styleElem.length; i < length; i++) { 
+  console.log(styleElem[i]);
+}
+</script>
+```
+### ```cssText```
+
+Установка стилей с помощью строки, состоящей из набора стилей, разделённых между собой с помощью точки с запятой. Т.е. выполняется это аналогично тому, как мы устанавливаем стили в HTML-атрибуте ```style```
+```js
+<p class="intro">...</p>
+
+<script>
+//получим элементы с классом intro
+var intro = document.querySelectorAll("intro");
+
+//установим "font-size:40px; color:blue;" всем элементам в коллекции, содержащейся в intro
+for (var i = 0, length = intro.length; i < length; i++) {
+  intro[i].style.cssText = "font-size:40px; color:blue;";
+}
+</script>
+```
+> При установке это свойство удаляет все стили, которые есть у элемента. Т.е. те, которые мы установили ему с помощью атрибута style и в соответствующем ему DOM-свойстве.
 
 ### Attribute methods
 Атрибуты изначально задаются в HTML-коде. Они хоть и связаны, некоторым образом, со свойствами, но это не одно и тоже. В большинстве случаев следует работать именно со свойствами, а к атрибутам обращаться только тогда, когда это действительно нужно.
