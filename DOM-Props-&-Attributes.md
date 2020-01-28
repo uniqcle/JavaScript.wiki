@@ -143,3 +143,28 @@ mark.querySelector('option:checked').value;
 mark.value;
 </script>
 ```
+Получить выбранные значения опций в элементе select
+```js
+<select id="mark" multiple>
+  <option value="none" selected>нет оценки</option>
+  <option value="1">1</option>
+  <option value="2">2</option>
+  <option value="3">3</option>
+  <option value="4">4</option>
+  <option value="5">5</option>
+</select>
+
+<script>
+// получаем элемент select
+var mark = document.querySelector('#mark');
+// 1 способ (через создание массива и наполнением его значений выбранных опций)
+var arr = [];
+for (var i = 0, length = mark.options.length; i < length; i++) {
+  if (mark.options[i].selected) {
+    arr.push(mark.options[i].value);
+  }
+}
+// 2 способ (более современный, с использованием DOM-свойства selectedOptions)
+var arr = Array.from(mark.selectedOptions, option => option.value)
+</script>
+```
