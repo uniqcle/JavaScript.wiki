@@ -34,6 +34,16 @@ var position = document.getElementsByTagName('ul')[0];
 // Ставим новый элемент на эту позицию.
 position.appendChild(newEl);
 ```
+```insertBefore()``` - вставляет узел как дочерний узел элемента, для которого вызывается данный метод. Метод ```insertBefore(newNode,existingNode)``` имеет два параметра: ```newNode``` - узел, который Вы хотите добавить, ```existingNode``` - это дочерний узел элемента перед которым, необходимо вставить узел.
+```js
+//получаем элемент UL, содержащий список, по его id
+var elementUL = document.getElementById("list");
+//получить элемент li, содержащий текстовый узел "Планшет"
+var elementLI = elementUL.childNodes[2];
+//добавляем элемент в начало списка
+//при этом он будет удалён из исходного места
+elementUL.insertBefore(elementLI,elementUL.firstChild);
+```
 
 ### Removing Elements
 #### 1 шаг. 
