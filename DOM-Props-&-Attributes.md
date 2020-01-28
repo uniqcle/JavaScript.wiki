@@ -83,3 +83,31 @@ alert.dir = "ltr"; // установим свойство dir значение �
 
 ### Examples. 
 Работа с атрибутом ```value```
+
+> При измении атрибута ```value```, браузер автоматически изменяет в соответствии с ним DOM-свойство ```value```.
+```html
+<input name="name" type="text" value="Bob">
+
+<script>
+  var name = document.querySelector('input[name="name"]'); // получим элемент
+</script>
+```
+Получим значение атрибута ```value``` и DOM-свойства ```value```:
+```js
+// получим значение атрибута value у элемента
+name.getAttribute('value'); // "Bob"
+// получим значение DOM-свойства value
+name.value; // "Bob"
+
+// обновим значение атрибута value, установим ему новое значение
+name.setAttribute('value', 'Tom'); // "Tom"
+// получим значение DOM свойства value
+name.value; // "Tom"
+```
+> Изменение DOM-свойства value не изменяет соответствующий ему атрибут.
+```js
+// установим новое значение DOM-свойству value
+name.value = "John";
+// получим значение атрибута value у элемента
+name.getAttribute('value'); // "Tom"
+```
