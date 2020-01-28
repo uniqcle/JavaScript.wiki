@@ -1,5 +1,5 @@
 - [Properties](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes#properties) 
-- Read, Update, Delete
+- [Read, Update, Delete](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes#read-update-delete)
 - Attributes and methods
 - Examples
 
