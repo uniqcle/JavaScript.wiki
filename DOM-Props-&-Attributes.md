@@ -1,5 +1,7 @@
 - [Properties](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes#properties) 
 - [Read, Update, Delete Props](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes#read-update-delete-props)
+- classList
+- style
 - [Attributes and methods](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes#attributes-and-methods)
 - [Examples](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes#examples)
 
@@ -71,6 +73,9 @@ alert.className = "alert alert-warning";
 alert.lang = "ru"; // установим свойству lang значение равное "ru"
 alert.dir = "ltr"; // установим свойство dir значение равное "ltr"
 ```
+### ```classList```
+
+### ```style```
 
 ### Attributes and methods
 Атрибуты изначально задаются в HTML-коде. Они хоть и связаны, некоторым образом, со свойствами, но это не одно и тоже. В большинстве случаев следует работать именно со свойствами, а к атрибутам обращаться только тогда, когда это действительно нужно.
