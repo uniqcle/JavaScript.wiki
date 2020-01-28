@@ -34,8 +34,7 @@ var position = document.getElementsByTagName('ul')[0];
 // Ставим новый элемент на эту позицию.
 position.appendChild(newEl);
 ```
-#### 
-```insertBefore()``` 
+#### ```insertBefore()``` 
 Вставляет узел как дочерний узел элемента, для которого вызывается данный метод. 
 
 Метод ```insertBefore(newNode,existingNode)``` имеет два параметра: 
