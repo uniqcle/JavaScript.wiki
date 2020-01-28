@@ -1,4 +1,4 @@
-- Properties 
+- [Properties](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes#properties) 
 - Read, Update, Delete
 - Attributes and methods
 - Examples
