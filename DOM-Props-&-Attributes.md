@@ -122,3 +122,24 @@ page2.getAttribute('href'); // page2.html
 page2.href; // полный URL, например: http://localhost/page2.html
 </script>
 ```
+#### Получить значение выбранной опции ```select```
+Получить значение выбранной опции ```select```
+```js
+<select id="mark">
+  <option value="none" selected>нет оценки</option>
+  <option value="1">1</option>
+  <option value="2">2</option>
+  <option value="3">3</option>
+  <option value="4">4</option>
+  <option value="5">5</option>
+</select>
+
+<script>
+// получаем элемент select
+var mark = document.querySelector('#mark');
+// 1 способ
+mark.querySelector('option:checked').value;
+// 2 способ
+mark.value;
+</script>
+```
