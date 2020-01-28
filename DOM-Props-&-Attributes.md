@@ -1,8 +1,8 @@
 - [Properties](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes#properties) 
 - [Get & Set Props](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes#get-and-set-props)
-- [```.classList```](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes#classlist-property) ```.add```, ```.remove```, ```.contains```, ```.toggle```, 
+- [```.classList```](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes#classlist-property) ```.add()```, ```.remove()```, ```.contains()```, ```.toggle()```, 
 - [```.style```](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes#style-property)
-- [Attribute methods](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes#attributes-and-methods) ```.hasAttribute()```, ```.getAttribute```, ```.setAttribute```, ```.removeAttribute```
+- [Attribute methods](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes#attributes-and-methods) ```.hasAttribute()```, ```.getAttribute()```, ```.setAttribute()```, ```.removeAttribute()```
 - [Examples](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes#examples)
 
 ### Properties
