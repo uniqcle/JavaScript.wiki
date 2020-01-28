@@ -73,7 +73,8 @@ alert.className = "alert alert-warning";
 alert.lang = "ru"; // установим свойству lang значение равное "ru"
 alert.dir = "ltr"; // установим свойство dir значение равное "ltr"
 ```
-### ```classList```
+### ```Object classList```
+
 
 ### ```style```
 
