@@ -1,7 +1,7 @@
 - [**Adding Elements**](https://github.com/uniqcle/JavaScript/wiki/Add-Remove-Replace-Element#adding-elements)
     ```createElement()```, ```createTextNode()```, ```appendChild()```/```insertBefore()```
 - [**Removing Elements**](https://github.com/uniqcle/JavaScript/wiki/Add-Remove-Replace-Element#removing-elements)
-- [**Replacing and Cloning**](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#replacing-and-cloning) ```replaceChild()```, ```cloneNode```
+- [**Replacing and Cloning**](https://github.com/uniqcle/JavaScript/wiki/Add-Remove-Replace-Element#replacing-and-cloning) ```replaceChild()```, ```cloneNode```
 
 ### Adding Elements
 
