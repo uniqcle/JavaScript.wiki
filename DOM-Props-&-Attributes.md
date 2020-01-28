@@ -111,3 +111,14 @@ name.value = "John";
 // получим значение атрибута value у элемента
 name.getAttribute('value'); // "Tom"
 ```
+#### получить значение ссылки ```href```
+В атрибуте ```href``` - то, что мы установили в коде, а в DOM-свойстве - полный URL. Это различие продиктовано стандартом, в соответствии с которым браузер должен привести значение href к полному URL.
+```js
+<a id="link" href="page2.html"></a>
+
+<script>
+var page2 = document.querySelector('#link');
+page2.getAttribute('href'); // page2.html
+page2.href; // полный URL, например: http://localhost/page2.html
+</script>
+```
