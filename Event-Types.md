@@ -1,4 +1,4 @@
-* Resource events
+* [Resource events](https://github.com/uniqcle/JavaScript/wiki/Event-Types#resource-events)
 * Mouse Events
 * Keyboard Events
 * Frame/Object Events
