@@ -25,7 +25,8 @@
   - [Get/Set Content of Node](https://github.com/uniqcle/JavaScript/wiki/Get-Set-Content-of-Node)
   - [Add/Remove Element](https://github.com/uniqcle/JavaScript/wiki/Add-Remove-Replace-Element)
   - [Props & Attributes](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes)
-* Events
+* **Events**
+  - [Event Types](https://github.com/uniqcle/JavaScript/wiki/Event-Types)
 * jQuery
 * Ajax & JSON
 * API Interfaces
