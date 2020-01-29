@@ -3,7 +3,7 @@
 * [Form Events](https://github.com/uniqcle/JavaScript/wiki/Event-Types#form-events)
 * [Frame/Object Events](https://github.com/uniqcle/JavaScript/wiki/Event-Types#frameobject-events)
 * [Drag Events](https://github.com/uniqcle/JavaScript/wiki/Event-Types#drag-events)
-* Clipboard Events
+* [Clipboard Events](https://github.com/uniqcle/JavaScript/wiki/Event-Types#clipboard-events)
 * Animation Events
 * Media Events
 * Transition Events
