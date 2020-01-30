@@ -48,3 +48,10 @@ function myFunction() {
 
 ### ```addEventListener()```
 Наиболее предпочтительным и рекомендуется стандартом.
+
+Метод ```addEventListener```, предназначен для добавления прослушивателя ```(listener)``` определённого события ```(event)``` к элементу и выполнения обработчика ```(callback)``` при его наступлении. Кроме метода ```addEventListener``` есть ещё один метод ```removeEventListener```, который предназначен для выполнения обратного действия, т.е. для удаления прослушивателя.
+
+```js
+element.addEventListener(event, callback, phase);
+element.removeEventListener(event, callback, phase);
+```
