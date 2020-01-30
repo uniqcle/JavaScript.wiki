@@ -27,7 +27,7 @@
   - [Props & Attributes](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes)
 * **Events**
   - [Event Types](https://github.com/uniqcle/JavaScript/wiki/Event-Types)
-  - [on[event]/addEventListener()](https://github.com/uniqcle/JavaScript/wiki/on%5Bevent%5D-or-addEventListener())
+  - [on[e]/addEventListener()](https://github.com/uniqcle/JavaScript/wiki/on%5Bevent%5D-or-addEventListener())
 * jQuery
 * Ajax & JSON
 * API Interfaces
