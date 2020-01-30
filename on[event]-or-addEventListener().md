@@ -1,6 +1,6 @@
 Существует 3 способа привязки обработчика к событию. 
 - [через код HTML](https://github.com/uniqcle/JavaScript/wiki/on%5Bevent%5D-or-addEventListener()#via-html-onevent--funcname) (не рекомендуется использовать).
-- С помощью задания элементу свойства ```on[событие]```
+- [С помощью задания элементу свойства ```on[событие]```](https://github.com/uniqcle/JavaScript/wiki/on%5Bevent%5D-or-addEventListener()#elementonevent--funcname)
 - С помощью метода ```addEventListener()```.
 
 ### via HTML ```on[event] = funcName()```
