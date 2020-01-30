@@ -3,9 +3,9 @@
 - С помощью задания элементу свойства ```on[событие]```
 - С помощью метода ```addEventListener()```.
 
-### via HTML ```on[event] = function()```
+### via HTML ```on[event] = functionName()```
 
-### ```element.on[event] = functionName ();```
+### ```element.on[event] = functionName();```
 
 ### ```addEventListener()```
 
