@@ -1,5 +1,5 @@
 Существует 3 способа привязки обработчика к событию. 
-- через код HTML (не рекомендуется использовать).
+- [через код HTML](https://github.com/uniqcle/JavaScript/wiki/on%5Bevent%5D-or-addEventListener()#via-html-onevent--funcname) (не рекомендуется использовать).
 - С помощью задания элементу свойства ```on[событие]```
 - С помощью метода ```addEventListener()```.
 
