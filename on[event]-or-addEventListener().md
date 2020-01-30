@@ -68,6 +68,11 @@ element.addEventListener("click", function {
   //...
 });
 ```
+```js
+document.addEventListner("click",function() {
+  document.body.style.backgroundColor = green;
+});
+```
 
 #### С помощью именованной функции
 ```js
@@ -75,6 +80,12 @@ element.addEventListener("click", myFunction);
 //функция myFunction
 function myFunction() {
   //...
+}
+```
+```js
+document.addEventListener("click",myFunction);
+function myFunction() {
+  alert("I LOVE JAVASCRIPT!");
 }
 ```
 > Обработчик события, который Вы добавили с помощью метода ```addEventListener()``` можно при необходимости удалить с помощью метода ```removeEventListener()```. Удалить обработчик события можно только в том случае, если он в методе ```addEventListener()``` задан в виде именованной функции. Если Вы задали обработчик в виде анонимной функции в методе ```addEventListener()```, то его удалить с помощью метода ```removeEventListener()``` не получится.
