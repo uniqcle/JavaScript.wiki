@@ -4,6 +4,15 @@
 - С помощью метода ```addEventListener()```.
 
 ### via HTML ```on[event] = funcName()```
+```js
+<button onclick="myFunction()" value="Демонстрация события click">
+<script>
+//функция, которая будет вызываться при наступлении события click у указанного элемента
+function myFunction() {
+alert('Событие click');
+}
+</script>
+```
 
 ### ```element.on[event] = funcName();```
 
