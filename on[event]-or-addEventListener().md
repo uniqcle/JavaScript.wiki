@@ -2,6 +2,7 @@
 - [через код HTML](https://github.com/uniqcle/JavaScript/wiki/on%5Bevent%5D-or-addEventListener()#via-html-onevent--funcname) (не рекомендуется использовать).
 - [С помощью задания элементу свойства](https://github.com/uniqcle/JavaScript/wiki/on%5Bevent%5D-or-addEventListener()#elementonevent--funcname) ```on[событие]```
 - [С помощью метода](https://github.com/uniqcle/JavaScript/wiki/on%5Bevent%5D-or-addEventListener()#addeventlistener) ```addEventListener()```.
+- Examples
 
 ### via HTML ```on[event] = funcName()```
 ```js
@@ -83,9 +84,13 @@ function myFunction() {
 }
 ```
 ```js
-document.addEventListener("click",myFunction);
-function myFunction() {
-  alert("I LOVE JAVASCRIPT!");
+//когда вся страница загрузилась, вызываем нашу функцию pageInit
+window.addEventListener( "load", pageInit);
+//функция pageInit()
+function pageInit() {
+  //подписываемся на события
 }
 ```
 > Обработчик события, который Вы добавили с помощью метода ```addEventListener()``` можно при необходимости удалить с помощью метода ```removeEventListener()```. Удалить обработчик события можно только в том случае, если он в методе ```addEventListener()``` задан в виде именованной функции. Если Вы задали обработчик в виде анонимной функции в методе ```addEventListener()```, то его удалить с помощью метода ```removeEventListener()``` не получится.
+
+### Examples
