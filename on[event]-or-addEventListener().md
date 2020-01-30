@@ -2,7 +2,7 @@
 - [через код HTML](https://github.com/uniqcle/JavaScript/wiki/on%5Bevent%5D-or-addEventListener()#via-html-onevent--funcname) (не рекомендуется использовать).
 - [С помощью задания элементу свойства](https://github.com/uniqcle/JavaScript/wiki/on%5Bevent%5D-or-addEventListener()#elementonevent--funcname) ```on[событие]```
 - [С помощью метода](https://github.com/uniqcle/JavaScript/wiki/on%5Bevent%5D-or-addEventListener()#addeventlistener) ```addEventListener()```.
-- Examples
+- [Examples](https://github.com/uniqcle/JavaScript/wiki/on%5Bevent%5D-or-addEventListener()#examples)
 
 ### via HTML ```on[event] = funcName()```
 ```js
