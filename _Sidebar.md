@@ -28,6 +28,8 @@
 * **Events**
   - [Event Types](https://github.com/uniqcle/JavaScript/wiki/Event-Types)
   - [on[e]/addEventListener()](https://github.com/uniqcle/JavaScript/wiki/on%5Bevent%5D-or-addEventListener())
+  - Event Flow
+  - Event Object
 * jQuery
 * Ajax & JSON
 * API Interfaces
