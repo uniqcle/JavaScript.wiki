@@ -7,6 +7,7 @@
 * **Objects**
   - [Create,Update,Delete](https://github.com/uniqcle/JavaScript/wiki/Create,Update,Delete-Properties-and-Methods)
   - [Keyword **this**](https://github.com/uniqcle/JavaScript/wiki/Keyword-this-in-Object)
+  - Ineheritance & Composition
 * **BOM Objects**
   - [Window](https://github.com/uniqcle/JavaScript/wiki/Window-Object)
   - [Document](https://github.com/uniqcle/JavaScript/wiki/Document-Object)
