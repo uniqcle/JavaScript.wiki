@@ -1,4 +1,4 @@
-* **Basic**
+* **Basic**  
   - [variables](https://github.com/uniqcle/JavaScript/wiki/Variables)
   - [arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays)
   - [functions](https://github.com/uniqcle/JavaScript/wiki/Functions)
