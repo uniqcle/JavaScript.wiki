@@ -1,5 +1,4 @@
 - [Properties of ```event``` Object](https://github.com/uniqcle/JavaScript/wiki/Event-Object#properties-of-event-object)
-- Method of ```event``` object
 - Additional Properties of ```event``` Object
 - Change Behavior By Default ```preventDefault()```, ```stopPropagation()```, ```return false```
 
@@ -56,14 +55,6 @@ checkUsername(5);
 | ```bubbles``` | возвращает логическое значение, указывающее может ли данное событие всплывать |
 | ```defaultPrevented``` | проверяет можно ли вызвать метод ```preventDefault()``` для данного события. |
 | ```view``` | возвращает ссылку на объект window, в котором произошло событие. |
-
-### Method of ```event``` object:
-
-| Метод  |     Значение    |   
-|----------|:-------------:|  
-| ```preventDefault()``` | отменить стандартное действие браузера, если это конечно возможно. |
-| ```stopPropagation()``` | предотвратить всплытие события (пузырька) |
-
 
 ### Additional Properties of ```event``` Object
 <details> 
@@ -132,3 +123,14 @@ if (elUsername.addEventListener) {           // Если слушатель со
 </details> 
 
 ### Change Behavior By Default
+
+#### ```preventDefault()```
+отменить стандартное действие браузера, если это конечно возможно.
+
+#### ```stopPropagation()```
+предотвратить всплытие события (пузырька)
+
+#### ```return false;```
+
+
+
