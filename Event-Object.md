@@ -1,4 +1,4 @@
 <details> 
-<summary>фываывфаыф </summary> 
+<summary>**фываывфаыф **</summary> 
 фываыфваыфва
 </details> 
