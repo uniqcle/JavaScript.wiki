@@ -160,6 +160,6 @@ element.onclick = function(event) {
   //...
   return false;
 }
-```.
+```
 
 > Предупреждение: Данный способ (return false) не будет работать, если обработчик назначен через метод addEventListener().
