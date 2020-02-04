@@ -127,11 +127,14 @@ if (elUsername.addEventListener) {           // Если слушатель со
 #### ```preventDefault()```
 Отменить стандартное действие браузера, если это конечно возможно. Например, оставить пользователя на странице в случае нажатия на ссылке или отправке формы. 
 ```js
-if(event.preventDefault){
-  event.preventDefault(); 
-} else {
-  event.returnValue = false; // IE 5-8
-}
+element.addEventListener("click", function(event) {
+  ...
+  if(event.preventDefault){
+    event.preventDefault(); 
+  } else {
+    event.returnValue = false; // IE 5-8
+  }
+}, false);
 ```
 
 #### ```stopPropagation()```
@@ -149,3 +152,14 @@ if(event.stopPropogation){
 #### ```return false;```
 
 Применение обоих методов сразу. Отменяет поведение элемента, заданное по умолч., а также препятствует дальнейшему всплыванию событию и захвату его на вышестоящих элементах. Работает в любых браузерах. 
+
+> Если вы подписались на событие через JavaScript с помощью свойства объекта ```on[event]```, т.е. способом, не рекомендованным стандартом ```addEventListener()```. То для отмены стандартного действия кроме ```event.preventDefault()``` также можно ещё использовать ```return false```
+
+```js
+element.onclick = function(event) {
+  //...
+  return false;
+}
+```.
+
+> Предупреждение: Данный способ (return false) не будет работать, если обработчик назначен через метод addEventListener().
