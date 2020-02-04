@@ -1,4 +1,7 @@
 <details> 
-<summary>**фываывфаыф **</summary> 
-фываыфваыфва
+<summary> фываывфаыф </summary> 
+```js
+fasdfsadf
+asdfsadf
+```
 </details> 
