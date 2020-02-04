@@ -1,3 +1,8 @@
+- Properties of ```event``` Object
+- Method of ```event``` object
+- Additional Properties of ```event``` Object
+- Change Behavior By Default ```preventDefault()```, ```stopPropagation()```, ```return false```
+
 При срабатывании события, в объекте ```event``` можно найти информацию:
 - На каком элементе произошло событие ```target```
 - Какая клавиша была нажата при событии ```keypress```
@@ -125,3 +130,5 @@ if (elUsername.addEventListener) {           // Если слушатель со
 ```
 
 </details> 
+
+### Change Behavior By Default
