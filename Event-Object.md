@@ -7,6 +7,37 @@
 
 > Если требуетя передать аргументы именованной функции, то объект ```event``` сначала будет передан анонимной функции обертке. 
 
+<details> 
+<summary> Слушатель событий, не имеющий параметров </summary> 
+
+```js
+function checkUsername(e){
+  var target = e.target; 
+}
+
+var el = document.getElementById('username');
+el.addEventListener('blur', checkUsername, false); 
+```
+
+</details>
+
+
+<details> 
+<summary> Слушатель событий с параметрами </summary> 
+
+```js
+function checkUsername(e, minLength){
+var target = e.target;
+}
+
+var el = document.getElementById('username');
+el.addEventListener('blur', function(e){
+checkUsername(5); 
+}, false); 
+```
+
+</details>
+
 ### Properties of ```event``` Object:
 
 | Свойство  |     Значение    |   
