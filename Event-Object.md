@@ -29,7 +29,7 @@
 | ```stopPropagation()``` | предотвратить всплытие события (пузырька) |
 
 
-### Additional Properties
+### Additional Properties of ```event``` Object
 <details> 
 <summary> Свойства объекта event, предназначенные для получения дополнительной информации о событиях, связанных с клавиатурой и мышью </summary> 
 
