@@ -1,6 +1,7 @@
 - [Properties of ```event``` Object](https://github.com/uniqcle/JavaScript/wiki/Event-Object#properties-of-event-object)
 - [Additional Properties of ```event``` Object](https://github.com/uniqcle/JavaScript/wiki/Event-Object#additional-properties-of-event-object)
 - [Change Behavior By Default](https://github.com/uniqcle/JavaScript/wiki/Event-Object#change-behavior-by-default) ```preventDefault()```, ```stopPropagation()```, ```return false```
+- Event Delegation
 
 При срабатывании события, в объекте ```event``` можно найти информацию:
 - На каком элементе произошло событие ```target```
@@ -163,3 +164,5 @@ element.onclick = function(event) {
 ```
 
 > Предупреждение: Данный способ (return false) не будет работать, если обработчик назначен через метод addEventListener().
+
+### Event Delegation
