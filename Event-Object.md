@@ -1,4 +1,4 @@
-- Properties of ```event``` Object
+- [Properties of ```event``` Object](https://github.com/uniqcle/JavaScript/wiki/Event-Object#properties-of-event-object)
 - Method of ```event``` object
 - Additional Properties of ```event``` Object
 - Change Behavior By Default ```preventDefault()```, ```stopPropagation()```, ```return false```
