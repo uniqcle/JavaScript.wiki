@@ -1,5 +1,5 @@
 - [Properties of ```event``` Object](https://github.com/uniqcle/JavaScript/wiki/Event-Object#properties-of-event-object)
-- Additional Properties of ```event``` Object
+- [Additional Properties of ```event``` Object](https://github.com/uniqcle/JavaScript/wiki/Event-Object#additional-properties-of-event-object)
 - Change Behavior By Default ```preventDefault()```, ```stopPropagation()```, ```return false```
 
 При срабатывании события, в объекте ```event``` можно найти информацию:
