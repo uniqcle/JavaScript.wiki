@@ -2,7 +2,7 @@
 - [Additional Properties of ```event``` Object](https://github.com/uniqcle/JavaScript/wiki/Event-Object#additional-properties-of-event-object)
 - [Change Behavior By Default](https://github.com/uniqcle/JavaScript/wiki/Event-Object#change-behavior-by-default) ```preventDefault()```, ```stopPropagation()```, ```return false```
 - [Event Delegation](https://github.com/uniqcle/JavaScript/wiki/Event-Object#event-delegation)
-- On which element the event occurred
+- [On which element the event occurred](https://github.com/uniqcle/JavaScript/wiki/Event-Object#on-which-element-the-event-occurred)
 
 При срабатывании события, в объекте ```event``` можно найти информацию:
 - На каком элементе произошло событие ```target```
