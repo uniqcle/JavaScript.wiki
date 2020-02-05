@@ -166,3 +166,85 @@ element.onclick = function(event) {
 > Предупреждение: Данный способ (return false) не будет работать, если обработчик назначен через метод addEventListener().
 
 ### Event Delegation
+
+Если создавать слушатели сразу для множества элементов на странице, то замедляется работа. Благодаря потоку событий можно слушать события на родительском элементе. 
+
+Можно ставить обработчики событий на родительском элементе, а заетем использовать свойством ```target``` объекта ```event```, чтобы определить на каком дочернем элементе произошло событие. 
+
+Прикрепляя обработчик событий к объемлющему эл-ту, у вас есть возможность реагировать всего на один элемент (а не ставить обработчики на каждый из его многочисленных потомков). 
+
+Преимущества, связанные с делегированием событий
+
+- Работа с новыми элементами
+- Устранение неудобств, связанных с ключевым словом ```this```
+- Упрощение кода
+
+<details> 
+<summary> event-delegation.html </summary>
+
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+  <meta charset="UTF-8">
+  <title>JavaScript и jQuery - Глава 6</title>
+    <link rel="stylesheet" href="css/c06.css" />
+  </head>
+  <body>
+    <div id="page">
+      <h1>Король вкуса</h1>
+      <h2>Продовольственная лавка</h2>
+      <ul id="shoppingList">
+        <li class="complete"><a href="itemDone.php?id=1"><em>свежий</em> инжир</a></li>
+        <li class="complete"><a href="itemDone.php?id=2">кедровые орешки</a></li>
+        <li class="complete"><a href="itemDone.php?id=3">пчелиный мед</a></li>
+        <li class="complete"><a href="itemDone.php?id=4">бальзамический уксус</a></li>
+      </ul>
+    </div>
+    <script src="js/event-delegation.js"></script>
+  </body>
+</html>
+```
+</details>
+
+<details> 
+<summary> event-delegation.js</summary>
+
+```js
+function getTarget(e) {                          // Объявляем функцию
+  if (!e) {                                      // Если объект события отсутствует 
+    e = window.event;                            // Используем объект event, применявшийся в старых версиях IE 
+  }
+  return e.target || e.srcElement;               // Получаем цель события
+}
+
+function itemDone(e) {                           // Объявляем функцию
+  // Удаляем элемент из списка
+  var target, elParent, elGrandparent;           // Объявляем переменные
+  target = getTarget(e);                         // Получаем ссылку того элемента, по которому был сделан щелчок
+  elParent = target.parentNode;                  // Получаем соответствующий элемент из этого списка
+  elGrandparent = target.parentNode.parentNode;  // Получаем соответствующий список
+  elGrandparent.removeChild(elParent);           // Удаляем элемент из списка
+
+  // Запрещаем переход по данной ссылке куда-либо с текущей страницы
+  if (e.preventDefault) {                        // Если метод preventDefault() применим 
+    e.preventDefault();                          // Используем preventDefault() 
+  } else {                                       // Иначе
+    e.returnValue = false;                       // Используем прием для старых версий IE 
+  }
+}
+
+// Создаем слушатели событий для вызова функции itemDone() при щелчке
+var el = document.getElementById('shoppingList');// Получаем список покупок
+
+if (el.addEventListener) {                       // Если слушатели событий применимы
+  el.addEventListener('click', function(e) {     // Добавляем слушатель событий щелчка
+    itemDone(e);                                 // Вызывается функция itemDone()
+  }, false);                                     // В потоке выполнения программы наступает фаза всплывания событий
+} else {                                         // Иначе
+  el.attachEvent('onclick', function(e) {        // Используем модель, применявшуюся в старых версиях IE: onclick
+    itemDone(e);                                 // Вызываем функцию itemDone()
+  });
+}
+```
+</details>
