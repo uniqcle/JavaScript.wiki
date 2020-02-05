@@ -251,3 +251,47 @@ if (el.addEventListener) {                       // Если слушатели 
 </details>
 
 ### On which element the event occurred
+
+Если при вызове функции необходимо определить на каком именно эл-те произошло событие, то удобнее всего пользоваться для этого свойством ```target``` объекта ```event```.
+Но также можно решить и с помощью ```this```
+
+#### Ключевое слово ```this```
+Ключевое слово ```this``` означает владельца функции. Оно означает тот элемент, на котором произошло событие. 
+Такой механизм работает, когда функции не сообщаются какие-либо параметры (и, соответственно, она не вызывается анонимной функции). 
+
+```js
+function checkUsername(){
+ var elMsg = document.getElementById('feedback');
+ if(this.value.length < 5){
+   elMsg.innerHTML = 'Имя слишком короткое';
+ } else {
+   elMsg.innerHTML = ''; 
+ }
+}
+
+var el = document.getElementById('username'); 
+el.addEventListener('blur', checkUsername; false); 
+```
+
+#### Использование параметров
+Если передаете функции параметры, то ```this``` больше не работает, т.к элемент, к которому был прикреплен слушатель событий, 
+уже не является владельцем функции - напротив, здесь мы имеем дело с анонимной функцией. 
+Можно сообщить функции тот элемент, на котором было вызвано событие, в качестве еще одного параметра. 
+
+В обоих случая оптимальный подход связан с использованием объекта ```event```. 
+
+```js
+function checkUsername(el, minLength){
+var elMsg = document.getElementById('feedback');
+if(el.value.length < minLength){
+  elMsg.innerHTML = 'Имя слишком короткое'; 
+} else {
+  elMsg.innerHTML = ''; 
+}
+}
+
+var el = document.getElementById('username');
+el.addEventListener('blur', function(){
+  checkUsername(el, 5);
+}, false);
+```  
