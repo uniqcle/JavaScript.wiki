@@ -63,6 +63,21 @@
 | ```resize``` | Размер окна браузера был изменен |
 | ```scroll``` | Пользователь прокрутил страницу вниз или вверх |
 
+<details> 
+<summary> Событие load</summary> 
+
+```js
+function setup() {                                  // Объявляем функцию
+  var textInput;                                    // Создаем переменную
+  textInput = document.getElementById('username');  // Получаем имя, введенное пользователем
+  textInput.focus();                                // Помещаем имя пользователя в фокус
+}
+
+window.addEventListener('load', setup, false); // Когда страница загрузится, вызываем функцию setup()
+```
+
+</details>
+
 ### Drag Events
 События, связанные с перетаскиваемым объектом (draggable target, исходный объект):
 
