@@ -1,6 +1,6 @@
 - [Form Object](https://github.com/uniqcle/JavaScript/wiki/Forms#form-object) 
 - [Buttons](https://github.com/uniqcle/JavaScript/wiki/Forms#buttons-button-submit-reset) ```button```, ```submit```, ```reset```
-- Input Fields
+- [Input Fields](https://github.com/uniqcle/JavaScript/wiki/Forms#input-fields-text-textarea) ```text```, ```textarea```
 - Checkboxes
 - Radio Buttons
 - Input Fields
