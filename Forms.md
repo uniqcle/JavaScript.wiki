@@ -22,9 +22,9 @@
 Для идентификации формы и ее элементов через javaScript можно воспользоваться двумя атрибутами: ```name``` и ```id```.
 
 ```js
-document.forms[0].                      // первый элемент массива форм
-document.getElementById("f").           // объект форма c id=f
-document.getElementsByTagName("f1").   // массив объектов с именем f1
+var form = document.forms[0].                      // первый элемент массива форм
+var form = document.getElementById("f").           // объект форма c id=f
+var form = document.getElementsByTagName("f1").   // массив объектов с именем f1
 ```
 #### Когда использовать name, а когда id?
 
