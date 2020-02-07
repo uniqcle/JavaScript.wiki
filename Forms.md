@@ -2,7 +2,7 @@
 - [Buttons](https://github.com/uniqcle/JavaScript/wiki/Forms#buttons-button-submit-reset) ```button```, ```submit```, ```reset```
 - [Input Fields](https://github.com/uniqcle/JavaScript/wiki/Forms#input-fields-text-textarea) ```text```, ```textarea```
 - [Checkboxes & Radio Buttons](https://github.com/uniqcle/JavaScript/wiki/Forms#checkboxes--radio-buttons) ```checkbox```, ```radio```
-- Select ```select```
+- [Select](https://github.com/uniqcle/JavaScript/wiki/Forms#select-select) ```select```
 
 <details> 
 <summary>  test  </summary> 
