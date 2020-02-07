@@ -47,7 +47,7 @@ var form = document.getElementsByTagName("f1").   // массив объекто
 свойству формы. 
 
 ```html
-<form name="f_name" method="get" action="">
+<form name="f_name" method="get" action="javascript: f()">
 
  <input name="i_name" size="30" type="text" value="текст">
 
