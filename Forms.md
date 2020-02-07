@@ -1,4 +1,5 @@
 - [Form Object](https://github.com/uniqcle/JavaScript/wiki/Forms#form-object) 
+- Button
 - Checkboxes
 - Radio Buttons
 - Input Fields
@@ -86,3 +87,5 @@ sName=1 или 2
 ```Reset()```  использование кнопки ```reset```
 
 > Метод submit() формы применяется для отправки формы из JavaScript-программы
+
+### Button
