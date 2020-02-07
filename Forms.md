@@ -8,11 +8,11 @@
 ### Form Object
 ```html
 <FORM
- NAME="Имя_формы"
- TARGET="Имя_окна"
- ACTION="Адрес_URL_CGI-приложения"
- METHOD="GET" или "POST"
- ENCTYPE="Кодировка_данных"
+ name="Имя_формы"
+ target="Имя_окна"
+ action="(англ. «действие») Файл на сервере с кодом для отработки отосланных данных"
+ method="GET" или "POST"
+ enctype="Кодировка_данных"
  onSubmit="Обработчик_события_Submit">
  . . .
  определение полей и органов управления
@@ -44,3 +44,36 @@ document.getElementsByTagName("f1").   // массив объектов с им�
 
 Второй набор свойств определяется набором полей и органов управления, входящих в состав формы. Для каждого такого элемента можно указать свое имя. Это позволяет обращаться к элементу не только через массив elements, но и как к отдельному
 свойству формы. 
+
+```html
+<form name="f_name" method="get" action="javascript:void(0);">
+ <input name="i_name" size="30" type="text" value="текст">
+ <textarea name="mess"></textarea>
+ <input type="checkbox" name="chName" id="chId" value="yes" />да
+ <input type="radio" name="rName" id="rId" value="yes" />да
+ <input type="file" name="fName" id="fId" />
+ <input type="password" name="pName" id="pId" />
+ <input type="hidden" name="hName" id="hId"  value=“hid"/> 
+ <select name="sName" id="sId" multiple="multiple" >
+   <option name="opt1Name" id="opt1Id" value="1">text1
+   <option name="opt2Name" id="opt2Id" value="2">text2
+ </select>
+</form>
+```
+При щелчке на кнопке ```submit``` данные на сервер будут пересылаться в форме переменная=значения в следующем формате:
+```phpt
+i_name = текст
+mess = ""
+chName= yes
+rName = yes
+fName = путь файла
+pName = ""
+hName= hid
+sName=1 или 2
+```
+
+#### Методы формы
+```Submit()```  использование кнопки ```submit```
+```Reset()```  использование кнопки ```reset```
+
+> Метод submit() формы применяется для отправки формы из JavaScript-программы
