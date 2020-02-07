@@ -312,3 +312,106 @@ enabledBox.addEventListener("click", onclick);
 | ```selected``` | Если элемент выбран - ```true```, в противном случае – ```false```. Свойство доступно и для записи, то есть с его помощью сценарий может выбрать элемент |
 | ```defaultSelected``` | Если параметр ```selected``` присутствует в определении элемента списка, свойство имеет значение ```true```, в противном случае – ```false```  |
 
+<details> 
+<summary>  Получим первый элемент списка</summary> 
+
+```html
+<form name="myForm">
+    <select name="language" size="4">
+        <option value="JS" selected="selected">JavaScript</option>
+        <option value="Java">Java</option>
+        <option value="CS">C#</option>
+        <option value="CPP">C++</option>
+    </select>
+</form>
+<script>
+var firstLanguage = myForm.language.options[0];
+document.write("Index: " + firstLanguage.index + "<br/>");
+document.write("Text: " + firstLanguage.text + "<br/>");
+document.write("Value: " + firstLanguage.value + "<br/>");
+</script>
+```
+
+</details> 
+
+<details> 
+<summary>  Добавление и удаление объектов списка</summary> 
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+</head>
+<body>
+<form name="myForm">
+    <select name="language" size="5">
+        <option value="JS" selected="selected">JavaScript</option>
+        <option value="Java">Java</option>
+        <option value="CS">C#</option>
+        <option value="CPP">C++</option>
+    </select>
+    <p><input type="text" name="textInput" placeholder="Введите текст" /></p>
+    <p><input type="text" name="valueInput" placeholder="Введите значение" /></p>
+    <p><input type="button" name="addButton" value="Добавить" /><input type="button" name="removeButton" value="Удалить" /></p>
+</form>
+ 
+<script>
+var addButton = myForm.addButton, 
+    removeButton = myForm.removeButton, 
+    languagesSelect = myForm.language;
+// обработчик добавления элемента
+function addOption(){
+    // получаем текст для элемента
+    var text = myForm.textInput.value;
+    // получаем значение для элемента
+    var value = myForm.valueInput.value;
+    // создаем новый элемента
+    var newOption = new Option(text, value);
+    languagesSelect.options[languagesSelect.options.length]=newOption;
+}
+// обработчик удаления элемент
+function removeOption(){
+     
+    var selectedIndex = languagesSelect.options.selectedIndex;
+    // удаляем элемент 
+    languagesSelect.options[selectedIndex] = null;
+}
+ 
+addButton.addEventListener("click", addOption);
+removeButton.addEventListener("click", removeOption);
+</script>
+</body>
+</html>
+```
+
+</details>
+
+<details> 
+<summary>  События select </summary> 
+
+```html
+<form name="myForm">
+    <select name="language" size="5">
+        <option value="JS" selected="selected">JavaScript</option>
+        <option value="Java">Java</option>
+        <option value="CS">C#</option>
+        <option value="CPP">C++</option>
+    </select>
+</form>
+<div id="selection"></div>
+<script>
+var languagesSelect = myForm.language;
+ 
+function changeOption(){
+     
+    var selection = document.getElementById("selection");
+    var selectedOption = languagesSelect.options[languagesSelect.selectedIndex];
+    selection.textContent = "Вы выбрали: " + selectedOption.text;
+}
+ 
+languagesSelect.addEventListener("change", changeOption);
+</script>
+```
+
+</details>
