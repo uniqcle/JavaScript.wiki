@@ -1,4 +1,4 @@
-- Form Object 
+- [Form Object](https://github.com/uniqcle/JavaScript/wiki/Forms#form-object) 
 - Checkboxes
 - Radio Buttons
 - Input Fields
