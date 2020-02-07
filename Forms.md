@@ -1,10 +1,16 @@
 - [Form Object](https://github.com/uniqcle/JavaScript/wiki/Forms#form-object) 
 - [Buttons](https://github.com/uniqcle/JavaScript/wiki/Forms#buttons-button-submit-reset) ```button```, ```submit```, ```reset```
+- Input Fields
 - Checkboxes
 - Radio Buttons
 - Input Fields
 - Dropdowns (Select Elements)
 - Text Areas
+
+<details> 
+<summary>  test  </summary> 
+
+</details> 
 
 ### Form Object
 ```html
@@ -131,7 +137,6 @@ szTxt=document.frm.btn.value;
 |----------|:--------------|  
 | ```click()``` | Вызов этого метода тождественен щелчку мышкой по кнопке | 
 
-<details> 
-<summary>  test  </summary> 
 
-</details> 
+
+### Input Fields ```text```, ```textarea```
