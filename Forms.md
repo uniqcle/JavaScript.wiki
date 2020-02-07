@@ -106,6 +106,7 @@ sName=1 или 2
 var formObject = document.forms[0];
 var elems = formObject.elements.age;
 alert(elems[0].value); // 10, первый input
+var elemAge = formObject.elements["age"];
 </script>
 
 szTxt=document.frm.btn.value;
