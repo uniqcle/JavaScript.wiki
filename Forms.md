@@ -193,7 +193,7 @@ szTxt=document.frm.btn.value;
 
 > Там хранится только тот HTML, который был изначально на странице, а не текущее значение.
 
-### Checkboxes & Radio Buttons 
+### Checkboxes & Radio Buttons ```checkbox```, ```radio```
 
 ```checkbox```
 ```js
@@ -259,4 +259,4 @@ enabledBox.addEventListener("click", onclick);
 
 > Свойства и методы ```checkbox``` и ```radio``` идентичны! Добавляется ```length``` Количество переключателей типа ```radio```, определенных в группе с именем, заданным параметром ```name```
 
-### Select
+### Select ```select```
