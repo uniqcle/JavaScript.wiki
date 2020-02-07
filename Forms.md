@@ -46,18 +46,27 @@ document.getElementsByTagName("f1").   // массив объектов с им�
 свойству формы. 
 
 ```html
-<form name="f_name" method="get" action="javascript:void(0);">
+<form name="f_name" method="get" action="">
+
  <input name="i_name" size="30" type="text" value="текст">
+
  <textarea name="mess"></textarea>
+
  <input type="checkbox" name="chName" id="chId" value="yes" />да
+
  <input type="radio" name="rName" id="rId" value="yes" />да
+
  <input type="file" name="fName" id="fId" />
+
  <input type="password" name="pName" id="pId" />
+
  <input type="hidden" name="hName" id="hId"  value=“hid"/> 
+
  <select name="sName" id="sId" multiple="multiple" >
    <option name="opt1Name" id="opt1Id" value="1">text1
    <option name="opt2Name" id="opt2Id" value="2">text2
  </select>
+
 </form>
 ```
 При щелчке на кнопке ```submit``` данные на сервер будут пересылаться в форме переменная=значения в следующем формате:
