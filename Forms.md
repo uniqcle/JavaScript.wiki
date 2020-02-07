@@ -4,11 +4,6 @@
 - [Checkboxes & Radio Buttons](https://github.com/uniqcle/JavaScript/wiki/Forms#checkboxes--radio-buttons-checkbox-radio) ```checkbox```, ```radio```
 - [Select](https://github.com/uniqcle/JavaScript/wiki/Forms#select-select) ```select```
 
-<details> 
-<summary>  test  </summary> 
-
-</details> 
-
 ### Form Object
 ```html
 <FORM
