@@ -46,6 +46,9 @@ var form = document.getElementsByTagName("f1").   // массив объекто
 Второй набор свойств определяется набором полей и органов управления, входящих в состав формы. Для каждого такого элемента можно указать свое имя. Это позволяет обращаться к элементу не только через массив elements, но и как к отдельному
 свойству формы. 
 
+<details> 
+<summary>  Форма с полями </summary> 
+
 ```html
 <form name="f_name" method="get" action="javascript: f()">
 
@@ -67,9 +70,11 @@ var form = document.getElementsByTagName("f1").   // массив объекто
    <option name="opt1Name" id="opt1Id" value="1">text1
    <option name="opt2Name" id="opt2Id" value="2">text2
  </select>
-
 </form>
 ```
+
+</details>
+
 При щелчке на кнопке ```submit``` данные на сервер будут пересылаться в форме переменная=значения в следующем формате:
 ```phpt
 i_name = текст
@@ -88,6 +93,22 @@ sName=1 или 2
 
 > Метод submit() формы применяется для отправки формы из JavaScript-программы
 
+#### Обращение к элементам
+
+```js
+<form>
+  <input type="radio" name="age" value="10">
+  <input type="radio" name="age" value="20">
+</form>
+
+<script>
+var formObject = document.forms[0];
+var elems = formObject.elements.age;
+alert(elems[0].value); // 10, первый input
+</script>
+
+szTxt=document.frm.btn.value;
+```
 
 ### Buttons ```button```, ```submit```, ```reset```
 
