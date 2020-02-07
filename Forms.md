@@ -1,5 +1,5 @@
 - [Form Object](https://github.com/uniqcle/JavaScript/wiki/Forms#form-object) 
-- Button
+- Buttons ```button```, ```submit```, ```reset```
 - Checkboxes
 - Radio Buttons
 - Input Fields
