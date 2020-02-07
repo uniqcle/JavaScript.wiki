@@ -192,3 +192,46 @@ szTxt=document.frm.btn.value;
 > **Обратим внимание:** хоть элемент <textarea>...</textarea> и хранит своё значение как вложенный HTML, нам не следует использовать textarea.innerHTML для доступа к нему.
 
 > Там хранится только тот HTML, который был изначально на странице, а не текущее значение.
+
+### Checkboxes & Radio Buttons 
+
+```checkbox```
+```js
+<input type="checkbox"
+ name="Имя_переключателя_checkbox"
+ value="Значение"
+ checked
+ onClick="Обработчик_события">
+```
+Параметр ```value``` никак не влияет и на внешний вид переключателя на странице HTML. Если надо задать текст, поясняющий назначение переключателя, то он задается обычными средствами HTML.
+
+| Свойства |     Значение    |   
+|----------|:--------------|  
+| ```name``` | Имя объекта |
+| ```value``` | Значение checkbox |
+| ```checked``` | Состояние флажка: ```true``` - флажок установлен, ```false``` - флажок не установлен. |
+| ```defaultChecked``` | Отражает наличие атрибута CHECKED: ```true``` - есть, ```false``` - нет. |
+
+| Метод |     Значение    |   
+|----------|:--------------|  
+| ```click()``` | Вызов этого метода меняет состояние флажка. Устанавливается во включенное состояние. |
+
+```js
+<form name="myForm">
+    <input type="checkbox" name="enabled" checked><span>Включить</span>
+</form>
+<div id="printBlock"></div>
+<script>
+var enabledBox = document.myForm.enabled;
+ 
+function onclick(e){
+    var printBlock = document.getElementById("printBlock");
+    var enabled = e.target.checked;
+    printBlock.textContent = enabled;
+}
+ 
+enabledBox.addEventListener("click", onclick);
+</script>
+```
+
+```radio```
