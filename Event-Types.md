@@ -191,6 +191,42 @@ window.addEventListener('load', setup, false); // Когда страница з
 
 </details>
 
+<details> 
+<summary> Событие unload</summary> 
+
+```js
+function setup() {
+  var textInput;
+  textInput = document.getElementById('message');
+  textInput.focus();
+}
+
+window.addEventListener('DOMContentLoaded', setup, false);
+
+window.addEventListener('beforeunload', function(event) {
+  // Пример обновлен для обеспечения кросс-браузерной совместимости (по рекомендации MDN)
+  var message = 'Вы ввели данные, которые не будут сохранены';
+  event.returnValue = message;
+  return message;
+});
+
+//ИЛИ ТАК
+
+/*
+window.onbeforeunload = function(e) {
+  var dialogText = 'Dialog text here';
+  e.returnValue = dialogText;
+  return dialogText;
+};
+
+Когда это событие возвращает (или выставляет свойство returnValue)  значение, 
+отличное от null или undefined, пользователю предлагается подтвердить unload 
+страницы в prompt 
+*/
+```
+
+</details>
+
 ### DOM Events
 События, связанные с изменением DOM-элементов (добавление/удаление).
 
