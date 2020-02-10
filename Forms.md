@@ -254,7 +254,7 @@ enabledBox.addEventListener("click", onclick);
 > Свойства и методы ```checkbox``` и ```radio``` идентичны! Добавляется ```length``` Количество переключателей типа ```radio```, определенных в группе с именем, заданным параметром ```name```
 
 <details> 
-<summary>  Элементы checkbox </summary> 
+<summary>  Элементы radio </summary> 
 
 ```js
     var elForm = document.forms['myform']; 
