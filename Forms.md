@@ -431,6 +431,7 @@ languagesSelect.addEventListener("change", changeOption);
 <details> 
 <summary>  Использование событий form </summary> 
 
+```js
 var elForm, elSelectPackage, elPackageHint, elTerms, elTermsHint; // Объявляем переменные
 elForm          = document.getElementById('formSignup');          // Сохраняем элементы
 elSelectPackage = document.getElementById('package');
@@ -457,5 +458,6 @@ function checkTerms(event) {                             // Объявляем �
 //Создаем слушатели событий: событие submit вызывает checkTerms(), событие change вызывает packageHint()
 elForm.addEventListener('submit', checkTerms, false);
 elSelectPackage.addEventListener('change', packageHint, false);
+```
 
 </details>
