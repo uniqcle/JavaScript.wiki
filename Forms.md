@@ -280,9 +280,8 @@ enabledBox.addEventListener("click", onclick);
  onBlur="Обработчик_события"
  onChange="Обработчик_события"
  onFocus="Обработчик_события">
-35
- <option value="Значение" selected>Строка 1
- <option value="Значение">Строка 2
+ <option value="Значение" selected>Строка 1</option>
+ <option value="Значение">Строка 2</option>
  ...
 </select>
 ```
