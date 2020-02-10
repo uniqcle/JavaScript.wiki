@@ -2,6 +2,7 @@
 * [Keyboard Events](https://github.com/uniqcle/JavaScript/wiki/Event-Types#keyboard-events)
 * [Form Events](https://github.com/uniqcle/JavaScript/wiki/Event-Types#form-events)
 * [Frame/Object Events](https://github.com/uniqcle/JavaScript/wiki/Event-Types#frameobject-events)
+* DOM Events
 * [Drag Events](https://github.com/uniqcle/JavaScript/wiki/Event-Types#drag-events)
 * [Clipboard Events](https://github.com/uniqcle/JavaScript/wiki/Event-Types#clipboard-events)
 * Animation Events
@@ -189,6 +190,17 @@ window.addEventListener('load', setup, false); // Когда страница з
 ```
 
 </details>
+
+### DOM Events
+События, связанные с изменением DOM-элементов (добавление/удаление).
+
+| Событие  |     Описание    |   
+|----------|:--------------|  
+| ```DOMNodeInserted``` | Срабатывает, когда дерево DOM вставляет узел - например, при помощи метода ```appendChild```, ```replaceChild```, ```insertBefore``` |
+| ```DOMNodeRemoved``` | Срабатывает, когда из дерева DOM удалятся элемент - например, при помощи методов ```removeChild()```, ```replaceChild()``` |
+| ```DOMSubtreeModified``` | Срабатывает при изменении структуры дерева DOM (только после 2-х вышеупомянутых событий) |
+| ```DOMNodeInsertedIntoDocument``` | Срабатывает, когда узел вставляется в дерево DOM как потомок другого узла, уже имеющегося в документе.  |
+| ```DOMNodeRemovedFromDocument``` | Срабатывает, когда из дерева DOM удаляется узел, а его родительский узел остается в документе |
 
 ### Drag Events
 События, связанные с перетаскиваемым объектом (draggable target, исходный объект):
