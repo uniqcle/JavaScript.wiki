@@ -4,7 +4,7 @@
 - Function-expression. Anonymous
 - Function-expression Immediately Called
 - Arrow Function
-- setTimeout/setInterval
+- ```setTimeout```/```setInterval```
 
 ### Simple Function
 ```javascript
