@@ -42,3 +42,4 @@
 * **Tasks**
   - [Спец.акция на отель](https://github.com/uniqcle/JavaScript/wiki/Sale-Hotel)
   - [JS Examples](https://www.tutorialrepublic.com/javascript-examples.php)
+  - [HowTo](https://www.w3schools.com/howto/default.asp)
