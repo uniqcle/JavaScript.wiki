@@ -1,4 +1,4 @@
-### Простая функция
+### Simple Function
 ```javascript
 // Создаем переменную с именем msg для хранения сообщения
 var msg = 'Подпишитесь на нашу рассылку и получите скидку 10%!';
@@ -25,7 +25,7 @@ function getSize(width, height, depth){
 var areaOne = getSize(3, 2, 5)[0]; 
 var volumeOne = getSize(3, 2, 1)[1];
 ```
-### Функция-выражение. Именованная.
+### Function-expression. Named.
 ```js
 function getSize(width, height){
 	return width * height; 
@@ -33,7 +33,7 @@ function getSize(width, height){
 
 var size = getSize(2, 3); 
 ```
-### Функция-выражение. Анонимная.
+### Function-expression. Anonymous
 ```js
 var size = function(width, height){
 	return width*height; 
@@ -67,7 +67,7 @@ var area = (function(){
 
 - Используются в качестве обертки вокруг определенного кода. Любые переменные, объявляемые внутри такой анонимной ф-ии, фактически оказываются защищены от переменных из других сценариев, которые могут иметь те же имена. 
 
-### Стрелочная функция
+### Arrow Function
 ```js
 //JavaScript
 function (x) { return x*x; }
@@ -98,3 +98,5 @@ x+y;
 ```
 
 Захватывают this из окружающего контекста
+
+### setTimeout и setInterval
