@@ -29,7 +29,7 @@
   - [Props & Attributes](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes)
 * **Events**
   - [Event Types](https://github.com/uniqcle/JavaScript/wiki/Event-Types)
-  - [addEventListener()](https://github.com/uniqcle/JavaScript/wiki/on%5Bevent%5D-or-addEventListener())
+  - [addEventListener](https://github.com/uniqcle/JavaScript/wiki/on%5Bevent%5D-or-addEventListener())
   - [Event Flow](https://github.com/uniqcle/JavaScript/wiki/Event-Flow)
   - [Event Object](https://github.com/uniqcle/JavaScript/wiki/Event-Object)
 * Ajax & JSON
