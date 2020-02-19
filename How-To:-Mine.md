@@ -1,0 +1,1 @@
+- [Sale Hotel](https://github.com/uniqcle/JavaScript/wiki/Sale-Hotel)
