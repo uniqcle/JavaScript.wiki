@@ -40,6 +40,6 @@
 * **Links**
   - [Учебник JavaScript](https://itchief.ru/javascript/)
 * **Tasks**
-  - [Спец.акция на отель](https://github.com/uniqcle/JavaScript/wiki/Sale-Hotel)
+  - [Mine](https://github.com/uniqcle/JavaScript/wiki/How-To:-Mine)
   - [JS Examples](https://www.tutorialrepublic.com/javascript-examples.php)
   - [HowTo](https://www.w3schools.com/howto/default.asp)
