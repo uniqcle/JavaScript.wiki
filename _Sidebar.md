@@ -24,9 +24,9 @@
 * **DOM**
   - [Nodes](https://github.com/uniqcle/JavaScript/wiki/DOM-Nodes)
   - [Get Elements](https://github.com/uniqcle/JavaScript/wiki/Get-Elements)
-  - [Get/Set Content of Node](https://github.com/uniqcle/JavaScript/wiki/Get-Set-Content-of-Node)
+  - [Content](https://github.com/uniqcle/JavaScript/wiki/Get-Set-Content-of-Node)
   - [Add/Remove Element](https://github.com/uniqcle/JavaScript/wiki/Add-Remove-Replace-Element)
-  - [Props & Attributes](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes)
+  - [Props/Attributes](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes)
 * **Events**
   - [Event Types](https://github.com/uniqcle/JavaScript/wiki/Event-Types)
   - [addEventListener](https://github.com/uniqcle/JavaScript/wiki/on%5Bevent%5D-or-addEventListener())
