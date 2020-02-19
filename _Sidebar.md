@@ -21,7 +21,7 @@
   - [Math](https://github.com/uniqcle/JavaScript/wiki/Math-Object)
   - [Date](https://github.com/uniqcle/JavaScript/wiki/Date-Object)
   - [Forms](https://github.com/uniqcle/JavaScript/wiki/Forms) 
-* **DOM**
+* **DOM Manipulating**
   - [Nodes](https://github.com/uniqcle/JavaScript/wiki/DOM-Nodes)
   - [Get Elements](https://github.com/uniqcle/JavaScript/wiki/Get-Elements)
   - [Add/Remove Element](https://github.com/uniqcle/JavaScript/wiki/Add-Remove-Replace-Element)
