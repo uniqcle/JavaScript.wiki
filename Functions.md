@@ -12,7 +12,7 @@ function updateMessage() {
 // Вызываем функцию
 updateMessage();
 ```
-### Возврат массива
+### Return Array
 ```javascript
 function getSize(width, height, depth){
 	var area = width * height; 
