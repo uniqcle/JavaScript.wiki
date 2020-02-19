@@ -38,7 +38,7 @@
   - [jQuery](https://github.com/uniqcle/jQuery/wiki)
   - NodeJS
 * **Links**
-  - [Учебник JavaScript](https://itchief.ru/javascript/)
+  - [Учебник JS](https://itchief.ru/javascript/)
 * **Tasks**
   - [Mine](https://github.com/uniqcle/JavaScript/wiki/How-To:-Mine)
   - [JS Examples](https://www.tutorialrepublic.com/javascript-examples.php)
