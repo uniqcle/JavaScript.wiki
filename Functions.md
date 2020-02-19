@@ -1,3 +1,11 @@
+- Simple Function
+- Return Array
+- Function-expression. Named
+- Function-expression. Anonymous
+- Function-expression Immediately Called
+- Arrow Function
+- setTimeout/setInterval
+
 ### Simple Function
 ```javascript
 // Создаем переменную с именем msg для хранения сообщения
@@ -99,4 +107,4 @@ x+y;
 
 Захватывают this из окружающего контекста
 
-### setTimeout и setInterval
+### ```setTimeout()```/```setInterval()```
