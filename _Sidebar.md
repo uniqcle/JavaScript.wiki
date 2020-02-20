@@ -95,3 +95,60 @@ API Interfaces
 ---
 
 ## jQuery
+
+<details> 
+<summary> Intro </summary> 
+
+  - [Resource jQuery](https://github.com/uniqcle/jQuery/wiki/Resource-jQuery)
+  - [jQuery Object](https://github.com/uniqcle/jQuery/wiki/jQuery()-$())
+
+</details>
+
+<details> 
+<summary> Selecting Elements </summary> 
+
+  - [By Tag, ID, Class](https://github.com/uniqcle/jQuery/wiki/Tags,-IDs,-Class-Selectors)
+  - [By Attribtues](https://github.com/uniqcle/jQuery/wiki/Attribtues-Selectors)
+  - [Form Selectors](https://github.com/uniqcle/jQuery/wiki/Form-Selectors)
+  - [Filter Selectors](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors)
+  - [Filter Methods](https://github.com/uniqcle/jQuery/wiki/Filter-Methods)
+
+</details> 
+
+<details> 
+<summary> Manipulating </summary> 
+
+  - [$.each()/.each()](https://github.com/uniqcle/jQuery/wiki/each)
+  - [Element](https://github.com/uniqcle/jQuery/wiki/Manipulating-jQuery-Element)
+  - [Content](https://github.com/uniqcle/jQuery/wiki/Get-Set-Content)
+  - [Attributes](https://github.com/uniqcle/jQuery/wiki/Manipulating-jQuery-Attributes)
+  - [DOM Props](https://github.com/uniqcle/jQuery/wiki/DOM-Props)
+  - [Class](https://github.com/uniqcle/jQuery/wiki/Manipulating-jQuery-Class)
+  - [CSS Styles](https://github.com/uniqcle/jQuery/wiki/Manipulating-jQuery-CSS-Styles)
+
+</details> 
+
+<details> 
+<summary> Events </summary> 
+
+  - [.on()](https://github.com/uniqcle/jQuery/wiki/.on(event,-handler))
+  - [Event Types](https://github.com/uniqcle/jQuery/wiki/Event-Types)
+
+</details> 
+
+<details> 
+<summary> Effects </summary> 
+
+  - [Animation](https://github.com/uniqcle/jQuery/wiki/Animation-jQuery)
+  - [Custom](https://github.com/uniqcle/jQuery/wiki/Custom-Animation-jQuery)
+
+</details>
+
+<details> 
+<summary> Ajax/JSON </summary> 
+
+  - [Ajax Intro](https://github.com/uniqcle/jQuery/wiki/AJAX-Intro)
+
+</details>
+
+[Плагины](https://github.com/uniqcle/jQuery/wiki/Plugins)
