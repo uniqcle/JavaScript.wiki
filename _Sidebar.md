@@ -1,5 +1,16 @@
 ## JavaScript
 
+<details> 
+<summary> Basic </summary> 
+
+  - [variables](https://github.com/uniqcle/JavaScript/wiki/Variables)
+  - [arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays)
+  - [functions](https://github.com/uniqcle/JavaScript/wiki/Functions)
+  - [if...else, switch](https://github.com/uniqcle/JavaScript/wiki/if...else,-switch())
+  - [for, while, do while](https://github.com/uniqcle/JavaScript/wiki/for,-while,-do...while,-for...in)
+
+</details>
+
 * **Basic**  
   - [variables](https://github.com/uniqcle/JavaScript/wiki/Variables)
   - [arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays)
