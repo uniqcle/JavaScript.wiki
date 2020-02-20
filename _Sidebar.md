@@ -92,8 +92,6 @@ API Interfaces
 
 </details>
 
----
-
 ## jQuery
 
 <details> 
