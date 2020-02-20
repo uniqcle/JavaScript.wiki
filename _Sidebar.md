@@ -1,3 +1,5 @@
+## JavaScript
+
 * **Basic**  
   - [variables](https://github.com/uniqcle/JavaScript/wiki/Variables)
   - [arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays)
@@ -43,3 +45,5 @@
   - [Mine](https://github.com/uniqcle/JavaScript/wiki/How-To:-Mine)
   - [JS Examples](https://www.tutorialrepublic.com/javascript-examples.php)
   - [HowTo](https://www.w3schools.com/howto/default.asp)
+---
+# jQuery
