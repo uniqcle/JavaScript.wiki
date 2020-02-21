@@ -68,30 +68,6 @@ Ajax & JSON
 
 API Interfaces
 
-<details> 
-<summary> Libs & Frameworks </summary> 
-
-  - [jQuery](https://github.com/uniqcle/jQuery/wiki)
-  - NodeJS
-
-</details>
-
-<details> 
-<summary> Links </summary> 
-
-  - [Учебник JS](https://itchief.ru/javascript/)
-
-</details>
-
-<details> 
-<summary> Tasks </summary>  
-
-  - [Mine](https://github.com/uniqcle/JavaScript/wiki/How-To:-Mine)
-  - [JS Examples](https://www.tutorialrepublic.com/javascript-examples.php)
-  - [HowTo](https://www.w3schools.com/howto/default.asp)
-
-</details>
-
 ## jQuery
 
 <details> 
@@ -150,3 +126,29 @@ API Interfaces
 </details>
 
 [Плагины](https://github.com/uniqcle/jQuery/wiki/Plugins)
+
+### Additional Info
+
+<details> 
+<summary> Libs & Frameworks </summary> 
+
+  - [jQuery](https://github.com/uniqcle/jQuery/wiki)
+  - NodeJS
+
+</details>
+
+<details> 
+<summary> Links </summary> 
+
+  - [Учебник JS](https://itchief.ru/javascript/)
+
+</details>
+
+<details> 
+<summary> Tasks </summary>  
+
+  - [Mine](https://github.com/uniqcle/JavaScript/wiki/How-To:-Mine)
+  - [JS Examples](https://www.tutorialrepublic.com/javascript-examples.php)
+  - [HowTo](https://www.w3schools.com/howto/default.asp)
+
+</details>
