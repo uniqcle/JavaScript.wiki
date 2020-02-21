@@ -64,9 +64,14 @@
 
 </details> 
 
-Ajax & JSON
+<details> 
 
-API Interfaces
+<summary> API Interfaces </summary> 
+
+  - Ajax
+  - Web Storage
+
+</details> 
 
 ## jQuery
 
