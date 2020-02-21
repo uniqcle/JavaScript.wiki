@@ -131,8 +131,6 @@
 
 </details>
 
-[Плагины](https://github.com/uniqcle/jQuery/wiki/Plugins)
-
 ### Additional Info
 
 <details> 
@@ -147,6 +145,7 @@
 <summary> Links </summary> 
 
   - [Учебник JS](https://itchief.ru/javascript/)
+  - [jQuery Plugins](https://github.com/uniqcle/jQuery/wiki/Plugins)
 
 </details>
 
