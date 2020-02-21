@@ -70,6 +70,7 @@
 
   - Ajax
   - Web Storage
+  - Google Maps API
 
 </details> 
 
