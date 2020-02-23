@@ -1,8 +1,8 @@
 HTML-атрибуты - это такие сущности, которые используются для установления различных характеристик HTML элементам.
-- [Get Attribute](https://github.com/uniqcle/jQuery/wiki/Manipulating-jQuery-Attributes#get-attribute)
-- [Set/Update Attribute](https://github.com/uniqcle/jQuery/wiki/Manipulating-jQuery-Attributes#setupdate-attribute)
-- [Remove Attribute](https://github.com/uniqcle/jQuery/wiki/Manipulating-jQuery-Attributes#remove-attribute)
-- [Data-Attributes](https://github.com/uniqcle/jQuery/wiki/Manipulating-jQuery-Attributes#data-attributes)
+- [Get Attribute](https://github.com/uniqcle/JavaScript/wiki/Manipulating-jQuery-Attributes#get-attribute)
+- [Set/Update Attribute](https://github.com/uniqcle/JavaScript/wiki/Manipulating-jQuery-Attributes#setupdate-attribute)
+- [Remove Attribute](https://github.com/uniqcle/JavaScript/wiki/Manipulating-jQuery-Attributes#remove-attribute)
+- [Data-Attributes](https://github.com/uniqcle/JavaScript/wiki/Manipulating-jQuery-Attributes#data-attributes)
 
 При строительстве DOM теги становятся объектами (узлами), а HTML-атрибуты - свойствами этих узлов.
 
