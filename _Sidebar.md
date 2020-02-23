@@ -121,7 +121,7 @@
 <summary> Effects </summary> 
 
   - [Animation](https://github.com/uniqcle/JavaScript/wiki/Animation-jQuery)
-  - [Custom](https://github.com/uniqcle/jQuery/wiki/Custom-Animation-jQuery)
+  - [Custom](https://github.com/uniqcle/JavaScript/wiki/Custom-Animation-jQuery)
 
 </details>
 
@@ -133,14 +133,6 @@
 </details>
 
 ### Additional Info
-
-<details> 
-<summary> Libs & Frameworks </summary> 
-
-  - [jQuery](https://github.com/uniqcle/jQuery/wiki)
-  - NodeJS
-
-</details>
 
 <details> 
 <summary> Links </summary> 
