@@ -128,7 +128,7 @@
 <details> 
 <summary> Ajax/JSON </summary> 
 
-  - [Ajax Intro](https://github.com/uniqcle/jQuery/wiki/AJAX-Intro)
+  - [Ajax Intro](https://github.com/uniqcle/JavaScript/wiki/AJAX-Intro)
 
 </details>
 
