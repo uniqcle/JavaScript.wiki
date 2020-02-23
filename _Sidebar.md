@@ -120,7 +120,7 @@
 <details> 
 <summary> Effects </summary> 
 
-  - [Animation](https://github.com/uniqcle/jQuery/wiki/Animation-jQuery)
+  - [Animation](https://github.com/uniqcle/JavaScript/wiki/Animation-jQuery)
   - [Custom](https://github.com/uniqcle/jQuery/wiki/Custom-Animation-jQuery)
 
 </details>
