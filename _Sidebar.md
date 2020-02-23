@@ -80,7 +80,7 @@
 <details> 
 <summary> Intro </summary> 
 
-  - [Resource jQuery](https://github.com/uniqcle/jQuery/wiki/Resource-jQuery)
+  - [Resource jQuery](https://github.com/uniqcle/JavaScript/wiki/Resource-jQuery)
   - [jQuery Object](https://github.com/uniqcle/jQuery/wiki/jQuery()-$())
 
 </details>
