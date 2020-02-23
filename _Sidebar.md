@@ -113,7 +113,7 @@
 <summary> Events </summary> 
 
   - [.on()](https://github.com/uniqcle/JavaScript/wiki/.on(event,-handler)))
-  - [Event Types](https://github.com/uniqcle/jQuery/wiki/Event-Types)
+  - [Event Types](https://github.com/uniqcle/JavaScript/wiki/Event-jQuery-Types)
 
 </details> 
 
