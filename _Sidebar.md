@@ -101,7 +101,7 @@
 
   - [$.each()/.each()](https://github.com/uniqcle/JavaScript/wiki/each)
   - [Element](https://github.com/uniqcle/JavaScript/wiki/Manipulating-jQuery-Element)
-  - [Content](https://github.com/uniqcle/jQuery/wiki/Get-Set-Content)
+  - [Content](https://github.com/uniqcle/JavaScript/wiki/Get-Set-Content)
   - [Attributes](https://github.com/uniqcle/jQuery/wiki/Manipulating-jQuery-Attributes)
   - [DOM Props](https://github.com/uniqcle/jQuery/wiki/DOM-Props)
   - [Class](https://github.com/uniqcle/jQuery/wiki/Manipulating-jQuery-Class)
