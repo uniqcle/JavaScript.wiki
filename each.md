@@ -1,7 +1,7 @@
-- [jQuery.each()](https://github.com/uniqcle/jQuery/wiki/each#jqueryeach)
-- [break ```return false```](https://github.com/uniqcle/jQuery/wiki/each#break-return-false)
-- [continue ```return```](https://github.com/uniqcle/jQuery/wiki/each#continue-return)
-- [Method ```.each()```](https://github.com/uniqcle/jQuery/wiki/each#method-each)
+- [jQuery.each()](https://github.com/uniqcle/JavaScript/wiki/each#jqueryeach)
+- [break ```return false```](https://github.com/uniqcle/JavaScript/wiki/each#break-return-false)
+- [continue ```return```](https://github.com/uniqcle/JavaScript/wiki/each#continue-return)
+- [Method ```.each()```](https://github.com/uniqcle/JavaScript/wiki/each#method-each)
 
 В библиотеке jQuery имеются 2 разные сущности с названием each.
 
