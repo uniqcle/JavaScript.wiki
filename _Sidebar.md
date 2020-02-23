@@ -105,7 +105,7 @@
   - [Attributes](https://github.com/uniqcle/JavaScript/wiki/Manipulating-jQuery-Attributes)
   - [DOM Props](https://github.com/uniqcle/JavaScript/wiki/DOM-Props)
   - [Class](https://github.com/uniqcle/JavaScript/wiki/Manipulating-jQuery-Class)
-  - [CSS Styles](https://github.com/uniqcle/jQuery/wiki/Manipulating-jQuery-CSS-Styles)
+  - [CSS Styles](https://github.com/uniqcle/JavaScript/wiki/Manipulating-jQuery-CSS-Styles)
 
 </details> 
 
