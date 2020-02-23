@@ -1,35 +1,35 @@
 - Базовые фильтры jQuery 
-[```:animated```](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors#animated), 
-[```:eq(index)```](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors#eqindex), 
-[```:even```](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors#even), 
-[```:odd```](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors#odd), 
-[```:first```](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors#first), 
-[```:last```](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors#last), 
-[```:focus```](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors#focus), 
-[```:gt(index)```](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors#gtindex), 
-[```:lt(index)```](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors#ltindex), 
-[```:header```](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors#header), 
-[```:lang()```](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors#lang), 
-[```:not(selector)```](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors#notselector),
+[```:animated```](https://github.com/uniqcle/JavaScript/wiki/Filter-Selectors#animated), 
+[```:eq(index)```](https://github.com/uniqcle/JavaScript/wiki/Filter-Selectors#eqindex), 
+[```:even```](https://github.com/uniqcle/JavaScript/wiki/Filter-Selectors#even), 
+[```:odd```](https://github.com/uniqcle/JavaScript/wiki/Filter-Selectors#odd), 
+[```:first```](https://github.com/uniqcle/JavaScript/wiki/Filter-Selectors#first), 
+[```:last```](https://github.com/uniqcle/JavaScript/wiki/Filter-Selectors#last), 
+[```:focus```](https://github.com/uniqcle/JavaScript/wiki/Filter-Selectors#focus), 
+[```:gt(index)```](https://github.com/uniqcle/JavaScript/wiki/Filter-Selectors#gtindex), 
+[```:lt(index)```](https://github.com/uniqcle/JavaScript/wiki/Filter-Selectors#ltindex), 
+[```:header```](https://github.com/uniqcle/JavaScript/wiki/Filter-Selectors#header), 
+[```:lang()```](https://github.com/uniqcle/JavaScript/wiki/Filter-Selectors#lang), 
+[```:not(selector)```](https://github.com/uniqcle/JavaScript/wiki/Filter-Selectors#notselector),
 - Дочерние фильтры 
-[```:first-child```](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors#first-child), 
-[```:last-child```](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors#last-child), 
-[```:nth-child(N|odd|even|formula)```](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors#nth-childnoddevenformula), 
-[```:nth-last-child(N|odd|even|formula)```](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors#nth-last-childnoddevenformula), 
-[```:first-of-type```](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors#first-of-type), 
-[```:last-of-type```](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors#last-of-type), 
-[```:nth-of-type(N|odd|even|formula)```](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors#nth-of-typenoddevenformula), 
-[```:nth-last-of-type(N|odd|even|formula)```](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors#nth-last-of-typenoddevenformula), 
-[```:only-child```](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors#only-child), 
-[```:only-of-type```](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors#only-of-type) 
+[```:first-child```](https://github.com/uniqcle/JavaScript/wiki/Filter-Selectors#first-child), 
+[```:last-child```](https://github.com/uniqcle/JavaScript/wiki/Filter-Selectors#last-child), 
+[```:nth-child(N|odd|even|formula)```](https://github.com/uniqcle/JavaScript/wiki/Filter-Selectors#nth-childnoddevenformula), 
+[```:nth-last-child(N|odd|even|formula)```](https://github.com/uniqcle/JavaScript/wiki/Filter-Selectors#nth-last-childnoddevenformula), 
+[```:first-of-type```](https://github.com/uniqcle/JavaScript/wiki/Filter-Selectors#first-of-type), 
+[```:last-of-type```](https://github.com/uniqcle/JavaScript/wiki/Filter-Selectors#last-of-type), 
+[```:nth-of-type(N|odd|even|formula)```](https://github.com/uniqcle/JavaScript/wiki/Filter-Selectors#nth-of-typenoddevenformula), 
+[```:nth-last-of-type(N|odd|even|formula)```](https://github.com/uniqcle/JavaScript/wiki/Filter-Selectors#nth-last-of-typenoddevenformula), 
+[```:only-child```](https://github.com/uniqcle/JavaScript/wiki/Filter-Selectors#only-child), 
+[```:only-of-type```](https://github.com/uniqcle/JavaScript/wiki/Filter-Selectors#only-of-type) 
 - Фильтры контента 
-[```:contains()```](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors#contains), 
-[```:empty```](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors#empty), 
-[```:has()```](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors#has), 
-[```:parent```](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors#parent)
+[```:contains()```](https://github.com/uniqcle/JavaScript/wiki/Filter-Selectors#contains), 
+[```:empty```](https://github.com/uniqcle/JavaScript/wiki/Filter-Selectors#empty), 
+[```:has()```](https://github.com/uniqcle/JavaScript/wiki/Filter-Selectors#has), 
+[```:parent```](https://github.com/uniqcle/JavaScript/wiki/Filter-Selectors#parent)
 - Фильтры видимости 
-[```:hidden```](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors#hidden), 
-[```:visible```](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors#visible)
+[```:hidden```](https://github.com/uniqcle/JavaScript/wiki/Filter-Selectors#hidden), 
+[```:visible```](https://github.com/uniqcle/JavaScript/wiki/Filter-Selectors#visible)
 
 
 ```.filter()``` фильтрует набор выбранных элементов. 
