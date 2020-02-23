@@ -90,7 +90,7 @@
 
   - [By Tag, ID, Class](https://github.com/uniqcle/JavaScript/wiki/Tags,-IDs,-Class-Selectors)
   - [By Attribtues](https://github.com/uniqcle/JavaScript/wiki/Attribtues-Selectors)
-  - [Form Selectors](https://github.com/uniqcle/jQuery/wiki/Form-Selectors)
+  - [Form Selectors](https://github.com/uniqcle/JavaScript/wiki/Form-Selectors)
   - [Filter Selectors](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors)
   - [Filter Methods](https://github.com/uniqcle/jQuery/wiki/Filter-Methods)
 
