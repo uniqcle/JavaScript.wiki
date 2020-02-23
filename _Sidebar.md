@@ -81,7 +81,7 @@
 <summary> Intro </summary> 
 
   - [Resource jQuery](https://github.com/uniqcle/JavaScript/wiki/Resource-jQuery)
-  - [jQuery Object](https://github.com/uniqcle/jQuery/wiki/jQuery()-$())
+  - [jQuery Object](https://github.com/uniqcle/JavaScript/wiki/jQuery()-$())
 
 </details>
 
