@@ -88,7 +88,7 @@
 <details> 
 <summary> Selecting Elements </summary> 
 
-  - [By Tag, ID, Class](https://github.com/uniqcle/jQuery/wiki/Tags,-IDs,-Class-Selectors)
+  - [By Tag, ID, Class](https://github.com/uniqcle/JavaScript/wiki/Tags,-IDs,-Class-Selectors)
   - [By Attribtues](https://github.com/uniqcle/jQuery/wiki/Attribtues-Selectors)
   - [Form Selectors](https://github.com/uniqcle/jQuery/wiki/Form-Selectors)
   - [Filter Selectors](https://github.com/uniqcle/jQuery/wiki/Filter-Selectors)
