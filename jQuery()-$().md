@@ -1,10 +1,10 @@
-* [jQuery(selector [,context])](https://github.com/uniqcle/jQuery/wiki/jQuery()-$()#jqueryselector-context)
-* [jQuery(element)](https://github.com/uniqcle/jQuery/wiki/jQuery()-$()#jqueryelement)
-* [jQuery(array)](https://github.com/uniqcle/jQuery/wiki/jQuery()-%24()#jqueryarray)
-* [jQuery(object)](https://github.com/uniqcle/jQuery/wiki/jQuery()-$()#jqueryobject)
-* [jQuery(html[,ownerDocument])](https://github.com/uniqcle/jQuery/wiki/jQuery()-$()#jqueryhtmlownerdocument)
-* [jQuery(html,attributes)](https://github.com/uniqcle/jQuery/wiki/jQuery()-$()#jqueryhtmlattributes)
-* [jQuery(callback)](https://github.com/uniqcle/jQuery/wiki/jQuery()-$()#jquerycallback)
+* [jQuery(selector [,context])]()
+* [jQuery(element)]()
+* [jQuery(array)]()
+* [jQuery(object)]()
+* [jQuery(html[,ownerDocument])]()
+* [jQuery(html,attributes)]()
+* [jQuery(callback)]()
 
 После подключения библиотеки jQuery к HTML документу её можно использовать с помощью функции jQuery (```window.jQuery()```). 
 
