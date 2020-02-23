@@ -1,7 +1,7 @@
-- [Get](https://github.com/uniqcle/jQuery/wiki/Get-Set-Content#get-html-content)/[Set](https://github.com/uniqcle/jQuery/wiki/Get-Set-Content#set-html-content) HTML Content ```html()```
-- [Get](https://github.com/uniqcle/jQuery/wiki/Get-Set-Content#get-text-content)/[Set](https://github.com/uniqcle/jQuery/wiki/Get-Set-Content#set-text-content) Text Content ```text()```
-- [Deleting Content](https://github.com/uniqcle/jQuery/wiki/Get-Set-Content#deleting-content) ```empty()```
-- [Get](https://github.com/uniqcle/jQuery/wiki/Get-Set-Content#get-value-of-elements-form)/[Set](https://github.com/uniqcle/jQuery/wiki/Get-Set-Content#set-value-of-elements-form-val) Value Of Element's Form ```val()```
+- [Get](https://github.com/uniqcle/JavaScript/wiki/Get-Set-Content#get-html-content)/[Set](https://github.com/uniqcle/JavaScript/wiki/Get-Set-Content#set-html-content) HTML Content ```html()```
+- [Get](https://github.com/uniqcle/JavaScript/wiki/Get-Set-Content#get-text-content)/[Set](https://github.com/uniqcle/JavaScript/wiki/Get-Set-Content#set-text-content) Text Content ```text()```
+- [Deleting Content](https://github.com/uniqcle/JavaScript/wiki/Get-Set-Content#deleting-content) ```empty()```
+- [Get](https://github.com/uniqcle/JavaScript/wiki/Get-Set-Content#get-value-of-elements-form)/[Set](https://github.com/uniqcle/JavaScript/wiki/Get-Set-Content#set-value-of-elements-form-val) Value Of Element's Form ```val()```
 
 В jQuery имеются три метода, которые позволяют напрямую работать с контентом элемента:
 
