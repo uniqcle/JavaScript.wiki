@@ -103,7 +103,7 @@
   - [Element](https://github.com/uniqcle/JavaScript/wiki/Manipulating-jQuery-Element)
   - [Content](https://github.com/uniqcle/JavaScript/wiki/Get-Set-Content)
   - [Attributes](https://github.com/uniqcle/JavaScript/wiki/Manipulating-jQuery-Attributes)
-  - [DOM Props](https://github.com/uniqcle/jQuery/wiki/DOM-Props)
+  - [DOM Props](https://github.com/uniqcle/JavaScript/wiki/DOM-Props)
   - [Class](https://github.com/uniqcle/jQuery/wiki/Manipulating-jQuery-Class)
   - [CSS Styles](https://github.com/uniqcle/jQuery/wiki/Manipulating-jQuery-CSS-Styles)
 
