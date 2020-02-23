@@ -1,20 +1,20 @@
-- [**Creating Element**](https://github.com/uniqcle/jQuery/wiki/Manipulating-jQuery-Element#creating-element) ```$(html)```
-- [**Inserting**](https://github.com/uniqcle/jQuery/wiki/Manipulating-jQuery-Element#inserting) 
+- [**Creating Element**](https://github.com/uniqcle/JavaScript/wiki/Manipulating-jQuery-Element#creating-element) ```$(html)```
+- [**Inserting**](https://github.com/uniqcle/JavaScript/wiki/Manipulating-jQuery-Element#inserting) 
 ```.append()```/```.appendTo()```, 
 ```.prepend()```/```.prependTo()```,
 ```.after()```/```.insertAfter()```, 
 ```.before()```/```.insertBefore()```, 
 ```.wrapAll()```/```.wrapInner()```,
-- [**Coping**](https://github.com/uniqcle/jQuery/wiki/Manipulating-jQuery-Element#coping) ```.clone()```,
-- [**Replacing**](https://github.com/uniqcle/jQuery/wiki/Manipulating-jQuery-Element#replacing) ```.replaceAll()```, ```.replaceWith()```
-- [**Deleting**](https://github.com/uniqcle/jQuery/wiki/Manipulating-jQuery-Element#deleting) 
+- [**Coping**](https://github.com/uniqcle/JavaScript/wiki/Manipulating-jQuery-Element#coping) ```.clone()```,
+- [**Replacing**](https://github.com/uniqcle/JavaScript/wiki/Manipulating-jQuery-Element#replacing) ```.replaceAll()```, ```.replaceWith()```
+- [**Deleting**](https://github.com/uniqcle/JavaScript/wiki/Manipulating-jQuery-Element#deleting) 
 ```.detach()```, 
 ```.empty()```, 
 ```.remove()```, 
 ```.unwrap()```
-- [**Removing**](https://github.com/uniqcle/jQuery/wiki/Manipulating-jQuery-Element#removing) ```.detach().appendTo()```
-- [**Sizing**](https://github.com/uniqcle/jQuery/wiki/Manipulating-jQuery-Element#sizing) ```.width()```/```.innerWidth()```/```.outerWidth()```, ```.height()```/```.innerHeight()```/```.outerHeight()```
-- [**Position**](https://github.com/uniqcle/jQuery/wiki/Manipulating-jQuery-Element#position)  ```.offset()```, ```.position()```, ```.scrollTop()```/```.scrollLeft()```
+- [**Removing**](https://github.com/uniqcle/JavaScript/wiki/Manipulating-jQuery-Element#removing) ```.detach().appendTo()```
+- [**Sizing**](https://github.com/uniqcle/JavaScript/wiki/Manipulating-jQuery-Element#sizing) ```.width()```/```.innerWidth()```/```.outerWidth()```, ```.height()```/```.innerHeight()```/```.outerHeight()```
+- [**Position**](https://github.com/uniqcle/JavaScript/wiki/Manipulating-jQuery-Element#position)  ```.offset()```, ```.position()```, ```.scrollTop()```/```.scrollLeft()```
  
 
 
