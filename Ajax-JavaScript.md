@@ -54,3 +54,13 @@ xhr.onprogress = function(event) { // запускается периодиче�
   alert(`Загружено ${event.loaded} из ${event.total}`);
 };
 ```
+```js
+xhr.onload = function(){
+if(xhr.status === 200) {
+//code to process the results from the server
+}
+}
+```
+Получив и обработав ответ сервера, браузер генерирует событие ```onload```, в результате чего срабатывает ф-ия (в данном случае анонимная).
+Ф-ия проверяет свойство объекта ```status```, чтобы убедиться в корректности ответа. 
+
