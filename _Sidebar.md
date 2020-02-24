@@ -69,7 +69,7 @@
 
 <summary> API Interfaces </summary> 
 
-  - Ajax
+  - [Ajax](https://github.com/uniqcle/JavaScript/wiki/Ajax-JavaScript)
   - [Local Storage](https://github.com/uniqcle/JavaScript/wiki/Local-Storage)
   - Google Maps API
 
