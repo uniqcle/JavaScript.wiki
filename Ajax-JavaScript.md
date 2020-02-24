@@ -1,6 +1,6 @@
 * [Asynchronous requests](https://github.com/uniqcle/JavaScript/wiki/Ajax-JavaScript#asynchronous-requests)
 * [Properties](https://github.com/uniqcle/JavaScript/wiki/Ajax-JavaScript#properties) ```status```, ```statusText```, ```response```, ```responseType```, ```readyState``` 
-* Synchronous 
+* [Synchronous](https://github.com/uniqcle/JavaScript/wiki/Ajax-JavaScript#synchronous)
 
 Ajax - способ загрузки данных в определенную часть страницы без ее полного обновления. 
 Данные часто передаются в формате JSON (JavaScript Object Notation).
