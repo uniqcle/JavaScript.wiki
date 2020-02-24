@@ -1,4 +1,4 @@
-* Asynchronous requests
+* [Asynchronous requests](https://github.com/uniqcle/JavaScript/wiki/Ajax-JavaScript#asynchronous-requests)
 * Synchronous 
 
 Ajax - способ загрузки данных в определенную часть страницы без ее полного обновления. 
