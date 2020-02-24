@@ -3,7 +3,7 @@
 - Function-expression. Named
 - Function-expression. Anonymous
 - Function-expression Immediately Called
-- Arrow Function
+- [Arrow Function](https://github.com/uniqcle/JavaScript/wiki/Functions#arrow-function)
 - ```setTimeout```/```setInterval```
 - [Callback](https://github.com/uniqcle/JavaScript/wiki/Functions#callback)
 
