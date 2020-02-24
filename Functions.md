@@ -5,7 +5,7 @@
 - Function-expression Immediately Called
 - Arrow Function
 - ```setTimeout```/```setInterval```
-- Callback
+- [Callback](https://github.com/uniqcle/JavaScript/wiki/Functions#callback)
 
 ### Simple Function
 ```javascript
