@@ -1,4 +1,13 @@
-- JSON Methods 
+- JSON Methods ```JSON.stringify()```, ```JSON.parse()```
+- JSON Placeholder 
+
+### JSON Methods
+
+```JSON.stringify()```
+
+ ```JSON.parse()```
+
+
 ### JSON Placeholder
 ```https://jsonplaceholder.typicode.com/```
 
