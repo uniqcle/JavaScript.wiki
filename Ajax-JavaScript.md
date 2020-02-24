@@ -1,5 +1,5 @@
 * [Asynchronous requests](https://github.com/uniqcle/JavaScript/wiki/Ajax-JavaScript#asynchronous-requests)
-* [Properties](https://github.com/uniqcle/JavaScript/wiki/Ajax-JavaScript#properties) ```status```, ```statusText```, ```response```, ```responseType``` 
+* [Properties](https://github.com/uniqcle/JavaScript/wiki/Ajax-JavaScript#properties) ```status```, ```statusText```, ```response```, ```responseType```, ```timeout```, ```readyState```
 * [Synchronous](https://github.com/uniqcle/JavaScript/wiki/Ajax-JavaScript#synchronous)
 
 Ajax - способ загрузки данных в определенную часть страницы без ее полного обновления. 
@@ -133,6 +133,10 @@ xhr.onerror = function() {
 Таймаут (промежуток времени, который мы готовы ждать ответ) ```xhr.timeout = 10000; // таймаут указывается в миллисекундах, т.е. 10 секунд```
 
 Если запрос не успевает выполниться в установленное время, то он прерывается, и происходит событие ```timeout```.
+
+#### ```readyState```
+
+
 
 ### Synchronous
 Если в методе ```open``` третий параметр ```async``` установлен на ```false```, запрос выполняется синхронно.
