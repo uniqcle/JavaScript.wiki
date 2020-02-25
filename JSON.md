@@ -1,8 +1,11 @@
 - JSON Structure
-- JSON Methods ```JSON.stringify()```, ```JSON.parse()```
-- JSON Placeholder 
+- JSON Methods ```JSON.parse()```, ```JSON.stringify()``` 
+ 
 
 ### JSON Structure
+
+```JSON Placeholder```   ```https://jsonplaceholder.typicode.com/```
+
 JSON (JavaScript Object Notation) - это текстовый формат представления данных в нотации объекта JavaScript.
 
 Более просто представить себе JSON можно как контейнер, состоящий из элементов. Каждый элемент в таком контейнере - это некоторая структурная единица, состоящая из ключа и значения.
@@ -21,34 +24,41 @@ var person = {
 } // объект JavaScript
 ```
 
-
-
-
-### JSON Methods
-
-```JSON.stringify()```
-
- ```JSON.parse()```
-
-
-### JSON Placeholder
-```https://jsonplaceholder.typicode.com/```
+Второе ограничение в JSON, т.к. **объект JavaScript может содержать любой тип данных, включая функцию.**
 
 ```js
-var options = {
-
-	width: 1356, 
-	height: 960, 
-	background: '#fff',
-	font: {
-		size: 16, 
-		color: 'blue', 
-	}
-}
-
-//Преобразовали объект в JSON формат
-serverSide = JSON.stringify(options); 
-
-//Обратно получили из JSON формата объект
-clientSide = JSON.parse(serverSide); 
+var person = {
+  "name" : "Иван";
+  "setName": function() {
+    console.log(this.name);
+  }
+} // объект JavaScript
 ```
+
+### JSON Methods
+В отличие от объекта JavaScript JSON представляет собой строку.
+
+```js
+// например переменная personData, содержит строку, которая представляет из себя JSON
+var personData = '{"name":"Иван","age":37,"mother":{"name":"Ольга","age":58},"children":["Маша","Игорь","Таня"],"married": true,"dog": null}';
+```
+
+Работа с JSON обычно ведётся в двух направлениях:
+
+- Парсинг - это перевод строки, содержащей JSON, в объект JavaScript.
+- Конвертирование объекта JavaScript в строку JSON. 
+
+ ```JSON.parse()```
+```js
+// переменная person - это объект JavaScript, который получен путём парсинга строки JSON
+var person = JSON.parse(personData);
+```
+Работа с данными JSON после парсинга осуществляется как с объектом JavaScript.
+
+```JSON.stringify()```
+Перевод объекта JavaScript в строку JSON осуществляется с помощью метода ```JSON.stringify()```
+
+```js
+var personString = JSON.strigify(person);
+```
+
