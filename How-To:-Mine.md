@@ -1,2 +1,3 @@
 - [Sale Hotel](https://github.com/uniqcle/JavaScript/wiki/Sale-Hotel)
 - [Manipulation jQuery List](https://github.com/uniqcle/JavaScript/wiki/Manipulation-jQuery-List)
+- [Загрузка XML с помощью Ajax](https://github.com/uniqcle/JavaScript/wiki/Download-XML-with-AJAX)
