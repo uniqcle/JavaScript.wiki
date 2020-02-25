@@ -68,9 +68,9 @@
 <details> 
 <summary> AJAX </summary> 
 
-  - [Asynchronous requests](https://github.com/uniqcle/JavaScript/wiki/Ajax-JavaScript)
-  - Response Properties
-  - Synchronous requests
+  - [Asynch requests](https://github.com/uniqcle/JavaScript/wiki/Ajax-JavaScript)
+  - Response Props
+  - Synch requests
   - FormData
 
 </details> 
