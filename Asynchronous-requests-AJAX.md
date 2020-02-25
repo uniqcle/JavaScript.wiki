@@ -5,7 +5,7 @@
 Ajax - способ загрузки данных в определенную часть страницы без ее полного обновления. 
 Данные часто передаются в формате JSON (JavaScript Object Notation).
  
-### Sequence of actions
+## Sequence of actions
 
 ### 1. **Подготовим данные**, необходимые для выполнения запроса на сервере. 
 
@@ -87,7 +87,48 @@ if ((request.readyState==4) && (request.status==200)) {
 
 Если используем для отправки запроса метод ```POST```, то данные необходимо передать в качестве параметра методу ```send()```. Кроме этого, перед вызовом данного метода необходимо установить заголовок ```Content-Type```, чтобы сервер знал в какой кодировке пришёл к нему запрос и смог его расшифровать.
 
- 
+```index.html```
+```html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Пример работы AJAX</title>
+</head>
+<body>
+  <h1>Пример работы AJAX</h1>
+
+  <div id="welcome"></div>
+
+<script>
+window.addEventListener("load",function() {
+// 2. Создание переменной request
+var request = new XMLHttpRequest();
+// 3. Настройка запроса
+request.open('GET','processing.php',true);
+// 4. Подписка на событие onreadystatechange и обработка его с помощью анонимной функции
+request.addEventListener('readystatechange', function() {
+  // если состояния запроса 4 и статус запроса 200 (OK)
+  if ((request.readyState==4) && (request.status==200)) {
+    // например, выведем объект XHR в консоль браузера
+    console.log(request);
+    // и ответ (текст), пришедший с сервера в окне alert
+    console.log(request.responseText);
+    // получить элемент c id = welcome
+    var welcome = document.getElementById('welcome');
+    // заменить содержимое элемента ответом, пришедшим с сервера
+    welcome.innerHTML = request.responseText;
+  }
+}); 
+// 5. Отправка запроса на сервер
+request.send();
+});
+</script>
+
+</body>
+</html>
+```
+
 
 <details> 
 <summary> Пример кода Ajax </summary> 
