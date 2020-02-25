@@ -70,3 +70,11 @@ formData.delete('key');
 // в противном случае он вернёт значение false
 formData.delete('key'); 
 ```
+
+<details> 
+<summary> Использование FormData для кодирования данных формы </summary> 
+
+```js
+
+```
+</details>
