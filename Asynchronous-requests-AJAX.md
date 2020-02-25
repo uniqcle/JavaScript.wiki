@@ -2,9 +2,7 @@
   - Method ```GET```
   - Method ```POST```
 * [Response Properties](https://github.com/uniqcle/JavaScript/wiki/Ajax-JavaScript#response-properties) ```status```, ```statusText```, ```response```, ```responseType```, ```timeout```, ```readyState```
-* Synchronous requests AJAX
-  - Method ```GET```
-  - Method ```POST```
+
 * FormData
 
 Ajax - способ загрузки данных в определенную часть страницы без ее полного обновления. 
