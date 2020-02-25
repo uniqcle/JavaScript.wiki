@@ -48,14 +48,16 @@ var personData = '{"name":"Иван","age":37,"mother":{"name":"Ольга","age
 - Парсинг - это перевод строки, содержащей JSON, в объект JavaScript.
 - Конвертирование объекта JavaScript в строку JSON. 
 
- ```JSON.parse()```
+####  ```JSON.parse()```
+
 ```js
 // переменная person - это объект JavaScript, который получен путём парсинга строки JSON
 var person = JSON.parse(personData);
 ```
 Работа с данными JSON после парсинга осуществляется как с объектом JavaScript.
 
-```JSON.stringify()```
+#### ```JSON.stringify()```
+
 Перевод объекта JavaScript в строку JSON осуществляется с помощью метода ```JSON.stringify()```
 
 ```js
