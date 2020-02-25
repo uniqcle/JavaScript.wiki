@@ -1,4 +1,4 @@
-* Sequence of actions
+* [Sequence of actions](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-requests-AJAX#sequence-of-actions)
 * Method ```GET```
 * Method ```POST```
  
