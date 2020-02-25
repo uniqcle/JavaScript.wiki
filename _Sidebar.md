@@ -70,7 +70,7 @@
 
   - [Asynch requests](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-requests-AJAX)
   - Response Props
-  - Synch requests
+  - [Synch requests](https://github.com/uniqcle/JavaScript/wiki/Synchronous-requests-AJAX)
   - FormData
 
 </details> 
