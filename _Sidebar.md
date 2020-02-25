@@ -71,7 +71,7 @@
   - [Asynch requests](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-requests-AJAX)
   - [Response Props](https://github.com/uniqcle/JavaScript/wiki/Response-Properties-AJAX)
   - [Synch requests](https://github.com/uniqcle/JavaScript/wiki/Synchronous-requests-AJAX)
-  - FormData
+  - [FormData](https://github.com/uniqcle/JavaScript/wiki/FormData-AJAX)
 
 </details> 
 
