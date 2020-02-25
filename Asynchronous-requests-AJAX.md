@@ -87,7 +87,8 @@ if ((request.readyState==4) && (request.status==200)) {
 
 Если используем для отправки запроса метод ```POST```, то данные необходимо передать в качестве параметра методу ```send()```. Кроме этого, перед вызовом данного метода необходимо установить заголовок ```Content-Type```, чтобы сервер знал в какой кодировке пришёл к нему запрос и смог его расшифровать.
 
-```index.html```
+### Method ```GET```
+
 ```html
 <!DOCTYPE html>
 <html lang="ru">
@@ -128,7 +129,108 @@ request.send();
 </body>
 </html>
 ```
+На сервере (с помощью php):
 
+- Получим данные. Если данные посланы через метод ```GET```, то из глобального массива ```$_GET['имя']```. А если данные переданы с помощью метода ```POST```, то из глобального массива ```$_POST['имя']```.
+- Используя эти данные, выполним некоторые действия на сервере. В результате которых получим некоторый ответ. Выведем его с помощью ```echo```.
+
+```php
+<?php
+$output = 'Здравствуйте, пользователь! ';
+if ($_SERVER['REMOTE_ADDR']) {
+  $output .= 'Ваш IP адрес: '. $_SERVER['REMOTE_ADDR'];
+}
+else {
+ $output .= 'Ваш IP адрес неизвестен.';
+}
+echo $output;
+```
+### Method ```GET```
+
+Изменим вышеприведённый пример. Теперь AJAX запрос к серверу будет выполняться после нажатию на кнопку. Он будет получать имя, которое ввёл пользователь в элемент ```input``` и отправлять его посредством метода ```POST``` на сервер. После получения ответа с сервера, заменим им содержимое элемента ```div``` на странице.
+```html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Пример работы AJAX</title>
+</head>
+<body>
+  <h1>Пример работы AJAX</h1>
+
+  <div id="welcome">
+    <label for="name">Имя:</label>
+    <input type="text" id="name" placeholder="Например, Иван">
+    <button id="send">Отправить</button>
+  </div>
+
+<script>
+//после загрузки DOM-дерева страницы
+document.addEventListener("DOMContentLoaded",function() {
+  //получить кнопку
+  var mybutton = document.getElementById('send');
+  //подписаться на событие click по кнопке и назначить обработчик, который будет выполнять действия, указанные в безымянной функции
+  mybutton.addEventListener("click", function(){
+    //1. Сбор данных, необходимых для выполнения запроса на сервере
+    var name = document.getElementById('name').value;
+    //Подготовка данных для отправки на сервер
+    //т.е. кодирование с помощью метода encodeURIComponent
+    name = 'nameUser=' + encodeURIComponent(name);
+    // 2. Создание переменной request
+    var request = new XMLHttpRequest();
+    // 3. Настройка запроса
+    request.open('POST','processing.php',true);
+    // 4. Подписка на событие onreadystatechange и обработка его с помощью анонимной функции
+    request.addEventListener('readystatechange', function() {
+      //если запрос пришёл и статус запроса 200 (OK)
+      if ((request.readyState==4) && (request.status==200)) {
+        // например, выведем объект XHR в консоль браузера
+        console.log(request);
+        // и ответ (текст), пришедший с сервера в окне alert
+        console.log(request.responseText);
+        // получить элемент c id = welcome
+        var welcome = document.getElementById('welcome');
+        // заменить содержимое элемента ответом, пришедшим с сервера
+        welcome.innerHTML = request.responseText;
+      }
+    });
+    // Устанавливаем заголовок Content-Type(обязательно для метода POST). Он предназначен для указания кодировки, с помощью которой зашифрован запрос. Это необходимо для того, чтобы сервер знал как его раскодировать.
+    request.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded')
+    // 5. Отправка запроса на сервер. В качестве параметра указываем данные, которые необходимо передать (необходимо для POST)
+    request.send(name);
+  });
+});
+</script>
+
+</body>
+</html>
+```
+php
+```php
+<?php
+// создадим переменную для формирования ответа
+$output ='';
+// если в массиве пост есть ключ nameUser, то
+if (isset($_POST['nameUser'])) {
+  // в переменную name помещаем переданное с помощью запроса имя
+  $name = $_POST['nameUser'];
+  // добавляем в переменную output строку приветствия с именем
+  $output .= 'Здравствуйте, '.$name.'! ';
+  // добавляем в переменную output IP-адрес пользователя
+  if ($_SERVER['REMOTE_ADDR']) {
+    $output .= 'Ваш IP адрес: '. $_SERVER['REMOTE_ADDR'];
+  }
+  else {
+   $output .= 'Ваш IP адрес неизвестен.';
+  }
+  // выводим ответ
+  echo $output;
+}
+```
+
+
+
+## Examples
 
 <details> 
 <summary> Пример кода Ajax </summary> 
@@ -167,4 +269,35 @@ xhr.onerror = function() {
 ```
 </details>
 
+<details> 
+<summary> С использованием атрибута событий onclick при нажатии на кнопку вызываем функцию getPhone </summary> 
+
+```html
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Использование JavaScript методов open() и send() объекта XMLHttpRequest</title>
+	</head>
+	<body>
+		<button onclick = "getPhone()">Запросить телефон</button> <!-- добавляем атрибут событий onclick -->
+		<div id = "demo"></div>
+		<script>
+	function getPhone() {
+	  let xhr = new XMLHttpRequest(); // инициализируем переменную новым объектом XMLHttpRequest
+	  xhr.open("GET", "user.json"); // определяем параметры для запроса 
+	  xhr.send(); // отправляем запрос на сервер
+
+	  xhr.onreadystatechange = function() {
+	    // проверяем состояние запроса и числовой код состояния HTTP ответа
+	    if (this.readyState == 4 && this.status == 200) {
+	      const data = JSON.parse(this.responseText); // анализируем строку в формате JSON и инициализируем переменную значением, полученным в ходе анализа
+	      document.getElementById("demo").innerHTML = "Телефон пользователя: " + data.phone; // находим элемент по id и изменяем его содержимое значением ключа объекта, содержащегося в переменной
+	    }
+	  }; 
+	}
+		</script>
+	</body>
+</html>
+```
+</details>
 
