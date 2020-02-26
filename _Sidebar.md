@@ -138,7 +138,7 @@
 <summary> Ajax </summary> 
 
   - [Basic Methods](https://github.com/uniqcle/JavaScript/wiki/AJAX-Intro)
-  - $.ajax()
+  - [$.ajax()](https://github.com/uniqcle/JavaScript/wiki/$.ajax())
 
 </details>
 
