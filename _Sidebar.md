@@ -12,7 +12,7 @@
 </details>
 
 <details> 
-<summary> Objects </summary> 
+<summary> Object Oriented JS </summary> 
 
   - [Create,Upd,Del](https://github.com/uniqcle/JavaScript/wiki/Create,Update,Delete-Properties-and-Methods)
   - [Keyword **this**](https://github.com/uniqcle/JavaScript/wiki/Keyword-this-in-Object)
