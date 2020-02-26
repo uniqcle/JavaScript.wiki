@@ -302,3 +302,78 @@ xhr.onerror = function() {
 ```
 </details>
 
+<details> 
+<summary> Загрузка JSON с помощью Ajax </summary> 
+
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+  <meta charset="UTF-8">    <meta charset="UTF-8">
+    <title>JavaScript и jQuery - Глава 8</title>
+    <link rel="stylesheet" href="css/c08.css" />
+  </head>
+  <body>
+
+    <header><h1>МОЗГОВОЙ ШТУРМ1</h1></header>
+    <h2>Штурм произойдет в городах1:</h2>
+    <section id="content"></section>
+
+    <script src="js/data-json.js"></script>
+
+  </body>
+</html>
+```
+
+```js
+var xhr = new XMLHttpRequest();                 // Создаем объект XMLHttpRequest
+
+xhr.onload = function() {                       // Если состояние сервера подходящее
+  // Следующая условная проверка не работает в автономном режиме - только на сервере
+  //if(xhr.status === 200) {                      // Если от сервера получен статус OK
+    responseObject = JSON.parse(xhr.responseText);
+
+    // ФОРМИРУЕМ СТРОКУ С НОВЫМ КОНТЕНТОМ (можно было бы также использовать работу с деревом DOM)
+    var newContent = '';
+    for (var i = 0; i < responseObject.events.length; i++) { // Перебираем объекты
+      newContent += '<div class="event">';
+      newContent += '<img src="' + responseObject.events[i].map + '" ';
+      newContent += 'alt="' + responseObject.events[i].location + '" />';
+      newContent += '<p><b>' + responseObject.events[i].location + '</b><br>';
+      newContent += responseObject.events[i].date + '</p>';
+      newContent += '</div>';
+    }
+
+    // Обновляем страницу с новым контентом
+    document.getElementById('content').innerHTML = newContent;
+
+  //}
+};
+
+xhr.open('GET', 'data/data.json', true);        // Подготавливаем запрос
+xhr.send(null);                                 // Отправляем запрос
+```
+
+```json
+{
+  "events": [
+    {
+      "location": "Москва, Россия",
+      "date": "1 июля",
+      "map": "img/map-ca.png"
+    },
+    {
+      "location": "Пекин, Китай",
+      "date": "15 июля",
+      "map": "img/map-tx.png"
+    },
+    {
+      "location": "Анкара, Турция",
+      "date": "30 июля",
+      "map": "img/map-ny.png"
+    }
+  ]
+}
+```
+
+</details>
