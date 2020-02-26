@@ -135,7 +135,7 @@
 </details>
 
 <details> 
-<summary> Ajax </summary> 
+<summary> AJAX </summary> 
 
   - [$.ajax()](https://github.com/uniqcle/JavaScript/wiki/$.ajax())
   - [Shortcut Methods](https://github.com/uniqcle/JavaScript/wiki/Shortcut-AJAX-Methods)
