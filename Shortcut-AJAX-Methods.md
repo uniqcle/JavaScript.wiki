@@ -4,7 +4,7 @@
 
 ## Ajax Request
 
-#### ```.load()```
+### ```.load()```
 Загрузка HTML кода в необходимый DOM элемент на странице.
 ```js
 .load(url [,data] [,complete])
@@ -80,7 +80,7 @@ $("#content").load("../code/html.example.html #intro", {id: 42});
 ```
 </details>
 
-#### ```$.get()```
+### ```$.get()```
 Предназначена для загрузки данных с сервера посредством HTTP GET запроса.
 
 ```js
