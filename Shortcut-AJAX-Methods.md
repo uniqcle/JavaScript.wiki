@@ -96,7 +96,48 @@ $.get(url [,data] [,success] [,dataType]);
 // 2 способ передачи параметров функции get (в формате объекта)
 $.get([settings]);
 ```
+<details> 
+<summary> Пример использования jQuery функции $.get() </summary> 
 
+```html
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Пример использования jQuery функции $.get()</title>
+		<script src = "https://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
+		<script>
+	$( document ).ready(function(){
+	  $( "form" ).submit(function(){
+	    event.preventDefault(); // отменяем действие события по умолчанию
+	    var formData = $( this ).serialize(); // создаем переменную, которая содержит закодированный набор элементов формы в виде строки
+
+	    $.get( "user2.php", formData, function( data ) { //  передаем и загружаем данные с сервера с помощью HTTP запроса методом GET
+	      $( "div" ).html( data ); // вставляем в элемент <div> данные, полученные от сервера
+	    })
+	  });
+	});
+		</script>
+	</head>
+	<body>
+		<form> <!-- метод GET по умолчанию -->
+			<input type = "text" placeholder = "Имя" name = "firstName" required> <!-- поле обязательно к заполнению -->
+			<input type = "text" placeholder = "Фамилия" name = "lastName" required> <!-- поле обязательно к заполнению -->
+			<input type = "submit" value = "Добавить">
+		</form>
+		<div></div>
+	</body>
+</html>
+```
+
+```php
+<?php
+  $firstName = $_GET['firstName']; // создаем переменную firstName, которая содержит переданные скрипту через HTTP метод GET данные (с ключом firstName)
+  $lastName = $_GET['lastName']; // создаем переменную lastName, которая содержит переданные скрипту через HTTP метод GET данные (с ключом lastName)
+  echo "Пользователь ".$firstName." ".$lastName." добавлен"; // выводим текстовое содержимое (значение выше созданных переменных)
+?>
+```
+
+</details>
 
 ## ```jqXHR``` Props
 
