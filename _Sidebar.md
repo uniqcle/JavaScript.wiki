@@ -21,18 +21,6 @@
 </details>
  
 <details> 
-<summary> BOM Objects </summary> 
-
-  - [Window](https://github.com/uniqcle/JavaScript/wiki/Window-Object)
-  - [Document](https://github.com/uniqcle/JavaScript/wiki/Document-Object)
-  - [History](https://github.com/uniqcle/JavaScript/wiki/History-Object)
-  - [Location](https://github.com/uniqcle/JavaScript/wiki/Location-Object)
-  - [Navigator](https://github.com/uniqcle/JavaScript/wiki/Navigator-Object)
-  - [Screen](https://github.com/uniqcle/JavaScript/wiki/Screen-Object)
-
-</details>
-
-<details> 
 <summary> JS Objects </summary> 
 
   - [String](https://github.com/uniqcle/JavaScript/wiki/String-Object)
@@ -43,6 +31,18 @@
   - [JSON](https://github.com/uniqcle/JavaScript/wiki/JSON)
 
 </details> 
+
+<details> 
+<summary> BOM Objects </summary> 
+
+  - [Window](https://github.com/uniqcle/JavaScript/wiki/Window-Object)
+  - [Document](https://github.com/uniqcle/JavaScript/wiki/Document-Object)
+  - [History](https://github.com/uniqcle/JavaScript/wiki/History-Object)
+  - [Location](https://github.com/uniqcle/JavaScript/wiki/Location-Object)
+  - [Navigator](https://github.com/uniqcle/JavaScript/wiki/Navigator-Object)
+  - [Screen](https://github.com/uniqcle/JavaScript/wiki/Screen-Object)
+
+</details>
 
 <details> 
 <summary> DOM Manipulating </summary> 
