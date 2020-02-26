@@ -21,9 +21,9 @@
 При обнаружении успешного ответа от сервера (когда свойство ```textStatus``` имеет значение ```"success"```, или ```"notmodified"```), метод ```.load()``` задает возвращаемые от сервера данные (HTML содержимое) соответствующему элементу, или элементам. 
 
 ```js
-$(document).ready(function(){              // по окончанию загрузки страницы
-    $('#example-1').click(function(){      // вешаем на клик по элементу с id = example-1
-        $(this).load('ajax/example.html'); // загрузку HTML кода из файла example.html               
+$(document).ready(function(){               
+    $('#example-1').click(function(){       
+        $(this).load('ajax/example.html');               
     }) 
 }); 
 ```
