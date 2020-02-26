@@ -1,5 +1,6 @@
 - [JSON Structure](https://github.com/uniqcle/JavaScript/wiki/JSON#json-structure)
 - [JSON Methods](https://github.com/uniqcle/JavaScript/wiki/JSON#json-methods) ```JSON.parse()```, ```JSON.stringify()``` 
+- JSONP
  
 
 ### JSON Structure
