@@ -135,9 +135,10 @@
 </details>
 
 <details> 
-<summary> Ajax/JSON </summary> 
+<summary> Ajax </summary> 
 
-  - [Ajax Intro](https://github.com/uniqcle/JavaScript/wiki/AJAX-Intro)
+  - [Basic Methods](https://github.com/uniqcle/JavaScript/wiki/AJAX-Intro)
+  - $.ajax()
 
 </details>
 
