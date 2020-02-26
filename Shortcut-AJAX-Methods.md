@@ -139,6 +139,42 @@ $.get([settings]);
 
 </details>
 
+<details> 
+<summary> Загрузить JSON файл и выведем из него некоторую информацию </summary> 
+
+```html
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Пример использования функции $.get (загрузка JSON файла)</title>
+		<script src = "https://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
+		<script>
+	$( document ).ready(function(){
+	    $.get( "test.json", function( data ) { //  загружаем данные с сервера с помощью HTTP запроса методом GET
+	      $( "div" ).html( data.firstName + " " + data.age ); // вставляем в элемент <div> данные, полученные от сервера
+	    })
+	  });
+	});
+		</script>
+	</head>
+	<body>
+		<div></div>
+	</body>
+</html>
+```
+
+```js
+{
+	"firstName": "Борис",
+	"lastName": "Бритва",
+	"age": 25,
+	"phone": 88005553535
+}
+```
+
+</details>
+
+
 ## ```jqXHR``` Props
 
 ## ```jqXHR``` Methods
