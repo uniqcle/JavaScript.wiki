@@ -86,7 +86,8 @@ $("#content").load("../code/html.example.html #intro", {id: 42});
 ```js
 $.get(url [,data] [,success] [,dataType]);
 // назначение параметров url и data аналогичны тем, которые приведены в описании функции load
-// success - функция обратного вызова, которая выполнится в случае успешного завершения запроса: function(data, textStatus, xhr):
+// success - функция обратного вызова
+// Выполнится в случае успешного завершения запроса: function(data, textStatus, xhr):
     // data - ответ сервера
     // textStatus - статус ответа
     // xhr - XMLHTTPRequest объект
