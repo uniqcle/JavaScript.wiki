@@ -1,6 +1,6 @@
 - Ajax Request ```.load()```, ```$.get()```, ```$.post()```, ```$.getJSON()```, ```$.getScript()``` 
 - ```jqXHR``` Props ```responseText```, ```responseXML```, ```status```, ```statusText```
-- ```jqXHR``` Mehtods ```.done()```, ```.fail()```, ```.always()```, ```.abort()```
+- ```jqXHR``` Methods ```.done()```, ```.fail()```, ```.always()```, ```.abort()```
 
 ## Ajax Request
 
@@ -80,6 +80,41 @@ $("#content").load("../code/html.example.html #intro", {id: 42});
 ```
 </details>
 
+#### ```$.get()```
+Предназначена для загрузки данных с сервера посредством HTTP GET запроса.
+
+```js
+$.get(url [,data] [,success] [,dataType]);
+// назначение параметров url и data аналогичны тем, которые приведены в описании функции load
+// success - функция обратного вызова, которая выполнится в случае успешного завершения запроса: function(data, textStatus, xhr):
+    // data - ответ сервера
+    // textStatus - статус ответа
+    // xhr - XMLHTTPRequest объект
+// dataType - принудительно указать тип данных, который должен прийти с сервера.
+ 
+// 2 способ передачи параметров функции get (в формате объекта)
+$.get([settings]);
+```
+
+
 ## ```jqXHR``` Props
 
-## ```jqXHR``` Mehtods
+## ```jqXHR``` Methods
+
+В jQuery обработать отложенные события AJAX можно также с помощью Promise методов ```.done()``` (при успешном ответе), ```.fail``` (при ошибке), ```.always()``` (при успешном ответе или при ошибке).
+```js
+var xhr = $.get([settings])
+  .done(function() {
+    // действия при успехе
+  })
+  .fail(function() {
+    // действия при ошибке
+  })
+  .always(function() {
+    // действия при успехе или при ошибке
+  });
+ 
+xhr.always(function() {
+  // ещё одни действия при успехе или при ошибке  
+});
+```
