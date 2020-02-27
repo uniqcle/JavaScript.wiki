@@ -629,7 +629,8 @@ $.getJSON(url [,data] [,success]);
 
 </details>
 
-```$.getScript()```
+### ```$.getScript()```
+
 Предназначена для загрузки JavaScript файла с сервера посредством HTTP GET запроса и его последующего выполнения.
 ```js
 $.getScript(url [,success]);
