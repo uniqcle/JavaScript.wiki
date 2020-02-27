@@ -344,7 +344,196 @@ exit();
 </details>
 
 ### ```$.post()```
+Позволяет загрузить данные с сервера с помощью HTTP запроса методом ```POST```. 
+```js
+$.post(url [,data] [,success] [,dataType]);
+// назначение параметров url, data, success, dataType аналогичны тем, которые приведены в описании функции get
+ 
+// 2 способ передачи параметров функции post (в формате объекта)
+$.post({settings});
+```
 
+<details> 
+<summary> Пользователю предложим угадать наш цвет. </summary> 
+
+```html
+<div id="guess-color">
+    <p>Угадайте наш любимый цвет:</p>
+    <div>
+        <input type="radio" name="color" value="orange">Оранжевый<br>
+        <input type="radio" name="color" value="red">Красный<br>
+        <input type="radio" name="color" value="green">Зелёный<br>
+        <input type="radio" name="color" value="blue">Синий<br>
+        <button id="guess" type="button">Угадать</button>
+    </div>
+    <p id="result" style="color: firebrick"></p>
+</div>
+...
+<!-- После подключения библиотеки jQuery -->
+<script>
+    // после загрузки
+    $(function () {
+        // при нажатии на кнопку
+        $('#guess').click(function () {
+            // в переменную color запишем выбранный цвет
+            // в переменную result элемент, имеющий id="result"
+            var color = $('input[name="color"]:checked').val(),
+                result = $('#result');
+            // очистим содержимое элемента, имеющего id="result"
+            result.empty();
+            // если пользователь не выбрал цвет, то выведем соответствующее сообщение
+            if (color === undefined) {
+                result.text('Вы не выбрали цвет!');
+                return;
+            }
+            // ajax-запрос с помощью jQuery-функции post
+            // url - адрес запроса
+            // data - отправляемые на сервер данные
+            // done - Promise метод, с помощью которого будем осуществлять обработку успешнего ответа от сервера 
+            $.post({
+                url: 'guess-color.php',
+                data: {'color': color}
+            }).done(function (data) {
+                if (data === 'success') {
+                    $('#guess-color *').not('#result').hide();
+                    result.text('Да, вы угадали наш цвет!');
+                } else {
+                    result.text('Нет, наш цвет другой!');
+                }
+            });
+        });
+    });
+</script>
+```
+
+```php
+<?php
+ 
+// переменная, значение которой будем возвращать клиенту
+$output = 'error';
+// наш цвет
+$ourColor = 'green';
+// цвет, который выбрал пользователь
+$color = $_POST['color'];
+// запишем в переменную output строку success, если пользователь угадал цвет
+if ($color == $ourColor) {
+    $output = 'success';
+}
+// выводим ответ
+echo $output;
+```
+
+</details>
+
+<details> 
+<summary> Реализуем систему приветствия пользователя.  </summary> 
+
+Пока пользователь не введёт своё имя, будем приветствовать его как гостя. Определять имеет ли текущий пользователь имя, а также его отправку на сервер будем через AJAX (jQuery функцию post). На стороне сервера сохранять имя пользователя будем посредством ссесий.
+
+```html
+<div id="user">
+    <p id="userinfo">Привет, <span id="username" style="font-weight: bold"></span>.</p>
+    <input type="text" name="name" title="Имя пользователя">
+    <input type="button" name="send" value="Отправить">
+</div>
+...
+<!-- После подключения библиотеки jQuery -->
+<script>
+    // после загрузки
+    $(function () {
+        // функция для получения имени пользователя с помощью AJAX,
+        // а также для отправки значения поля input с name="name" 
+        var getUserName = function(){
+            // получаем имя пользователя из поля input
+            var user = $('input[name="name"]').val();
+            // выполняем ajax-запрос на сервер
+            $.post({
+                url: 'username.php', // адрес зароса
+                data: {username: user}, // отправляемые данные на сервер
+                success: function (data) { // обработка данных при успешном ответе сервера
+                    $('#username').text(data);  // добавляем в элемент (id="username") имя пользователя
+                    if (data!=='гость') { // скрываем элементы input, если пользователь не гость
+                        $('#user input').hide();
+                    }
+                }
+            });
+        };
+        // выполнить функцию getUserName
+        getUserName();
+        // при нажатию на кнопку "Отправить"
+        $('input[name="send"]').click(function(){
+            // выполнить функцию getUserName
+            getUserName();
+        });
+    });
+</script>
+```
+
+```php
+<?php
+// стартуем новую сессию
+session_start();
+// создаём переменную $username и помещаем в неё строковое значение гость
+$username = 'гость';
+// если существует сессионная переменная username
+if (isset($_SESSION['username'])) {
+    // то присвоим переменной $username её значение
+    $username = $_SESSION['username'];
+}
+// если в суперглобальном массиве POST значение ключа username не пустое значение, то
+if (!empty($_POST['username'])) {
+    // сохраним в переменную $username имя пользователя
+    $username = $_POST['username'];
+    // сохраним имя пользователя в сессионную переменную username
+    $_SESSION['username'] = $username;
+}
+// выведем имя пользователя (ответ, который получит клиент)
+echo $username;
+```
+
+</details>
+
+<details> 
+<summary> Пример использования jQuery функции $.post() </summary> 
+
+```html
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Пример использования jQuery функции $.post()</title>
+		<script src = "https://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
+		<script>
+	$( document ).ready(function(){
+	  $( "form" ).submit(function(){
+	    var formData = $( this ).serialize(); // создаем переменную, которая содержит закодированный набор элементов формы в виде строки
+
+	    $.post( "user.php", formData, function( data ) { //  передаем и загружаем данные с сервера с помощью HTTP запроса методом POST
+	      $( "div" ).html( data ); // вставляем в элемент <div> данные, полученные от сервера
+	    })
+	  });
+	});
+		</script>
+	</head>
+	<body>
+		<form method = "post">
+			<input type = "text" placeholder = "Имя" name = "firstName" required> <!-- поле обязательно к заполнению -->
+			<input type = "text" placeholder = "Фамилия" name = "lastName" required> <!-- поле обязательно к заполнению -->
+			<input type = "submit" value = "Добавить">
+		</form>
+		<div></div>
+	</body>
+</html>
+```
+
+```php
+<?php
+  $firstName = $_POST['firstName']; // создаем переменную firstName, которая содержит переданные скрипту через HTTP метод POST данные (с ключом firstName)
+  $lastName = $_POST['lastName']; // создаем переменную lastName, которая содержит переданные скрипту через HTTP метод POST данные (с ключом lastName)
+  echo "Пользователь ".$firstName." ".$lastName." добавлен"; // выводим текстовое содержимое (значение выше созданных переменных)
+?>
+```
+
+</details>
 
 
 ## ```jqXHR``` Props
