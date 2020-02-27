@@ -1,6 +1,6 @@
 - [Ajax Request](https://github.com/uniqcle/JavaScript/wiki/Shortcut-AJAX-Methods#ajax-request) ```.load()```, ```$.get()```, ```$.post()```, ```$.getJSON()```, ```$.getScript()``` 
 - [```jqXHR``` Props](https://github.com/uniqcle/JavaScript/wiki/Shortcut-AJAX-Methods#jqxhr-props) ```responseText```, ```responseXML```, ```status```, ```statusText```
-- ```jqXHR``` Methods ```.done()```, ```.fail()```, ```.always()```, ```.abort()```
+- [```jqXHR``` Methods](https://github.com/uniqcle/JavaScript/wiki/Shortcut-AJAX-Methods#jqxhr-methods) ```.done()```, ```.fail()```, ```.always()```, ```.abort()```
 
 ## Ajax Request
 
