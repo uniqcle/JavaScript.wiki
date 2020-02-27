@@ -1,4 +1,4 @@
-- Ajax Request ```.load()```, ```$.get()```, ```$.post()```, ```$.getJSON()```, ```$.getScript()``` 
+- [Ajax Request](https://github.com/uniqcle/JavaScript/wiki/Shortcut-AJAX-Methods#ajax-request) ```.load()```, ```$.get()```, ```$.post()```, ```$.getJSON()```, ```$.getScript()``` 
 - ```jqXHR``` Props ```responseText```, ```responseXML```, ```status```, ```statusText```
 - ```jqXHR``` Methods ```.done()```, ```.fail()```, ```.always()```, ```.abort()```
 
