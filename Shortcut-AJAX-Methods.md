@@ -764,6 +764,9 @@ xhr.always(function() {
   // ещё одни действия при успехе или при ошибке  
 });
 ```
+
+> В старых сценариях вместо приведенных методов могут использоваться ```.success()```, ```.error()```, ```.complete()```. Но после выхода jQuery 1.8 предпочтительно использовать новые аналоги. 
+
 ```js
 $.get('http://example.com/resource.json', {category:'client', type:'premium'})
      .done(function(response) {
