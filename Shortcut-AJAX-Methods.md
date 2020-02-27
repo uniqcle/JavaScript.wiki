@@ -535,6 +535,129 @@ echo $username;
 
 </details>
 
+### ```$.getJSON()```
+Предназначена для загрузки JSON-кодированных данных с сервера посредством HTTP GET запроса. Идентична ```$.get()```, у которой в качестве значения параметра ```dataType``` установлено значение ```"json"```.
+```js
+$.getJSON(url [,data] [,success]);
+// назначение параметров url, data и success аналогичны тем, которые приведены в описании функции get
+```
+
+<details> 
+<summary> После загрузки страницы выведем список страниц </summary> 
+
+```html
+<ul id="pages"></ul>
+...
+<!-- После подключения библиотеки jQuery -->
+<script>
+    // после загрузки
+    $(function () {
+        // AJAX-запрос с помощью функции getJSON
+        //   url - адрес запроса
+        //   success - обработка данных при успешном ответе сервера
+        $.getJSON({
+            url: 'pages.json',
+            success: function (data) {
+                // переменная, для хранения результата
+                var output = '';
+                // переберём все страницы
+                for (var i in data.pages) {
+                    output += '<li><a href="' + data.pages[i].url + '">' + data.pages[i].title + "</a></li>";
+                }
+                // вставим список в элемент с id="pages"
+                $('#pages').empty().append(output);
+            }
+        });
+    });
+</script> 
+```
+
+```json
+{
+  "pages": [
+    {"title": "Название статьи 1", "url": "/pages/1.html"},
+    {"title": "Название статьи 2", "url": "/pages/2.html"},
+    {"title": "Название статьи 3", "url": "/pages/3.html"},
+    {"title": "Название статьи 4", "url": "/pages/4.html"},
+    {"title": "Название статьи 5", "url": "/pages/5.html"}
+  ]
+ 
+}  
+```
+
+</details>
+
+
+<details> 
+<summary> Использование метода .getJSON() </summary> 
+
+```html
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Использование метода .getJSON()</title>
+		<script src = "https://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
+		<script>
+	$( document ).ready(function() {
+	  $( "button" ).click(function() { // задаем функцию при нажатиии на элемент <button>
+	    $.getJSON( "test.json", function ( data, textStatus, jqXHR ) { // указываем url и функцию обратного вызова
+	      var out = ""; // создаем пустую строковую переменную
+	      for ( key in data ) { // создаем цикл for in
+		out += ( key + ": " + data[key] + "<br>"); // добавляем в переменную все ключи объекта и их значения
+	      };
+	      $( "div" ).html( out ); // добавляем в элемент <div> значение переменной
+	    })
+	  })
+	});
+		</script>
+	</head>
+	<body>
+		<button>About</button>
+		<div></div>
+	</body>
+</html>
+```
+
+```json
+{
+	"firstName": "Борис",
+	"lastName": "Бритва",
+	"age": 25,
+	"phone": 88005553535
+}
+```
+
+</details>
+
+```$.getScript()```
+Предназначена для загрузки JavaScript файла с сервера посредством HTTP GET запроса и его последующего выполнения.
+```js
+$.getScript(url [,success]);
+// url - URL-адрес скрипта
+// success - функция Function(script, textStatus, xhr) будет выполнена после прихода успешного ответа от сервера
+  // script - текст скрипта
+  // textStatus - статус ответа
+  // xhr - объект XMLHTTPRequest
+```
+
+<details> 
+<summary> После загрузки страницы получим с помощью AJAX запроса скрипт и выполним его </summary> 
+
+```html
+<!-- После подключения библиотеки jQuery -->
+<script>
+    // после загрузки
+    $(function () {
+        $.getScript('script.js');
+    });
+</script>
+```
+
+```js
+$('body').css('background-color', 'lime');
+```
+
+</details>
 
 ## ```jqXHR``` Props
 
