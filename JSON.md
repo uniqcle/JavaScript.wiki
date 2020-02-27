@@ -3,7 +3,7 @@
 - JSONP
  
 
-### JSON Structure
+## JSON Structure
 
 ```JSON Placeholder```   ```https://jsonplaceholder.typicode.com/```
 
@@ -53,7 +53,7 @@ var person = {
 } // объект JavaScript
 ```
 
-### JSON Methods
+## JSON Methods
 В отличие от объекта JavaScript JSON представляет собой строку.
 
 ```js
@@ -82,3 +82,4 @@ var person = JSON.parse(personData);
 var personString = JSON.strigify(person);
 ```
 
+## JSONP
