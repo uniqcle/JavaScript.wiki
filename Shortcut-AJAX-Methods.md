@@ -174,6 +174,176 @@ $.get({settings}); // аналогично $.ajax({});
 
 </details>
 
+<details> 
+<summary> Получение каждые 5 секунд нового изображения (URL) из определённой директории на сервере </summary> 
+
+```html
+<!-- Элемент, в который будем выводить картинку -->
+<div id="random-image"></div>
+...
+<!-- После подключения библиотеки jQuery -->
+<script>
+// после загрузки
+$(function(){
+  // создадим функцию, которая будет выполнять AJAX-запрос на сервер
+  var showRandomImage = function(){
+    // контент функции
+    $.get({
+      url: 'random-image.php', // URL-запроса
+      success: function(data) { // при успешном ответе 
+        // если в элементе с id="random-image" нет элемента img
+        if ($('#random-image').find('img').length===0) {
+          // то добавим его и установим ему в качестве src полученное с сервера значения
+          $('#random-image').append('<img src="' + data + '" style="max-width: 300px">');
+        } else {
+          // если элемент img есть, то просто ему установим значение src
+          $('#random-image img').attr('src', data);        
+        }
+      };
+    });
+  };
+  // выполним функцию 
+  showRandomImage();
+  // будем выполнять функцию каждые 5 секунд
+  window.setInterval(showRandomImage,5000); 
+});
+</script>
+```
+
+```php
+<?php
+// находим изображения с расширением jpeg и png, расположенные в каталоге images относительно текущего пути
+$images = glob(dirname(__FILE__).'/images/*.{jpeg,png}', GLOB_BRACE);
+// получаем найденное количество файлов
+$totalImg = count($images);
+// возвращаем случайное число (изображение)
+$randomImage = rand(0, $totalImg-1);
+// получаем случайное изображение (URL)
+$image = $images[$randomImage];
+// заменяем обратный слэш на обычный
+$imageUrl = str_replace('\\','/',$image); 
+// удаляем из пути корневую директорию документа
+$imageUrl = str_replace($_SERVER['DOCUMENT_ROOT'], '', $imageUrl);
+// возвращаем URL картинки
+echo $imageUrl;
+// завершаем работу
+exit();
+```
+
+</details>
+
+<details> 
+<summary> Загружаем данные с сервера и размещаем, возвращенный HTML </summary> 
+
+```html
+<!-- Элемент, в который будем загружать данные -->
+<div id="contents"></div>
+<!-- Кнопка для подгрузки данных в блок -->
+<button class="load-ajax-content" data-content="content1">Ещё загрузить</button>
+...
+<!-- После подключения библиотеки jQuery -->
+<script>
+    // после загрузки
+    $(function () {
+        // количество элементов для загрузки
+        var count = 2;
+        // начальное смещение
+        var offset = 0;
+        // выполним AJAX-запрос на сервер, используя метод GET
+        //   contents.php - URL запроса
+        //   count и offset - данные, отправляемые на сервер 
+        //   метод done - для обработки успешного ответа от сервера
+        var getContents = function () {
+            $.get({
+                url: 'contents.php',
+                data: {'count': count, 'offset': offset}
+            })
+                .done(function (data) { // при успешном ответе
+                    if (data) {
+                        var output = ''; // результат, который добавим в элемент
+                        offset += count; // увеличиваем смещение
+                        // если у объекта data есть свойство btn-more, то скрываем кнопку
+                        if (data.hasOwnProperty('btn-more')) {
+                            $('.load-ajax-content').hide();
+                        }
+                        // обрабатываем полученные данные
+                        if (data.hasOwnProperty('result')) {
+                            for (var content in data['result']) {
+                                output += '<h2>' + data['result'][content]['pagetitle'] + '</h2>';
+                                console.log(content);
+                                output += '<p>' + data['result'][content]['introtext'] + '</p>';
+                            }
+                        }
+                        // вставляем результат в элемент с id="contents"
+                        $('#contents').append(output);
+                    }
+                });
+        };
+        // получаем первую порцию данных и вставляем их в страницу
+        getContents();
+        // добавляем контент на страницу при нажатии на кнопку "Ещё загрузить" 
+        $('.load-ajax-content').click(function () {
+            getContents();
+        });
+    });
+</script>
+```
+
+```php
+<?php
+ 
+// набор данных
+$contents = array(
+  array(
+    'pagetitle' => 'Заголовок_1',
+    'introtext' => 'Описание_1...'
+  ),
+  array(
+    'pagetitle' => 'Заголовок_2',
+    'introtext' => 'Описание_2...'
+  ),
+  array(
+    'pagetitle' => 'Заголовок_3',
+    'introtext' => 'Описание_3...'
+  ),  
+  array(
+    'pagetitle' => 'Заголовок_4',
+    'introtext' => 'Описание_4...'
+  ),  
+  array(
+    'pagetitle' => 'Заголовок_5',
+    'introtext' => 'Описание_5...'
+  ),  
+  array(
+    'pagetitle' => 'Заголовок_6',
+    'introtext' => 'Описание_6...'
+  ),    
+);
+ 
+// получаем значение ключа count из GET массива (+очищающий фильтр)
+$count = filter_var($_GET['count'],FILTER_SANITIZE_NUMBER_INT);
+// получаем значение ключа offset из GET массива (+очищающий фильтр)
+$offset = filter_var($_GET['offset'],FILTER_SANITIZE_NUMBER_INT);
+ 
+// добавляем порцию данных, соответствующую ключам, в переменную output
+$output =  array('result' => array_slice($contents, $offset, $count));
+ 
+// дополнительно добавляем в массив $output ключ btn-more, если больше нет данных 
+if (($offset+$count)>=count($contents)) {
+    $output['btn-more'] = 'hide';
+}
+ 
+// устанавливаем заголовок
+header('Content-Type: application/json');
+// кодируем массив $output в формате JSON
+echo json_encode($output);
+// завершаем работу скрипта
+exit();
+```
+
+</details>
+
+
 
 ## ```jqXHR``` Props
 
@@ -181,7 +351,7 @@ $.get({settings}); // аналогично $.ajax({});
 
 В jQuery обработать отложенные события AJAX можно также с помощью Promise методов ```.done()``` (при успешном ответе), ```.fail``` (при ошибке), ```.always()``` (при успешном ответе или при ошибке).
 ```js
-var xhr = $.get([settings])
+var xhr = $.get({settings})
   .done(function() {
     // действия при успехе
   })
