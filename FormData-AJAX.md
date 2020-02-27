@@ -18,6 +18,18 @@ var formData = new FormData();
 // создание объекта FormData и добавлением в него всех полей формы subscribe
 var formData = new FormData(document.forms.subscribe);
 ```
+```js
+$('#register').on('submit', function(e){
+      e.preventDefault();
+
+      var formData = $('#register').serialize();
+
+      $.post('data/register.php', formData, function(data){
+        $('#register').html(data);
+
+      }); 
+    });
+```
 
 ## Methods of FormData Object
 
