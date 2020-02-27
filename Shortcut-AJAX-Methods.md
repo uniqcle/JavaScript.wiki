@@ -371,6 +371,65 @@ $.post({settings});
 ```
 
 <details> 
+<summary> Отправка форм. Регистрация </summary> 
+
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+  <meta charset="UTF-8">
+  <title>JavaScript и jQuery - Глава 8</title>
+    <link rel="stylesheet" href="css/c08.css" />
+  </head>
+  <body>
+
+    <header>
+      <h1>МОЗГОВОЙ ШТУРМ</h1>
+    </header>
+
+    <section id="content">
+      <div class="half">
+        <img src="img/register-circuitboard.jpg" alt="печатная плата" />
+      </div>
+      <div class="half">
+        <form id="register" action="http://xanadu.myjino.ru/example/php/register.php" method="post">
+          <h2>Регистрация</h2>
+          <label for="name">Логин</label><input type="text" id="name" name="name" />
+          <label for="pwd">Пароль</label><input type="password" id="pwd" name="pwd" />
+          <label for="email">E-mail</label><input type="email" id="email" name="email" />
+          <input type="submit" value="Регистрация" />
+        </form>
+      </div>
+    </section>
+
+    <script src="js/jquery-1.11.0.min.js"></script>
+    <script>
+    $('#register').on('submit', function(e){
+      e.preventDefault();
+
+      var formData = $('#register').serialize();
+
+      $.post('data/register.php', formData, function(data){
+        $('#register').html(data);
+
+      }); 
+    });
+    </script>
+
+  </body>
+</html>
+```
+
+```php
+<?php 
+	echo "Спасибо за регистрацию, " . $_POST["name"] . "!<br />";
+	echo "Электронное письмо с ссылкой для подтверждения регистрации выслано по адресу " . $_POST["email"] . ".";
+?>
+```
+
+</details>
+
+<details> 
 <summary> Пользователю предложим угадать наш цвет. </summary> 
 
 ```html
