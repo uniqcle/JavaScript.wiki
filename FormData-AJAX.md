@@ -2,6 +2,7 @@
 - Methods of FormData Object
 - Sending FormData via JS
 - Sending FormData via jQuery
+- Sending Files
 
 Назначение объекта FormData
 Объект FormData предназначен для кодирования данных, которые необходимо отправить на сервер посредством технологии AJAX (XMLHttpRequest).
