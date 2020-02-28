@@ -1,5 +1,5 @@
 - [Creating of FormData Object](https://github.com/uniqcle/JavaScript/wiki/FormData-AJAX#creating-of-formdata-object)
-- Methods of FormData Object
+- [Methods of FormData Object](https://github.com/uniqcle/JavaScript/wiki/FormData-AJAX#methods-of-formdata-object)
 - Sending FormData via JS
 - Sending FormData via jQuery
 - Sending Files
