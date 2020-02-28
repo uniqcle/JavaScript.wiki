@@ -95,7 +95,7 @@ formData.delete('key');
 - получать ответ от сервера и выводить его после некоторой обработки посредством JavaScript на страницу.
 
 <details> 
-<summary> Использование FormData для кодирования данных формы </summary> 
+<summary> Использование FormData для кодирования данных формы JS</summary> 
 
 ```html
 <!DOCTYPE html>
@@ -209,3 +209,99 @@ contentType: false,
 
 Перепишем вышепредставленный код JavaScript с помощью методов библиотеки jQuery:
 
+<details> 
+<summary> Использование FormData для кодирования данных формы jQuery</summary> 
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <title></title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+  <script
+  src="https://code.jquery.com/jquery-3.4.1.js"
+  integrity="sha256-WpOohJOqMqqyKL9FccASB9O0KwACQJpFTUBLTYOVvVU="
+  crossorigin="anonymous"></script>
+
+</head>
+<body>
+<div class="container">
+  <div class="panel panel-danger">
+    <div class="panel-heading">Данные, которые пришли с сервера:</div>
+    <!-- Контейнер для вывода результата (id = "result") -->
+    <div class="panel-body" id="result"></div>
+  </div>
+  <!-- HTML форма, данные которой будем отправлять на сервер по технологии AJAX (id="message") -->
+  <form id="message">
+    <div class="form-group">
+      <label for="name">Имя:</label>
+      <input type="text" class="form-control" name="name">
+    </div>
+    <div class="form-group">
+      <label for="name">Сообщение:</label>
+      <textarea class="form-control" rows="3" name="message"></textarea>
+    </div>
+    <button id="send-message" class="btn btn-primary">Отправить сообщение</button>
+  </form>
+</div>
+
+<script>
+  // после загрузки страницы
+  $(function() {
+    // при нажатии на кнопку "Отправить"
+    $('#message').submit(function(e) {
+      // отменяем отправку формы стандартным способом
+      e.preventDefault();
+
+      // создадим объект FormData и добавим в него данные из формы
+      var formData = new FormData($('#message')[0]);
+      // ajax-запрос (пример использования formdata в jquery):
+      //   url - адрес на который будет отправлен запрос
+      //   data - данные, которые необходимо отправить на сервер  
+      //   processData - отменить обработку данных
+      //   contentType - не устанавливать заголовок Content-Type 
+      //   type - тип запроса
+      //   dataType - тип данных ответа сервера
+      //   success - функция, которая будет выполнена после удачного запроса
+      $.ajax({
+        url: 'process.php',
+        data: formData,
+        processData: false,
+        contentType: false,
+        type: 'POST',
+        dataType: 'JSON',
+        success: function(data) {
+          var output = '<ul>';
+          $.each(data, function(key, value) {
+            output += '<li><b>' + key + "</b>: " + value + '</li>';
+          });
+          output += '</ul>';
+          $('#result').html(output);
+        }
+      });
+    });
+  });
+</script>
+</body>
+</html>
+```
+
+```php
+ <?php 
+ if(isset($_POST['name']) && (!empty($_POST['name']))){
+  $result['name'] = $_POST['name']; 
+ } else {
+  $result['name'] = 'Вы не ввели имя'; 
+ }
+
+
+ if((isset($_POST['message'])) && (!empty($_POST['message']))){
+    $result['message'] = $_POST['message'];  
+ } else {
+    $result['message'] = 'Вы не написали сообщение';
+ }
+
+ echo json_encode($result);
+```
+
+</details>
