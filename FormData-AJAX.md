@@ -1,7 +1,7 @@
 - [Creating of FormData Object](https://github.com/uniqcle/JavaScript/wiki/FormData-AJAX#creating-of-formdata-object)
 - [Methods of FormData Object](https://github.com/uniqcle/JavaScript/wiki/FormData-AJAX#methods-of-formdata-object)
 - [Sending FormData via JS](https://github.com/uniqcle/JavaScript/wiki/FormData-AJAX#sending-formdata-via-js)
-- Sending FormData via jQuery
+- [Sending FormData via jQuery](https://github.com/uniqcle/JavaScript/wiki/FormData-AJAX#sending-formdata-via-jquery)
 - Sending Files
 
 Назначение объекта FormData
@@ -306,3 +306,5 @@ contentType: false,
 ```
 
 </details>
+
+## Sending Files
