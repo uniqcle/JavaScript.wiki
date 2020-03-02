@@ -2,7 +2,7 @@
 - [Methods of FormData Object](https://github.com/uniqcle/JavaScript/wiki/FormData-AJAX#methods-of-formdata-object)
 - [Sending FormData via JS](https://github.com/uniqcle/JavaScript/wiki/FormData-AJAX#sending-formdata-via-js)
 - [Sending FormData via jQuery](https://github.com/uniqcle/JavaScript/wiki/FormData-AJAX#sending-formdata-via-jquery)
-- Sending Files
+- [Sending Files](https://github.com/uniqcle/JavaScript/wiki/FormData-AJAX#sending-files)
 
 Назначение объекта FormData
 Объект FormData предназначен для кодирования данных, которые необходимо отправить на сервер посредством технологии AJAX (XMLHttpRequest).
