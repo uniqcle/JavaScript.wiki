@@ -464,3 +464,10 @@ elSelectPackage.addEventListener('change', packageHint, false);
 </details>
 
 ### Files 
+```html
+<input type="file" id = "file" multiple="multiple" name="files[]" accept="image" required="required" title="Необходимо выбрать минимум один файл" />```
+
+```js
+  var fileName = document.getElementById('file'); 
+  console.log(fileName.files.length);
+```
