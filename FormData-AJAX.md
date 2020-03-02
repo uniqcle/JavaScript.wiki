@@ -60,6 +60,70 @@ formData.append('key','value1'); //"key":"value1"
 ```js
 formData.append('key','value2'); //"key":["value1", "value2"]
 ```
+<details> 
+<summary> Использование FormData для кодирования данных формы jQuery</summary> 
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <title></title>
+</head>
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+
+<body>
+<div class="container">
+  <!-- Блок, в который будем выводить путь к файлу на сервере -->
+  <p class="alert alert-info">
+    Результат:<br><span id="result"></span>
+  </p>
+  <div class="form-group">
+    <!-- Элемент, для выбора файла  -->  
+    <input type="file" id = "file" multiple="multiple" name="files[]"  required="required" title="Необходимо выбрать минимум один файл" />
+
+  </div>
+    <!-- Элемент для отправки файла на сервер  -->    
+  <button id="upload-image" class="btn btn-primary">Отправить</button>
+</div>
+
+
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+  document.getElementById('upload-image').addEventListener('click', function(e){
+
+    e.preventDefault();
+
+    var fileName = document.getElementById('file'); 
+    var result = document.getElementById('result'); 
+
+    if(fileName.files.length){
+
+        var formData = new FormData(); 
+
+        formData.append('file', fileName.files[0]); 
+
+        var xhr = new XMLHttpRequest(); 
+
+        xhr.open('POST', 'process.php');
+
+        xhr.addEventListener('readystatechange', function(){
+          if((xhr.readyState == 4) && (xhr.status == 200)){
+
+            result.innerHTML = xhr.response; 
+          }
+        });
+
+        xhr.send(formData);  
+    }
+ 
+ 
+  });
+});
+</script>
+</body>
+</html>
+```
+</details>
 
 #### ```set```
 
