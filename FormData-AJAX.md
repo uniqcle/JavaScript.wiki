@@ -372,3 +372,113 @@ contentType: false,
 </details>
 
 ## Sending Files
+
+<details> 
+<summary> JS. Использование FormData для отправки файла на сервер</summary> 
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <title></title>
+</head>
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+
+<body>
+<div class="container">
+  <!-- Блок, в который будем выводить путь к файлу на сервере -->
+  <p class="alert alert-info">
+    Результат:<br><span id="result"></span>
+  </p>
+  <div class="form-group">
+    <!-- Элемент, для выбора файла  -->  
+    <input type="file" id = "file" multiple="multiple" name="files[]"  required="required" title="Необходимо выбрать минимум один файл" />
+
+  </div>
+    <!-- Элемент для отправки файла на сервер  -->    
+  <button id="upload-image" class="btn btn-primary">Отправить</button>
+</div>
+
+
+<script>
+// после загрузки DOM модели
+document.addEventListener('DOMContentLoaded', function() {
+  // при нажатию на кнопку upload-image
+  document.getElementById('upload-image').addEventListener('click', function() {
+    // элемент, содержащий файл выбранный пользователем
+   
+    var file = document.getElementById('file');
+    // элемент для вывода результата
+    var result = document.getElementById('result');
+    // если элемент содержит файл, то
+    if (file.files.length) {
+      // создаём объект formData
+      var formData = new FormData();
+      // добавляем в formData файл
+      formData.append('file', file.files[0]);
+      
+
+
+      // создаём объект XMLHttpRequest
+      var request = new XMLHttpRequest();
+      // инициализирум запрос
+      request.open('POST', 'process.php');
+      // при изменении состояния запроса        
+      request.addEventListener('readystatechange', function() {
+        // если запрос завершился и код ответа сервера OK (200), то
+        if (this.readyState == 4 && this.status == 200) {
+          // помещаем в элемент result результат ответа сервера
+          result.innerHTML = this.responseText;
+        }
+      });
+      // отправляем запрос
+      request.send(formData);
+    } else {
+      result.innerHTML = "Не выбран файл для загрузки!";
+    }
+  });
+});
+</script>
+</body>
+</html>
+```
+
+```php
+<?php
+// переменная для хранения результата
+$result = 'Файл не был успешно загружен на сервер';
+// путь для загрузки файлов
+$upload_path = dirname(__FILE__) . '/uploads/';
+
+// если файл был успешно загружен, то
+if ($_FILES['file']['error'] == UPLOAD_ERR_OK) {
+  // получаем расширение исходного файла
+  $extension_file = mb_strtolower(pathinfo($_FILES['file']['name'], PATHINFO_EXTENSION));
+  // получаем уникальное имя под которым будет сохранён файл 
+  $full_unique_name = $upload_path . uniqid('file_', true).'.'.$extension_file;
+  // перемещает файл из временного хранилища в указанную директорию
+  if (move_uploaded_file($_FILES['file']['tmp_name'], $full_unique_name)) {
+    // записываем в переменную $result ответ
+    $result = 'Файл загружен и доступен по адресу: <b>/' . substr($full_unique_name, strlen($_SERVER['DOCUMENT_ROOT'])+1) . '</b>';
+  } else {
+    // записываем в переменную $result сообщение о том, что произошла ошибка
+    $result = "Произошла обшибка при загрузке файла на сервер";
+  }
+}
+// возвращаем результат (ответ сервера)
+echo $result;
+?>
+```
+
+</details>
+
+<details> 
+<summary> jQuery. Использование FormData для отправки файла на сервер</summary> 
+
+```html
+```
+
+```php
+```
+
+</details>
