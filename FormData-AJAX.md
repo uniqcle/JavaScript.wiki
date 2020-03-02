@@ -417,8 +417,6 @@ document.addEventListener('DOMContentLoaded', function() {
       // добавляем в formData файл
       formData.append('file', file.files[0]);
       
-
-
       // создаём объект XMLHttpRequest
       var request = new XMLHttpRequest();
       // инициализирум запрос
