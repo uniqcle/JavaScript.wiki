@@ -470,4 +470,5 @@ elSelectPackage.addEventListener('change', packageHint, false);
 ```js
   var fileName = document.getElementById('file'); 
   console.log(fileName.files.length);
+  console.log(fileName.files[0]); // Первый файл
 ```
