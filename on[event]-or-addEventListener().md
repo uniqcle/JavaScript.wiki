@@ -46,6 +46,26 @@ function myFunction() {
   //...
 }
 ```
+```js
+var pullfiles=function(){ 
+    // выбираем файловые инпуты на странице
+    var fileInput = document.querySelector("#myfiles");
+    var files = fileInput.files;
+    // кешируем files.length 
+    var fl=files.length;
+    var i=0;
+
+    while ( i < fl) {
+        // локализуем файловую переменную в цикле
+        var file = files[i];
+        alert(file.name);
+        i++;
+    }    
+}
+
+// привязываем событие изменения input
+document.querySelector("#myfiles").onchange=pullfiles;
+```
 > Если за вызываемой функцией сразу идут скобки интерпретатор сразу же должен выполнить записанный в ней код. Если необходимо чтобы код выполнился после срабатывания события, то скобки не ставятся. 
 
 ```js
