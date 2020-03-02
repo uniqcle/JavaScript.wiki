@@ -3,7 +3,7 @@
 - [Input Fields](https://github.com/uniqcle/JavaScript/wiki/Forms#input-fields-text-textarea) ```text```, ```textarea```
 - [Checkboxes & Radio Buttons](https://github.com/uniqcle/JavaScript/wiki/Forms#checkboxes--radio-buttons-checkbox-radio) ```checkbox```, ```radio```
 - [Select](https://github.com/uniqcle/JavaScript/wiki/Forms#select-select) ```select```
-- Files ```file```
+- [Files](https://github.com/uniqcle/JavaScript/wiki/Forms#files) ```file```
 
 ### Form Object
 ```html
