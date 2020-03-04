@@ -474,9 +474,87 @@ echo $result;
 <summary> jQuery. Использование FormData для отправки файла на сервер</summary> 
 
 ```html
+<!DOCTYPE html>
+<html>
+<head>
+  <title></title>
+</head>
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+<script
+  src="https://code.jquery.com/jquery-3.4.1.min.js"
+  integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo="
+  crossorigin="anonymous"></script>
+<body>
+<div class="container">
+  <!-- Блок, в который будем выводить путь к файлу на сервере -->
+  <p class="alert alert-info">
+    Результат:<br><span id="result"></span>
+  </p>
+  <div class="form-group">
+    <!-- Элемент, для выбора файла  -->  
+    <input type="file" id = "file" multiple="multiple" name="files[]"  required="required" title="Необходимо выбрать минимум один файл" />
+
+  </div>
+    <!-- Элемент для отправки файла на сервер  -->    
+  <button id="upload-image" class="btn btn-primary">Отправить</button>
+</div>
+
+
+<script>
+  $(function(){
+    $('#upload-image').on('click', function(e){
+      e.preventDefault(); 
+      var file = $('#file');
+      var result = $('#result');
+
+      if(file.prop('files').length){
+        var formData = new FormData(); 
+
+        formData.append('file', file.prop('files')[0]);
+
+        $.ajax({
+          url: 'process.php', 
+          data: formData, 
+          processData: false, 
+          contentType: false, 
+          type: 'POST', 
+          success: function(data){
+            result.html(data); 
+          }
+        });
+      } else {
+        result.html("Не выбран файл для загрузки");
+      }
+    });
+  });
+
+</script>
+</body>
+</html>
 ```
 
 ```php
+// путь для загрузки файлов
+$upload_path = dirname(__FILE__) . '/uploads/';
+
+// если файл был успешно загружен, то
+if ($_FILES['file']['error'] == UPLOAD_ERR_OK) {
+  // получаем расширение исходного файла
+  $extension_file = mb_strtolower(pathinfo($_FILES['file']['name'], PATHINFO_EXTENSION));
+  // получаем уникальное имя под которым будет сохранён файл 
+  $full_unique_name = $upload_path . uniqid('file_', true).'.'.$extension_file;
+  // перемещает файл из временного хранилища в указанную директорию
+  if (move_uploaded_file($_FILES['file']['tmp_name'], $full_unique_name)) {
+    // записываем в переменную $result ответ
+    $result = 'Файл загружен и доступен по адресу: <b>/' . substr($full_unique_name, strlen($_SERVER['DOCUMENT_ROOT'])+1) . '</b>';
+  } else {
+    // записываем в переменную $result сообщение о том, что произошла ошибка
+    $result = "Произошла обшибка при загрузке файла на сервер";
+  }
+}
+// возвращаем результат (ответ сервера)
+echo $result;
+?>
 ```
 
 </details>
