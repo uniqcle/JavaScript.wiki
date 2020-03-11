@@ -1,4 +1,4 @@
-### Создание массива
+## Creating Array
 Литеральный способ
 ```javascript
 // Создаем массив и присваиваем значения.
@@ -36,7 +36,7 @@ el.textContent = colors[0];
 el.innerHTML = colors[0];
 */
 ```
-### Массивы объектов и объекты в массивах
+### Arrays of Objects and Objects in Arrays
 
 Массивы - это особый тип объектов. Массив содержит множество взаимосвязанных пар "имя/значение" (как и любой обект), но ключом к каждому значению служит индекс. 
 
@@ -104,7 +104,7 @@ costs = [420, 460, 230, 620];
 | 2	| {accom: 230, food: 0, phone: 0} |
 | 3	| {accom: 620, food: 150, phone: 60} |
 
-### Методы работы с массивами
+### Array Methods
 ```javascript
 //length - кол-во элементов в массиве
 var myArray = [34, 23, 54, 99]; 
@@ -177,3 +177,5 @@ for(let key of massive){
     console.log(key); 
 }
 ```
+## Object Map
+```https://itchief.ru/javascript/associative-arrays```
