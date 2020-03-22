@@ -1,8 +1,8 @@
-- Simple Function
-- Return Array
-- Function-expression. Named
-- Function-expression. Anonymous
-- Function-expression Immediately Called
+- [Simple Function](https://github.com/uniqcle/JavaScript/wiki/Functions#simple-function)
+- [Return Array](https://github.com/uniqcle/JavaScript/wiki/Functions#return-array)
+- [Function-expression. Named](https://github.com/uniqcle/JavaScript/wiki/Functions#function-expression-named)
+- [Function-expression. Anonymous](https://github.com/uniqcle/JavaScript/wiki/Functions#function-expression-anonymous)
+- [Function-expression Immediately Called](https://github.com/uniqcle/JavaScript/wiki/Functions#function-expression-immediately-called)
 - [Arrow Function](https://github.com/uniqcle/JavaScript/wiki/Functions#arrow-function)
 - ```setTimeout```/```setInterval```
 - [Callback](https://github.com/uniqcle/JavaScript/wiki/Functions#callback)
