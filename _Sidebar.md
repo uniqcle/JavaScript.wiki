@@ -62,6 +62,7 @@
   - [addEventListener](https://github.com/uniqcle/JavaScript/wiki/on%5Bevent%5D-or-addEventListener())
   - [Event Flow](https://github.com/uniqcle/JavaScript/wiki/Event-Flow)
   - [Event Object](https://github.com/uniqcle/JavaScript/wiki/Event-Object)
+  - [Event Loop](https://github.com/uniqcle/JavaScript/wiki/Event-Loop)
 
 </details> 
 
