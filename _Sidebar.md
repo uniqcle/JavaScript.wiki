@@ -15,7 +15,7 @@
 <summary> Object Oriented JS </summary> 
 
   - [Create,Upd,Del](https://github.com/uniqcle/JavaScript/wiki/Create,Update,Delete-Properties-and-Methods)
-  - [Keyword **this**](https://github.com/uniqcle/JavaScript/wiki/Keyword-this-in-Object)
+  - [Keyword ```this```, ```bind```, ```call```, ```apply```](https://github.com/uniqcle/JavaScript/wiki/Keyword-this-in-Object)
   - [Ineheritance & Composition](https://github.com/uniqcle/JavaScript/wiki/Inheritance-&-Composition)
 
 </details>
