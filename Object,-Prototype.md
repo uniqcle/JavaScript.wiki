@@ -1,4 +1,7 @@
-### Литеральная нотация
+## Object 
+
+### Literal Notation
+
 Литеральная нотация - простейший и наиболее популярный способ создания объектов. 
 ```js
 // Создаем объект
@@ -59,7 +62,8 @@ elName.textContent = hotel.name;                   // Обновляем HTML с
 var elRooms = document.getElementById('rooms');    // Получаем элемент
 elRooms.textContent = hotel.checkAvailability();   // Обновляем HTML со свойством объект
 ```
-### Нотация конструктора
+
+### Constructor
 ```js
 var hotel = new Object(); 
 
@@ -120,7 +124,7 @@ var details2 = parkHotel.name + ', свободно номеров: ';
 var elHotel2 = document.getElementById('hotel2');
 elHotel2.textContent = details2;
 ```
-### Добавление и удаление свойств
+### Add/Delete
 ```js
 // Создаем объект
 var hotel = {
@@ -144,7 +148,7 @@ var elGym = document.getElementById('gym');        // Получаем элем�
 elGym.className = hotel.gym;                       // Обновляем HTML со свойством объекта
 ```
 
-### Prototype
+## Prototype
 
 С помощью него мы расширяем объекты
 
