@@ -1,4 +1,4 @@
-### Ключевое слово this
+### Keyword ```this```
 
 ```this``` используется в функциях и объектах. Его значение зависит от того, где объявляется функция. Всегда указывает на один объект, которым оперирует функция. 
 
@@ -59,4 +59,52 @@ shape.getWidth = showWidth;
 // this теперь указывает на объект shape, а не на глобальный контекст. 
 // На страницу запишется  300
 shape.getWidth(); 
+```
+
+### ```.bind()```, ```.call()```, ```.apply()```
+
+```js
+function sayHello(){
+    console.log('Hello, ', this); 
+}
+
+const person = {
+    name: 'Fedor', 
+    surname: 'Vladilen', 
+    hello: sayHello, 
+    helloWindow: sayHello.bind(window), //передаем контекст this из глобально. области
+    helloThis: sayHello.bind(this), 
+    logInfo: function(job, phone){
+        console.group(`${this.name} info`); 
+        console.log(`Name is ${this.name}`);
+        console.log(`Surname is ${this.surname}`);  
+        console.log(`Phone is ${phone}`);
+        console.log(`Job is ${job}`) 
+        console.groupEnd(); 
+    }
+}
+
+const lena = {
+    name: 'Elena', 
+    surname: 'Viktorovna'
+}
+
+// .bind() Передаем контекст другого объекта
+const fnLenaLog = person.logInfo.bind(lena)('Frontend', '324234');
+fnLenaLog;  
+
+const fnLenaLog = person.logInfo.bind(lena);
+fnLenaLog('Frontend', '324234'); 
+ 
+// или так
+const fnLenaLog = person.logInfo.bind(lena, 'Frontend', '324234');
+fnLenaLog();  
+
+//.call() вызывать можно сразу с параметрами
+const fnLenaLog = person.logInfo.call(lena, 'Frontend', '324234');
+fnLenaLog;  
+
+//.apply() 2-й аргумент массив
+const fnLenaLog = person.logInfo.apply(lena, ["Frontend", "23423423"]); 
+fnLenaLog; 
 ```
