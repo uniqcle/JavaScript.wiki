@@ -6,7 +6,7 @@
 - [Arrow Function](https://github.com/uniqcle/JavaScript/wiki/Functions#arrow-function)
 - ```setTimeout```/```setInterval```
 - [Callback](https://github.com/uniqcle/JavaScript/wiki/Functions#callback)
-- [Closures]()
+- [Closures](https://github.com/uniqcle/JavaScript/wiki/Functions#closures)
 
 ### Simple Function
 ```javascript
