@@ -143,7 +143,10 @@ function createCulc(n){
 const calc = createCulc(2); 
 calc(); 
 
-// Пример складывание чисел
+<details>
+<summary> Пример складывание чисел </summary>
+
+```js
 function incrementor(n){
     return function(num){
         return num + n; 
@@ -156,7 +159,12 @@ const addTwo = incrementor(2);
 console.log(addOne(1)); 
 console.log(addTwo(2)); 
 
-// Пример генерация url
+</details>
+
+<details>
+<summary>Пример генерация url</summary>
+
+```js
 function generateUrl(domain){
     return function(url){
         console.log(`http://${url}.${domain}`); 
@@ -169,6 +177,8 @@ const ruUrl = generateUrl('ru');
 console.log(comUrl('google')); 
 console.log(ruUrl('yandex')); 
 ```
+
+</details>
 
 <details>
 <summary>Подвязка контекста</summary>
