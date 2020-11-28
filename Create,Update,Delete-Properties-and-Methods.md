@@ -167,4 +167,20 @@ lena.name = 'Elena';
 const str = 'Im string'; // str = new String('Im string')
 ```
 
+```js
+//Пример
+const array = [1, 2, 3, 4, 5];
 
+// function multiBy(arr, n){
+//     return arr.map(function(i){
+//         return i*n; 
+//     })
+// }
+// console.log(multiBy(array, 2)); 
+
+Array.prototype.mutliBy = function(n){
+    return this.map(function(i){
+        return i*n
+    })
+}
+```
