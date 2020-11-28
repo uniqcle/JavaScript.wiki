@@ -142,6 +142,7 @@ function createCulc(n){
 
 const calc = createCulc(2); 
 calc(); 
+```
 
 <details>
 <summary> Пример складывание чисел </summary>
@@ -158,6 +159,7 @@ const addTwo = incrementor(2);
 
 console.log(addOne(1)); 
 console.log(addTwo(2)); 
+```
 
 </details>
 
