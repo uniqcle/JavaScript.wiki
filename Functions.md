@@ -6,6 +6,7 @@
 - [Arrow Function](https://github.com/uniqcle/JavaScript/wiki/Functions#arrow-function)
 - ```setTimeout```/```setInterval```
 - [Callback](https://github.com/uniqcle/JavaScript/wiki/Functions#callback)
+- [Closures]()
 
 ### Simple Function
 ```javascript
@@ -128,4 +129,43 @@ x+y;
 			console.log(response);
 		});
 	} );
+```
+### Closures
+
+```js
+// Замыкает n внутри себя
+function createCulc(n){
+    return function(){
+        console.log(1000*n) 
+    }
+}
+
+const calc = createCulc(2); 
+calc(); 
+
+// Пример складывание чисел
+function incrementor(n){
+    return function(num){
+        return num + n; 
+    }
+}
+
+const addOne = incrementor(2); 
+const addTwo = incrementor(2);
+
+console.log(addOne(1)); 
+console.log(addTwo(2)); 
+
+// Пример генерация url
+function generateUrl(domain){
+    return function(url){
+        console.log(`http://${url}.${domain}`); 
+    }
+}
+
+const comUrl = generateUrl('com'); 
+const ruUrl = generateUrl('ru'); 
+
+console.log(comUrl('google')); 
+console.log(ruUrl('yandex')); 
 ```
