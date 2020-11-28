@@ -143,3 +143,28 @@ elPool.className = hotel.pool;                     // Обновляем HTML с
 var elGym = document.getElementById('gym');        // Получаем элемент
 elGym.className = hotel.gym;                       // Обновляем HTML со свойством объекта
 ```
+
+### Prototype
+
+С помощью него мы расширяем объекты
+
+```js
+const person = new Object({
+    name: 'Andrey', 
+    age: 25, 
+    greet: function(){
+        console.log('Hello'); 
+    } 
+}); 
+// Создание прототипа
+Object.prototype.sayHello = function(){
+    console.log('Hello, friend');
+}
+
+const lena = Object.create(person); 
+lena.name = 'Elena'; 
+
+const str = 'Im string'; // str = new String('Im string')
+```
+
+
