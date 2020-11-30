@@ -63,6 +63,40 @@ shape.getWidth();
 
 ### ```.bind()```, ```.call()```, ```.apply()```
 
+
+```js
+const elem = document.querySelector('.b-1');
+const elem2 = document.querySelector('.b-2');
+
+// CALL
+//elem.onclick = test; 
+
+function test(color){
+    this.style.background = color; 
+}
+
+// test.call(elem); Вызываем ф-ию и передаем контекст
+
+elem2.addEventListener("click", function(){
+    test.call(elem, 'orange'); // аргументы передаем списком
+}); 
+
+// APPLY
+elem2.addEventListener("click", function(){
+     test.apply(elem, ['orange']); // аргументы передаем массивом
+ }); 
+
+// BIND привязываем контекст и создаем новый экземпляр ф-ии
+const a = test.bind(elem, 'orange'); 
+const b = test.bind(elem2, 'green'); 
+
+elem.onclick = a; 
+elem2.onclick = b; 
+```
+
+<details>
+<summary> Пример привязки </summary> 
+
 ```js
 function sayHello(){
     console.log('Hello, ', this); 
@@ -108,3 +142,5 @@ fnLenaLog;
 const fnLenaLog = person.logInfo.apply(lena, ["Frontend", "23423423"]); 
 fnLenaLog; 
 ```
+
+</details>
