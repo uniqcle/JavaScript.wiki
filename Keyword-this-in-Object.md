@@ -1,4 +1,4 @@
-### Keyword ```this```
+## Keyword ```this```
 
 ```this``` используется в функциях и объектах. Его значение зависит от того, где объявляется функция. Всегда указывает на один объект, которым оперирует функция. 
 
@@ -61,7 +61,7 @@ shape.getWidth = showWidth;
 shape.getWidth(); 
 ```
 
-### ```.bind()```, ```.call()```, ```.apply()```
+## ```.bind()```, ```.call()```, ```.apply()```
 
 
 ```js
@@ -93,6 +93,9 @@ const b = test.bind(elem2, 'green');
 elem.onclick = a; 
 elem2.onclick = b; 
 ```
+
+### ```.bind()```
+
 
 <details>
 <summary> Пример привязки </summary> 
