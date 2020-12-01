@@ -169,6 +169,33 @@ bind(logInfo, person, '234234', 'uniqcle@yandex.ru')();
 
 </details>
 
+### ```.call()```
+
+```js
+const person = {
+    name: 'Andrey', 
+    age: 22
+}
+
+function logInfo(phone, email){
+    console.log(`Имя: ${this.name}, Телефон: ${phone}, Email: ${email}`); 
+}
+
+
+
+function call(fn, context, ...args){
+	 const uniqID = Date.now().toString(); 
+	 context[uniqID] = fn; 
+	 const result = context[uniqID](...args); 
+	 delete context[uniqID]
+	 return result; 
+}; 
+
+
+call(logInfo, person, '234234', 'uniqcle@yandex.ru'); 
+```
+
+
 <details>
 <summary> Пример привязки </summary> 
 
