@@ -1,5 +1,5 @@
 * [Keyword ```this```](https://github.com/uniqcle/JavaScript/wiki/Keyword-this-in-Object#keyword-this)
-* [```.bind()```, ```.call()```, ```.apply()```]()
+* [```.bind()```, ```.call()```, ```.apply()```](https://github.com/uniqcle/JavaScript/wiki/Keyword-this-in-Object#bind-call-apply)
 
 
 ## Keyword ```this```
