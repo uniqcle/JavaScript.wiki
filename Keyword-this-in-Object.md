@@ -96,8 +96,7 @@ elem2.onclick = b;
 
 ### ```.bind()```
 
-<details>
-<summary> Варианты реализации bind </summary>
+> Варианты реализации ```bind```
 
 ```js
 const person = {
@@ -109,12 +108,12 @@ function logInfo(phone, email){
     console.log(`Имя: ${this.name}, Телефон: ${phone}, Email: ${email}`); 
 }
 // demo
-// logInfo.bind(person)('234234', 'uniqcle@yandex.ru'); 
-// logInfo.bind(person, '234234' )( 'uniqcle@yandex.ru'); 
-// logInfo.bind(person, '234234', 'uniqcle@yandex.ru' )();
+logInfo.bind(person)('234234', 'uniqcle@yandex.ru'); 
+logInfo.bind(person, '234234' )( 'uniqcle@yandex.ru'); 
+logInfo.bind(person, '234234', 'uniqcle@yandex.ru' )();
 
 //1. Простой
-/*
+
 function bind(fn, context, ...rest){
     return fn.bind(context, ...rest); 
 }
@@ -122,10 +121,10 @@ function bind(fn, context, ...rest){
 bind(logInfo, person)('234234', 'uniqcle@yandex.ru'); 
 bind(logInfo, person, '234234')('uniqcle@yandex.ru');
 bind(logInfo, person, '234234', 'uniqcle@yandex.ru')(); 
-*/ 
+
 
 // 2. Без встроенных методов
-/*
+
 function bind(fn, context, ...rest){
     return function(...args){
         const uniqID = Date.now().toString(); 
@@ -139,10 +138,10 @@ function bind(fn, context, ...rest){
 bind(logInfo, person)('234234', 'uniqcle@yandex.ru'); 
 bind(logInfo, person, '234234')('uniqcle@yandex.ru');
 bind(logInfo, person, '234234', 'uniqcle@yandex.ru')(); 
-*/ 
+
 
 // 3. ES 5
-/*
+
 function bind(fn, context){
     const rest = Array.prototype.slice.call(arguments, 2); 
     return function(){
@@ -154,7 +153,7 @@ function bind(fn, context){
 bind(logInfo, person)('234234', 'uniqcle@yandex.ru'); 
 bind(logInfo, person, '234234')('uniqcle@yandex.ru');
 bind(logInfo, person, '234234', 'uniqcle@yandex.ru')(); 
-*/ 
+
 //4. ES6
 function bind(fn, context, ...rest){
     return function(...args){
@@ -167,7 +166,7 @@ bind(logInfo, person, '234234')('uniqcle@yandex.ru');
 bind(logInfo, person, '234234', 'uniqcle@yandex.ru')(); 
 ```
 
-</details>
+ 
 
 ### ```.call()```
 
@@ -193,6 +192,32 @@ function call(fn, context, ...args){
 
 
 call(logInfo, person, '234234', 'uniqcle@yandex.ru'); 
+```
+
+### ```.apply()```
+
+```js
+const person = {
+    name: 'Andrey', 
+    age: 22
+}
+
+function logInfo(phone, email){
+    console.log(`Имя: ${this.name}, Телефон: ${phone}, Email: ${email}`); 
+}
+
+
+
+function apply(fn, context, args){
+	 const uniqID = Date.now().toString(); 
+	 context[uniqID] = fn; 
+	 const result = context[uniqID](...args); 
+	 delete context[uniqID]
+	 return result; 
+}; 
+
+
+apply(logInfo, person, ['234234', 'uniqcle@yandex.ru']); 
 ```
 
 
