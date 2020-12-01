@@ -12,6 +12,11 @@
 </details>
 
 <details> 
+<summary> Advanced </summary> 
+
+</details>
+
+<details> 
 <summary> Object Oriented JS </summary> 
 
   - [Object, Prototype](https://github.com/uniqcle/JavaScript/wiki/Object,-Prototype)
