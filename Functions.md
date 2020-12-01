@@ -4,8 +4,6 @@
 - [Function-expression. Anonymous](https://github.com/uniqcle/JavaScript/wiki/Functions#function-expression-anonymous)
 - [Function-expression Immediately Called](https://github.com/uniqcle/JavaScript/wiki/Functions#function-expression-immediately-called)
 - [Arrow Function](https://github.com/uniqcle/JavaScript/wiki/Functions#arrow-function)
-- ```setTimeout```/```setInterval```
-- [Callback](https://github.com/uniqcle/JavaScript/wiki/Functions#callback)
 - [Closures](https://github.com/uniqcle/JavaScript/wiki/Functions#closures)
 
 ### Simple Function
@@ -109,27 +107,6 @@ x+y;
 
 Захватывают this из окружающего контекста
 
-### ```setTimeout()```/```setInterval()```
-
-### Callback
-```js
-	function getPosts(cb){
- 		var xhr = new XMLHttpRequest(); 
-		xhr.open('GET', 'https://jsonplaceholder.typicode.com/posts'); 
-		xhr.send();
-		xhr.onload = function(e){
-			var response = JSON.parse(xhr.response); 
-			cb( response );
-		}
- 	}
-
- 	var btn = document.getElementById('getData');
-	btn.addEventListener('click', e =>{
-		getPosts(response => {
-			console.log(response);
-		});
-	} );
-```
 ### Closures
 
 ```js
