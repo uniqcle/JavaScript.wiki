@@ -1,1 +1,3 @@
-* ```https://jsonplaceholder.typicode.com/``` JSON Placeholder
+> JSON Placeholder
+
+```https://jsonplaceholder.typicode.com/``` 
