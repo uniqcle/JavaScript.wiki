@@ -156,7 +156,7 @@
 <summary> Links </summary> 
 
   - [Учебник JS](https://itchief.ru/javascript/)
-  - [jQuery Plugins](https://github.com/uniqcle/jQuery/wiki/Plugins)
+  - [API](https://github.com/uniqcle/JavaScript/wiki/API)
 
 </details>
 
