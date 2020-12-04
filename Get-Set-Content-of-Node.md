@@ -4,6 +4,7 @@
   - [outerText](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#outertext)
   - [innerHTML](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#innerhtml)
   - [outerHTML](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#outerhtml)
+  - [Get Value Of Element's Form]()
 
 
  
@@ -70,4 +71,21 @@ one.innerHTML = "<i>Текст курсивом</i>";
 var one = document.getElementById('one'); 
 
 one.outerHTML = "<li id = 'test'>Обучный текст <strong>Жирный</strong></li>"; 
+```
+
+#### Get Value Of Element's Form
+
+```html
+<select id="ddlViewBy">
+  <option value="1">test1</option>
+  <option value="2" selected="selected">test2</option>
+  <option value="3">test3</option>
+</select>
+```
+```js
+var e = document.getElementById("ddlViewBy");
+var strUser = e.options[e.selectedIndex].value;
+/////////////////
+var e = document.getElementById("ddlViewBy");
+var strUser = e.options[e.selectedIndex].text;
 ```
