@@ -1,4 +1,4 @@
-  - [nodeValue](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#nodevalue)
+  - [nodeValue](https://github.com/uniqcle/JavaScript/wiki/Get-Set-Content-of-Node#nodevalue)
   - [textContent](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#textcontent)
   - [innerText](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#innertext)
   - [outerText](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#outertext)
