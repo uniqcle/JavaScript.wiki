@@ -158,6 +158,7 @@ var hotel = {
 hotel.gym = true;
 hotel.pool = false;
 delete hotel.booked;
+```
 
 <details>
 <summary>Обновляем HTML</summary>
