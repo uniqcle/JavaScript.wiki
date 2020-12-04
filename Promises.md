@@ -40,6 +40,56 @@ promise.
         .finally( () => console.log('Независимо от того что что выпало then/catch'));    
 ```
 
+<details>
+<summary>setTimeout()</summary>
+
+```js
+console.log('Request data...'); 
+
+// setTimeout(() => {
+//     console.log('Preparing data...');
+//     var backData = {
+//         server: "aws", 
+//         port: 234
+//     }
+    
+//     setTimeout( ()=> {
+//         backData.modified = 'test'; 
+//         console.log('Recieved data...', backData); 
+//     }, 2000); 
+// }, 2000); 
+
+const p = new Promise( (res, rej) => {
+    setTimeout(()=>{
+        console.log('Preparing data...')
+        data = {
+            server: "aws", 
+            port: 3000
+        }
+        res(data); 
+    }, 2000); 
+}); 
+
+p
+    .then( (data) => {
+        console.log(data)
+        return data; 
+    } )
+    .then((clientData) => {
+      return new Promise((res, rej) => {
+          setTimeout(() => {
+              console.log('Modified data...')
+              clientData.modified = true; 
+              res(clientData)
+          }, 2000); 
+      }); 
+    })
+    .then((clientData) => console.log(clientData))
+    .catch( err => console.error('Error: ', err) );
+```
+ 
+</details>
+
 ### ```fetch```
 
 ```js
