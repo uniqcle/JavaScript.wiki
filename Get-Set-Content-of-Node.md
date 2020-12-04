@@ -4,7 +4,7 @@
   - [outerText](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#outertext)
   - [innerHTML](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#innerhtml)
   - [outerHTML](https://github.com/uniqcle/JavaScript/wiki/Get-Add-Update-Nodes#outerhtml)
-  - [Get Value Of Element's Form]()
+  - [Get Value Of Element's Form](https://github.com/uniqcle/JavaScript/wiki/Get-Set-Content-of-Node#get-value-of-elements-form)
 
 
  
