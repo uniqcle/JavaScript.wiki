@@ -145,6 +145,65 @@ elHotel2.textContent = details2;
 
 </details>
 
+### Class
+```js
+class Animal{
+    static legs = 'ANIMAL'; 
+
+    constructor(options){
+        this.name = options.name, 
+        this.age = options.age, 
+        this.hasTail = options.hasTail
+    }
+
+    voice(){
+        console.log('Im animal'); 
+    }
+    
+}
+
+const animal = new Animal({
+    name: 'Dog', 
+    age: 2, 
+    hasTail: true
+}); 
+
+
+/////////////////////////////////////
+class Cat extends Animal{
+    static type = "CAT"; 
+
+    constructor(options){
+        super(options); // Вызов родительского конструктора
+        this.color = options.color; 
+    }
+
+    voice(){
+        super.voice(); // Вызов родительского метода voice()
+        console.log('Мяу'); 
+    }
+
+    get ageInfo() {
+        return this.age * 7;
+    }
+
+    set ageInfo(newAge){
+        return this.age = newAge; 
+    }
+}
+
+const cat = new Cat({
+    name: 'Vasya', 
+    age: 7, 
+    hasTail: true, 
+    color: 'black'
+}); 
+
+cat.voice(); 
+console.log(Cat.type);  
+```
+
+
 ## Add/Delete
 
 ```js
