@@ -50,3 +50,27 @@ fetch('https://jsonplaceholder.typicode.com/posts/')
 ```
 
  
+### ```Promise.all()``` / ```Promise.race()```
+
+```js
+const delay = (ms) => {
+    return new Promise((res, rej) => {
+        setTimeout(() => {
+            res('Выполнилось за ' + ms); 
+        }, ms); 
+    }); 
+}
+
+// delay(2000).then((data) => console.log(data));  
+// delay(4000).then((data) => console.log(data)); 
+
+// Выполняется когда все промисы выполнятся
+Promise.all([delay(2000), delay(4000) ])
+    // .then( (data) => console.log(data) ); 
+    .then(() => console.log('Выполнилось за 2 промиса') );
+
+// Выполняется тогда, когда выполняется самый первый промис
+Promise.race([delay(2000), delay(4000)])
+    .then(data => console.log(data) );  
+```
+ 
