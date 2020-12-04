@@ -14,7 +14,7 @@
 <details> 
 <summary> Advanced </summary> 
 
-  - [Event Loop](https://github.com/uniqcle/JavaScript/wiki/Event-Loop)
+  - [Promises](https://github.com/uniqcle/JavaScript/wiki/Promises)
 
 </details>
 
