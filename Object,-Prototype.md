@@ -159,7 +159,10 @@ hotel.gym = true;
 hotel.pool = false;
 delete hotel.booked;
 
-// Обновляем HTML
+<details>
+<summary>Обновляем HTML</summary>
+
+```js
 var elName = document.getElementById('hotelName'); // Получаем элемент
 elName.textContent = hotel.name;                   // Обновляем HTML со свойством объекта
 
@@ -169,6 +172,8 @@ elPool.className = hotel.pool;                     // Обновляем HTML с
 var elGym = document.getElementById('gym');        // Получаем элемент
 elGym.className = hotel.gym;                       // Обновляем HTML со свойством объекта
 ```
+
+</details>
 
 ## ```Object.create()```
 
