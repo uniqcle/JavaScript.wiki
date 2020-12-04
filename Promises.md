@@ -5,7 +5,7 @@ const promise = new Promise((res, rej) => {
         console.log('setTimeout ended'); 
         if(true){
             res({
-                status: 'OK'
+                status: 'result 1'
             });
         } else {
             rej(new Error("время вышло!"));
@@ -17,12 +17,17 @@ const promise = new Promise((res, rej) => {
 
 promise.
         then( 
-            (data) => console.log(data)
+            //(data) => console.log(data)
             //data => console.log(data)
             // function(data){
             //     console.log(data)
             // } 
-            )
+            (data) => { 
+                return new Promise((res, rej) => {
+                    res({ status: data['status'] + ' result 2'}); 
+            })}
+         )
+        .then( data => console.log(data) )    
         .catch( 
             //(error) => console.log(error) 
             // error => console.log(error)
