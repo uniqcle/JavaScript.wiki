@@ -1,18 +1,36 @@
 ```js
 const promise = new Promise((res, rej) => {
-    // throw new Error('some error'); // код отлавливает catch и не будет выполнен
-    setTimeout(() => {
-        if(true) {
-            res('promise OK')
+    console.log('setTimeout started'); 
+    setTimeout(()=> {
+        console.log('setTimeout ended'); 
+        if(true){
+            res({
+                status: 'OK'
+            });
         } else {
-            rej('promise failed')
+            rej(new Error("время вышло!"));
+            //rej('promise failed'); 
         }
+         
     }, 2000); 
 }); 
 
-promise
-    .then( data => console.log(data) )    // При успешном выполнении промиса
-    .catch( error => console.log(error)); // В случае ошибки
+promise.
+        then( 
+            (data) => console.log(data)
+            //data => console.log(data)
+            // function(data){
+            //     console.log(data)
+            // } 
+            )
+        .catch( 
+            //(error) => console.log(error) 
+            // error => console.log(error)
+            function(error){
+                console.log(error)
+            }
+            )
+        .finally( () => console.log('Независимо от того что что выпало then/catch')); 
 ```
 
 <details>
