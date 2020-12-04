@@ -1,3 +1,5 @@
+> Объект ```Promise``` используется для отложенных и асинхронных вычислений.
+
 ```js
 const promise = new Promise((res, rej) => {
     console.log('setTimeout started'); 
@@ -37,6 +39,9 @@ promise.
             )
         .finally( () => console.log('Независимо от того что что выпало then/catch'));    
 ```
+
+### ```fetch```
+
 
 <details>
 <summary>fetch()</summary>
