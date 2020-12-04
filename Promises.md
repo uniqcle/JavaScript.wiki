@@ -5,7 +5,7 @@ const promise = new Promise((res, rej) => {
         console.log('setTimeout ended'); 
         if(true){
             res({
-                status: 'result 1'
+                status1: 'result 1'
             });
         } else {
             rej(new Error("время вышло!"));
@@ -24,7 +24,7 @@ promise.
             // } 
             (data) => { 
                 return new Promise((res, rej) => {
-                    res({ status: data['status'] + ' result 2'}); 
+                    res({ status2: data['status1'] + ' result 2'}); 
             })}
          )
         .then( data => console.log(data) )    
