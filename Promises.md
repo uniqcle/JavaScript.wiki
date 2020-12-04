@@ -35,7 +35,7 @@ promise.
                 console.log(error)
             }
             )
-        .finally( () => console.log('Независимо от того что что выпало then/catch')); 
+        .finally( () => console.log('Независимо от того что что выпало then/catch'));    
 ```
 
 <details>
