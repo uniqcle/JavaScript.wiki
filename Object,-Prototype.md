@@ -17,8 +17,12 @@ var hotel = {
 ```
 > В методе checkAvailability ключевое слово ```this``` применяется для указания того, что метод использует свойство rooms и books этого объекта. 
 
-**Доступ к свойствам и методам**
+
+<details>
+<summary>Доступ к свойствам и методам</summary>
+
 > Такой синтаксис можно использовать для добавления свойств и методов к любому созданному вами объекту. Вне зависимости как он создан
+
 ```js
 // Доступ к свойства или методам объекта осуществляется при помощи точечной нотации. 
 var hotelName = hotel.name; 
@@ -43,7 +47,12 @@ hotel.checkAvailable = function(){
    return this.rooms-this.booked;
 };
 ``` 
-#### Пример создание объектов при помощи литеральной нотации
+
+</details>
+
+<details>
+<summary>Пример создание объектов при помощи литеральной нотации</summary>
+ 
 ```js
 // Создаем объект
 var hotel = {
@@ -63,7 +72,10 @@ var elRooms = document.getElementById('rooms');    // Получаем элем�
 elRooms.textContent = hotel.checkAvailability();   // Обновляем HTML со свойством объект
 ```
 
+</details>
+
 ### Constructor
+
 ```js
 var hotel = new Object(); 
 
@@ -76,7 +88,8 @@ hotel.checkAvailable = function(){
 }; 
 ```
 
-### Создание нескольких объектов с помощью функции конструктора 
+<details>
+<summary>Создание нескольких объектов с помощью функции конструктора </summary>
 
 Функция в качестве шаблона для создания объектов
 ```js
@@ -95,7 +108,10 @@ function Hotel(hotel, rooms, booked){
 var quayHotel = Hotel('Тула', 50, 20);
 var parkHotel = Hotel('Пляж', 45, 15);  
 ```
-#### Пример создания объектов и доступ к ним при помощи нотации конструктора
+
+<details>
+<summary>Пример создания объектов и доступ к ним при помощи нотации конструктора</summary>
+
 ```js
 // Создаем шаблон для объектов отелей
 function Hotel(name, rooms, booked) {
@@ -124,7 +140,11 @@ var details2 = parkHotel.name + ', свободно номеров: ';
 var elHotel2 = document.getElementById('hotel2');
 elHotel2.textContent = details2;
 ```
-### Add/Delete
+
+</details>
+
+## Add/Delete
+
 ```js
 // Создаем объект
 var hotel = {
@@ -146,6 +166,48 @@ elPool.className = hotel.pool;                     // Обновляем HTML с
 
 var elGym = document.getElementById('gym');        // Получаем элемент
 elGym.className = hotel.gym;                       // Обновляем HTML со свойством объекта
+```
+
+## ```Object.create()```
+```js
+const person = Object.create(
+    { // Объект прототипа
+        calculateAge(){
+            console.log('Age: ', new Date().getFullYear() - this.birthYear )
+        }
+    }, 
+    {
+        name: {
+            value: 'Maks', 
+            enumerable: true, 
+            writable: true, 
+            configurable: true // возможность удалять delete person.name
+
+        }, 
+        birthYear: {
+            value: 1993, 
+            enumerable: false,
+            writable: false, 
+            configurable: false
+        }, 
+        age: {
+            get(){
+                return new Date().getFullYear() - this.birthYear 
+            }, 
+            set(value){ 
+                console.log('Set age ', value)
+            }
+        }
+    }
+); 
+
+console.log(person.age); 
+
+for(let key in person){
+    if(person.hasOwnProperty(key)){  // Чтоб не пробегаться по прототипу
+        console.log('Key: ', key, person[key])
+    }
+}
 ```
 
 ## Prototype
