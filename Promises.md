@@ -42,10 +42,6 @@ promise.
 
 ### ```fetch```
 
-
-<details>
-<summary>fetch()</summary>
-
 ```js
 fetch('https://jsonplaceholder.typicode.com/posts/')
     .then( res => res.json() )         // Получаем ответ от нашего сервиса и применяем метод json
@@ -53,4 +49,4 @@ fetch('https://jsonplaceholder.typicode.com/posts/')
     .catch( () => console.log('some error') ); // Если сервис вернет ошибку - отловим в catch
 ```
 
-</details>
+ 
