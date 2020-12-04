@@ -185,6 +185,7 @@ const person = Object.create(
             console.log('Age: ', new Date().getFullYear() - this.birthYear )
         }
     }, 
+    // Свой свойства
     {
         name: {
             value: 'Maks', 
