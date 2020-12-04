@@ -109,6 +109,8 @@ var quayHotel = Hotel('Тула', 50, 20);
 var parkHotel = Hotel('Пляж', 45, 15);  
 ```
 
+</details>
+
 <details>
 <summary>Пример создания объектов и доступ к ним при помощи нотации конструктора</summary>
 
@@ -169,6 +171,7 @@ elGym.className = hotel.gym;                       // Обновляем HTML с
 ```
 
 ## ```Object.create()```
+
 ```js
 const person = Object.create(
     { // Объект прототипа
