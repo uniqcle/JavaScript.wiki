@@ -1,6 +1,8 @@
 ## Creating Object 
 
-> Literal Notation - простейший и наиболее популярный способ создания объектов. 
+### Literal Notation 
+
+Простейший и наиболее популярный способ создания объектов. 
 
 ```js
 var hotel = {
@@ -59,7 +61,7 @@ elRooms.textContent = hotel.checkAvailability();   // Обновляем HTML с
 </details>
 
 
-> Factory Function
+### Factory Function
 
 ```js
 function createCircle(radius){
@@ -75,7 +77,7 @@ function createCircle(radius){
 const circle = createCircle(2); 
 ```
 
-> Constructor 
+### Constructor 
 
 ```js
 var hotel = new Object(); 
@@ -89,7 +91,7 @@ hotel.checkAvailable = function(){
 }; 
 ```
 
-> Constructor Function 
+### Constructor Function 
 
 ```js
 function Circle(radius){
@@ -158,7 +160,7 @@ elHotel2.textContent = details2;
 
 </details>
 
-> Class
+### Class
 
 ```js
 class Animal{
@@ -285,7 +287,7 @@ const c = new Circle({
 
 </details>
 
-> ```Object.create()```
+### ```Object.create()```
 
 ```js
 const person = Object.create(
