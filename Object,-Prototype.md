@@ -1,8 +1,7 @@
 ## Creating Object 
 
-### Literal Notation
+> Literal Notation - простейший и наиболее популярный способ создания объектов. 
 
-> Литеральная нотация - простейший и наиболее популярный способ создания объектов. 
 ```js
 var hotel = {
 	name: 'Тула', 
@@ -60,7 +59,7 @@ elRooms.textContent = hotel.checkAvailability();   // Обновляем HTML с
 </details>
 
 
-### Factory Function
+> Factory Function
 
 ```js
 function createCircle(radius){
@@ -76,7 +75,7 @@ function createCircle(radius){
 const circle = createCircle(2); 
 ```
 
-### Constructor 
+> Constructor 
 
 ```js
 var hotel = new Object(); 
@@ -90,7 +89,7 @@ hotel.checkAvailable = function(){
 }; 
 ```
 
-### Constructor Function 
+> Constructor Function 
 
 ```js
 function Circle(radius){
@@ -106,7 +105,6 @@ const another = new Circle(3);
 <details>
 <summary>Создание нескольких объектов с помощью функции конструктора </summary>
 
-Функция в качестве шаблона для создания объектов
 ```js
 function Hotel(hotel, rooms, booked){
 	this.name = hotel;
@@ -160,7 +158,7 @@ elHotel2.textContent = details2;
 
 </details>
 
-### Class
+> Class
 
 ```js
 class Animal{
@@ -174,8 +172,7 @@ class Animal{
 
     voice(){
         console.log('Im animal'); 
-    }
-    
+    }  
 }
 
 const animal = new Animal({
@@ -187,7 +184,7 @@ const animal = new Animal({
 ```
 
 <details>
-<summary> class Cat extends Animal <summary>
+<summary> class Cat extends Animal </summary>
 
 ```js
 class Cat extends Animal{
@@ -288,39 +285,7 @@ const c = new Circle({
 
 </details>
 
-
-## Add/Delete Object
-
-```js
-// Создаем объект
-var hotel = {
-  name : 'Пляж',
-  rooms : 120,
-  booked : 77
-};
-
-hotel.gym = true;
-hotel.pool = false;
-delete hotel.booked;
-```
-
-<details>
-<summary>Обновляем HTML</summary>
-
-```js
-var elName = document.getElementById('hotelName'); // Получаем элемент
-elName.textContent = hotel.name;                   // Обновляем HTML со свойством объекта
-
-var elPool = document.getElementById('pool');      // Получаем элемент
-elPool.className = hotel.pool;                     // Обновляем HTML со свойством объекта
-
-var elGym = document.getElementById('gym');        // Получаем элемент
-elGym.className = hotel.gym;                       // Обновляем HTML со свойством объекта
-```
-
-</details>
-
-### ```Object.create()```
+> ```Object.create()```
 
 ```js
 const person = Object.create(
@@ -363,6 +328,37 @@ for(let key in person){
     }
 }
 ```
+
+
+## Properties/Methods
+
+```js
+//adding/updating
+object.prop = 'test';
+// or
+object['prop'] = 'test';
+
+//deleting
+delete object.prop; 
+```
+
+
+<details>
+<summary>Обновляем HTML</summary>
+
+```js
+var elName = document.getElementById('hotelName'); // Получаем элемент
+elName.textContent = hotel.name;                   // Обновляем HTML со свойством объекта
+
+var elPool = document.getElementById('pool');      // Получаем элемент
+elPool.className = hotel.pool;                     // Обновляем HTML со свойством объекта
+
+var elGym = document.getElementById('gym');        // Получаем элемент
+elGym.className = hotel.gym;                       // Обновляем HTML со свойством объекта
+```
+
+</details>
+
 
 
 <details>
@@ -439,6 +435,3 @@ Array.prototype.mutliBy = function(n){
     })
 }
 ```
-
-
-
