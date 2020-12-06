@@ -161,6 +161,7 @@ elHotel2.textContent = details2;
 </details>
 
 ### Class
+
 ```js
 class Animal{
     static legs = 'ANIMAL'; 
@@ -186,7 +187,7 @@ const animal = new Animal({
 ```
 
 <details>
-<summary> class Cat extends Animal<summary>
+<summary> class Cat extends Animal <summary>
 
 ```js
 class Cat extends Animal{
