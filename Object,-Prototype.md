@@ -15,6 +15,24 @@ var hotel = {
 }; 
 ```
 
+<details>
+<summary> Example Object Literals </summary>
+
+```js
+const circle = {
+    radius: 1, 
+    location: {
+        x: 1, 
+        y: 1
+    }, 
+    draw: function(){
+        console.log('draw. Location ' + this.location.x )
+    }
+}
+
+circle.draw(); 
+```
+</details>
 
 
 <details>
@@ -41,7 +59,24 @@ elRooms.textContent = hotel.checkAvailability();   // Обновляем HTML с
 
 </details>
 
-### Constructor
+
+### Factory Function
+
+```js
+function createCircle(radius){
+    return { 
+        radius,  
+        draw: function(){
+            console.log('draw'); 
+        }
+    }
+ 
+}
+
+const circle = createCircle(2); 
+```
+
+### Constructor 
 
 ```js
 var hotel = new Object(); 
@@ -53,6 +88,19 @@ hotel.booked = 12;
 hotel.checkAvailable = function(){
 	return this.rooms-this.booked; 
 }; 
+```
+
+### Constructor Function 
+
+```js
+function Circle(radius){
+    this.radius = radius; 
+    this.draw = function(){
+        console.log('drawing...')
+    }
+}
+
+const another = new Circle(3); 
 ```
 
 <details>
@@ -135,8 +183,12 @@ const animal = new Animal({
     hasTail: true
 }); 
 
+```
 
-/////////////////////////////////////
+<details>
+<summary> class Cat extends Animal<summary>
+
+```js
 class Cat extends Animal{
     static type = "CAT"; 
 
@@ -169,6 +221,8 @@ const cat = new Cat({
 cat.voice(); 
 console.log(Cat.type);  
 ```
+
+</details>
 
 <details>
 <summary> Class Component </summary>
@@ -234,7 +288,7 @@ const c = new Circle({
 </details>
 
 
-## Add/Delete
+## Add/Delete Object
 
 ```js
 // Создаем объект
@@ -265,7 +319,7 @@ elGym.className = hotel.gym;                       // Обновляем HTML с
 
 </details>
 
-## ```Object.create()```
+### ```Object.create()```
 
 ```js
 const person = Object.create(
@@ -308,6 +362,41 @@ for(let key in person){
     }
 }
 ```
+
+
+<details>
+<summary>Доступ к свойствам и методам</summary>
+
+> Такой синтаксис можно использовать для добавления свойств и методов к любому созданному вами объекту. Вне зависимости как он создан
+
+```js
+// Доступ к свойства или методам объекта осуществляется при помощи точечной нотации. 
+var hotelName = hotel.name; 
+var roomsFree = hotel.checkAvailability(); 
+
+// Также доступ к свойства возможен при помощи квадратных скобок. 
+var hotelName = hotel['name']; 
+
+//Добавление или обновление
+hotel.name = 'Наутилус';
+// или
+hotel['name'] = 'Пляж';
+
+//Удаление свойств
+delete hotel.name; 
+
+//Очистка свойств
+hotel.name = '';
+
+//Добавление метода
+hotel.checkAvailable = function(){
+   return this.rooms-this.booked;
+};
+``` 
+
+</details>
+
+
 
 ## Prototype
 
@@ -352,35 +441,3 @@ Array.prototype.mutliBy = function(n){
 
 
 
-
-<details>
-<summary>Доступ к свойствам и методам</summary>
-
-> Такой синтаксис можно использовать для добавления свойств и методов к любому созданному вами объекту. Вне зависимости как он создан
-
-```js
-// Доступ к свойства или методам объекта осуществляется при помощи точечной нотации. 
-var hotelName = hotel.name; 
-var roomsFree = hotel.checkAvailability(); 
-
-// Также доступ к свойства возможен при помощи квадратных скобок. 
-var hotelName = hotel['name']; 
-
-//Добавление или обновление
-hotel.name = 'Наутилус';
-// или
-hotel['name'] = 'Пляж';
-
-//Удаление свойств
-delete hotel.name; 
-
-//Очистка свойств
-hotel.name = '';
-
-//Добавление метода
-hotel.checkAvailable = function(){
-   return this.rooms-this.booked;
-};
-``` 
-
-</details>
