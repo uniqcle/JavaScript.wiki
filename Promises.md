@@ -118,7 +118,7 @@ fetch('https://jsonplaceholder.typicode.com/posts/')
 ```
 
 <details>
-<summary> example fetch </summary>
+<summary> fetch with promise </summary>
 
 ```js
 const delay = ms => {
@@ -139,6 +139,36 @@ function fetchTodo(){
 fetchTodo()
     .then( data => { console.log('Data: ',  data )} )
     .catch( e => console.error(e) ); 
+```
+
+</details>
+
+<details>
+<summary> fetch with async/await </summary>
+
+```js
+const delay = (ms) => {
+    return new Promise((res) => setTimeout(() => {
+        data = 'data'; 
+        res(data); 
+    }, ms) ); 
+}
+
+const url = 'https://jsonplaceholder.typicode.com/todos/'; 
+
+async function fetchAsyncTodo(){
+    console.log('Fetch started...')
+    try {
+        await delay(2000);
+        const response = await fetch(url);
+        const data = await response.json(); 
+        console.log('Data: ', data)
+    } catch(error) {
+        console.error(error)
+    }
+}
+
+fetchAsyncTodo(); 
 ```
 
 </details>
