@@ -141,7 +141,7 @@ fetchTodo()
     .catch( e => console.error(e) ); 
 ```
 
-</summary>
+</details>
  
 ### ```Promise.all()``` / ```Promise.race()```
 
