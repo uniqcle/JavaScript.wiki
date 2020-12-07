@@ -117,6 +117,31 @@ fetch('https://jsonplaceholder.typicode.com/posts/')
     .catch( () => console.log('some error') ); // Если сервис вернет ошибку - отловим в catch
 ```
 
+<details>
+<summary> example fetch </summary>
+
+```js
+const delay = ms => {
+    return new Promise( r => setTimeout( () => r(), ms)); 
+}
+
+const url = 'https://jsonplaceholder.typicode.com/todos/'; 
+
+function fetchTodo(){
+    console.log('Fetch todo started...')
+   return delay(2000)
+        .then( () => {
+           return fetch(url)
+         })
+        .then(response => response.json()) 
+}
+
+fetchTodo()
+    .then( data => { console.log('Data: ',  data )} )
+    .catch( e => console.error(e) ); 
+```
+
+</summary>
  
 ### ```Promise.all()``` / ```Promise.race()```
 
