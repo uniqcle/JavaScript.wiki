@@ -196,4 +196,44 @@ Promise.all([delay(2000), delay(4000) ])
 Promise.race([delay(2000), delay(4000)])
     .then(data => console.log(data) );  
 ```
- 
+
+<details>
+<summary>.all .allSettled .race .resolve .reject </summary>
+
+```js
+console.log('start')
+
+const promise1 = new Promise((res, rej) => {
+    setTimeout(() => {
+        res( '1' )
+        //rej(new Error('my error'))
+    }, 1000); 
+}); 
+
+const promise2 = new Promise((res, rej) => {
+    setTimeout(() => {
+        //res( '2' )
+        rej(new Error('my error'))
+    }, 2000);
+}); 
+
+const promise3 = new Promise((res, rej) => {
+    setTimeout(() => {
+        res( '3' )
+    }, 3000);
+}); 
+
+Promise
+    //.all([promise1, promise2, promise3]) // должно быть завершение всех промисов
+    //.allSettled([promise1, promise2, promise3]) // даже если в к-л промисе ошибка
+    //.race([promise1, promise2, promise3]) // ждем самый бытсрый промис
+    //.resolve(10) // завершить промис успешно с переданным значением
+    .reject(new Error('Ошибка')) // Завершить с ошибкой и передать ошибку
+    .then( data => console.log (data))
+    .catch(error => console.error(error)); 
+
+
+console.log('end')
+```
+
+</details> 
