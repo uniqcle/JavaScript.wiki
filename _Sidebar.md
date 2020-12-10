@@ -14,7 +14,7 @@
 <details> 
 <summary> Advanced </summary> 
 
-  - [Promises](https://github.com/uniqcle/JavaScript/wiki/Promises)
+  - [Asynchronous JS](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-JS)
 
 </details>
 
