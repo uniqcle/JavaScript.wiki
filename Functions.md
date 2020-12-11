@@ -105,6 +105,17 @@ x+y;
 }); 
 ```
 
+```js
+//1. 
+(data) => console.log(data)
+//2. 
+data => console.log(data)
+//3. 
+function(data){
+    console.log(data)
+} 
+```
+
 Захватывают this из окружающего контекста
 
 ### Closures
