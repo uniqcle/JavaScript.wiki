@@ -21,11 +21,6 @@ const promise = new Promise((res, rej) => {
 
 promise.
         then( 
-            //(data) => console.log(data)
-            //data => console.log(data)
-            // function(data){
-            //     console.log(data)
-            // } 
             (data) => { 
                 return new Promise((res, rej) => {
                     res({ status2: data['status1'] + ' result 2'}); 
