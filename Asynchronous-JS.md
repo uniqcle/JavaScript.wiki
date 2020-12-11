@@ -1,6 +1,6 @@
-- [Promises](https://github.com/uniqcle/JavaScript/wiki/each#jqueryeach)
-  * [```fetch```](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-JS#fetch)
-  * [```Promise.all()``` / ```Promise.race()```](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-JS#promiseall--promiserace)
+- [```promise```](https://github.com/uniqcle/JavaScript/wiki/each#jqueryeach)
+- [```fetch```](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-JS#fetch)
+- [```Promise.all()``` / ```Promise.race()```](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-JS#promiseall--promiserace)
 - [```async```/```await```](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-JS#asyncawait)
 
 ## Promises
