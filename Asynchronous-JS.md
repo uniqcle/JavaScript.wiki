@@ -1,5 +1,5 @@
 - [Promises](https://github.com/uniqcle/JavaScript/wiki/each#jqueryeach)
-  * asdf
+  * [```fetch```](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-JS#fetch)
 
 ## Promises
 
