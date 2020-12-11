@@ -241,3 +241,33 @@ console.log('end')
 </details> 
 
 ## ```async```/```await```
+
+```js
+console.log('start')
+
+async function asyncFunc(){
+
+  const promise = new Promise((res, rej) => {
+      setTimeout(() => {
+          res( '1' )
+          //rej(new Error('my error'))
+          //throw new Error('Ошибка')
+      }, 1000);
+  });
+
+  try{
+      // await ожидает выполнение промиса, аналогия с then
+      const result = await promise;
+      console.log(result + 2)
+      return result;
+  } catch (error){
+      console.error(error);
+  }
+
+}
+
+asyncFunc()
+    .then( data => console.log(data))
+
+console.log('end')
+```
