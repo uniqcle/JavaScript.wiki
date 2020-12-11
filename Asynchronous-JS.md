@@ -1,3 +1,6 @@
+- [Promises](https://github.com/uniqcle/JavaScript/wiki/each#jqueryeach)
+  * asdf
+
 ## Promises
 
 > Объект ```Promise``` используется для отложенных и асинхронных вычислений.
