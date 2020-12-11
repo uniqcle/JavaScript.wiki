@@ -271,3 +271,25 @@ asyncFunc()
 
 console.log('end')
 ```
+
+<details>
+<summary>async fetch</summary>
+
+```js
+async function asyncFetch(){
+    // fetch('https://jsonplaceholder.typicode.com/todos/1')
+    //   .then(response => response.json())
+    //   .then(json => console.log(json))
+   try{
+     const response = await fetch('https://jsonplaceholder.typicode.com/todos/')
+     const json = await response.json();
+     console.log(json)
+   } catch(error){
+      console.error(error)
+   }
+}
+
+asyncFetch();
+```
+
+</details>
