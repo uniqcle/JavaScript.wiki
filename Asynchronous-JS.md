@@ -3,9 +3,9 @@
 - [```Promise.all()``` / ```Promise.race()```](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-JS#promiseall--promiserace)
 - [```async```/```await```](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-JS#asyncawait)
 
-## ```const promise = new Promise((res, rej) => {...});```
+## ```promise```
 
-> Объект ```Promise``` используется для отложенных и асинхронных вычислений.
+> Объект ```Promise``` используется для отложенных и асинхронных вычислений. ```const promise = new Promise((res, rej) => {...});```
 
 ```js
 const promise = new Promise((res, rej) => {
