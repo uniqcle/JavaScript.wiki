@@ -12,18 +12,18 @@
 </details>
 
 <details> 
-<summary> Advanced </summary> 
-
-  - [Asynchronous JS](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-JS)
-
-</details>
-
-<details> 
 <summary> Object Oriented JS </summary> 
 
   - [Object, Prototype](https://github.com/uniqcle/JavaScript/wiki/Object,-Prototype)
   - [Keyword ```this```, ```bind```, ```call```, ```apply```](https://github.com/uniqcle/JavaScript/wiki/Keyword-this-in-Object)
   - [Ineheritance & Composition](https://github.com/uniqcle/JavaScript/wiki/Inheritance-&-Composition)
+
+</details>
+
+<details> 
+<summary> Advanced </summary> 
+
+  - [Asynchronous JS](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-JS)
 
 </details>
  
