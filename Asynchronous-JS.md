@@ -3,6 +3,8 @@
 - [```fetch```](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-JS#fetch)
 - [```async```/```await```](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-JS#asyncawait)
 
+> ```Асинхронная задача``` - это задача, которая не понятно когда будет выполнена. Через 1сек, через 1час или же вообще не выполнена. 
+
 ## ```promise```
 
 > Объект ```Promise``` используется для отложенных и асинхронных вычислений. ```const promise = new Promise((res, rej) => {...});```
