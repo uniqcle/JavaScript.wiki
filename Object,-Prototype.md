@@ -335,13 +335,32 @@ for(let key in person){
 ## Properties/Methods
 
 ```js
+function Circle(radius){
+    this.radius = radius; 
+    this.draw = function(){
+        console.log('I draw')
+    }
+}
+let circle = new Circle(10); 
 //adding/updating
-object.prop = 'test';
-// or
-object['prop'] = 'test';
+circle.location = {value: 10}
+circle['location'] = {value: 11}
 
-//deleting
-delete object.prop; 
+propName = 'location'; 
+circle[propName] = {value: 12}
+
+delete circle.location; 
+
+
+//enumarating properties in an object
+for(let key in circle){
+    if(typeof circle[key] !== 'function')
+        console.log(key, circle[key])
+}
+//another way
+let keys = Object.keys(circle); 
+if('draw' in circle)
+    console.log('Circle has a draw function')
 ```
 
 
