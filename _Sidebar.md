@@ -158,6 +158,7 @@
 
   - [Учебник JS](https://itchief.ru/javascript/)
   - [API](https://github.com/uniqcle/JavaScript/wiki/API)
+  - [Debug](https://github.com/uniqcle/JavaScript/wiki/Debug)
 
 </details>
 
