@@ -112,6 +112,71 @@ sleep(3000).then( () => console.log( 'After 3 sec') );
 
 </details>
 
+<details>
+<summary>Загрузка картинок по очереди</summary>
+
+```js
+const url1 = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5IXAQ_uAcTwQyKvuO9aTZ33CtSdcZpM2wHQ&usqp=CAU"; 
+const url2 = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDMgu9po6syyE-XMjUSZro6T_urhIFgiGMfQ&usqp=CAU"; 
+const url3 = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3oRdNUQMK78McuLBOfXQoI9qxjx3QPby2lA&usqp=CAU"; 
+
+// const img = new Image(); 
+// img.height = 200; 
+// img.src = url1; 
+
+// img.addEventListener('load', function(){
+//     const img2 = new Image(); 
+//     img2.height = 200; 
+//     img2.src = url2; 
+
+//     document.body.append(img2);
+
+//     img2.addEventListener('load', function(){
+//         const img3 = new Image(); 
+//         img3.height = 200; 
+//         img3.src = url3; 
+    
+//         document.body.append(img3);
+
+//         img3.addEventListener('load', ()=> {
+//             console.log('Все картинки загружены')
+//         }); 
+    
+//     }); 
+
+// }); 
+
+// document.body.append(img); 
+
+function loadImage(url){
+    return new Promise((resolve, reject) => {
+        const img = new Image(); 
+        img.src = url; 
+        img.height = 200; 
+        document.body.append(img); 
+
+        img.addEventListener('load', () => {
+            resolve(); 
+        })
+ 
+    }); 
+}
+
+loadImage(url1)
+    .then(() => {
+        console.log('pic 1 is loaded')
+    })
+    .then(()=>{ 
+        loadImage(url2); 
+        console.log('pic 2 is loaded')
+    })
+    .then( ()=> {
+        loadImage(url3); 
+        console.log('pic 3 is loaded')
+    }) 
+```
+
+</details>
 
  
 ### ```Promise.all()``` / ```Promise.race()```
