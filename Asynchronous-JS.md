@@ -157,7 +157,10 @@ function loadImage(url){
 
         img.addEventListener('load', () => {
             resolve(); 
-        })
+        }); 
+        img.addEventListener('error', () => {
+            reject(); 
+        }); 
  
     }); 
 }
@@ -173,7 +176,7 @@ loadImage(url1)
     .then( ()=> {
         loadImage(url3); 
         console.log('pic 3 is loaded')
-    }) 
+    }); 
 ```
 
 </details>
