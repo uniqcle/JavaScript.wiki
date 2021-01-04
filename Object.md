@@ -349,6 +349,8 @@ for(let key in person){
 
 ## Properties/Methods
 
+### Adding/Updating/Deleting
+
 ```js
 function Circle(radius){
     this.radius = radius; 
@@ -393,6 +395,36 @@ if('draw' in circle)
     console.log('Circle has a draw function')
 ```
 
+### Coping an object
+
+> deprecated
+
+```js
+const circle = new Circle(2);
+const another = {}
+
+for(let key in circle){
+    another[key] = circle[key]
+}
+```
+
+> Object.assing(target, source)
+
+```js
+const circle = new Circle(2); 
+ 
+const another = Object.assign({}, circle); 
+
+//adding props
+const another = Object.assign({
+    color: 'yellow'
+}, circle); 
+```
+
+> spread operator
+```js
+const another = {...circle}; 
+```
 
 <details>
 <summary>Обновляем HTML</summary>
