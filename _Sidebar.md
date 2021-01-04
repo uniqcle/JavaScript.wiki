@@ -22,13 +22,6 @@
 </details>
 
 <details> 
-<summary> Advanced </summary> 
-
-  - [Asynchronous JS](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-JS)
-
-</details>
- 
-<details> 
 <summary> JS Objects </summary> 
 
   - [String](https://github.com/uniqcle/JavaScript/wiki/String-Object)
@@ -40,6 +33,13 @@
 
 </details> 
 
+<details> 
+<summary> Advanced </summary> 
+
+  - [Asynchronous JS](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-JS)
+
+</details>
+ 
 <details> 
 <summary> BOM Objects </summary> 
 
