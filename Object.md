@@ -1,3 +1,15 @@
+* Creating Object
+  - Literal Notation
+  - Factory Function
+  - Constructor
+* Class
+* ```Object.create()```
+* Properties/Methods
+  - Adding/Updating/Deleting Props
+  - Enumarating props in an object
+  - Cloning an object
+  
+
 ## Creating Object 
 
 ### Literal Notation 
@@ -349,7 +361,7 @@ for(let key in person){
 
 ## Properties/Methods
 
-### Adding/Updating/Deleting
+### Adding/Updating/Deleting Props
 
 ```js
 function Circle(radius){
@@ -369,7 +381,7 @@ circle[propName] = {value: 12}
 delete circle.location; 
 ```
 
-### Enumarating properties in an object
+### Enumarating props in an object
 
 ```js
 // for in
@@ -395,7 +407,7 @@ if('draw' in circle)
     console.log('Circle has a draw function')
 ```
 
-### Coping an object
+### Cloning an object
 
 > deprecated
 
