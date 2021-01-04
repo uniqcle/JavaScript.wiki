@@ -370,11 +370,24 @@ delete circle.location;
 ### Enumarating properties in an object
 
 ```js
+// for in
 for(let key in circle){
     if(typeof circle[key] !== 'function')
         console.log(key, circle[key])
 }
-//another way
+
+//for of for iterable array
+for(let key of Object.keys(circle)){
+    console.log(circle[key])
+}
+
+//for of, entry. key - value
+for(let entry of Object.entries(circle)){
+    console.log(entry)
+}
+// exists in an object
+if('radius' in circle) console.log('yes')
+
 let keys = Object.keys(circle); 
 if('draw' in circle)
     console.log('Circle has a draw function')
