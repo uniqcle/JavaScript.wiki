@@ -1,7 +1,4 @@
-* Creating Object
-  - Literal Notation
-  - Factory Function
-  - Constructor
+* Creating Object (```Literal Notation```, ```Factory Function```, ```Constructor```)
 * Class
 * ```Object.create()```
 * Properties/Methods
