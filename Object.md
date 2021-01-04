@@ -160,6 +160,21 @@ elHotel2.textContent = details2;
 
 </details>
 
+> Functions are Objects
+
+```js
+const Circle1 = new Function('radius', `
+this.radius = radius; 
+this.draw = function(){
+    console.log('drawing')
+}
+`); 
+
+const circle1 = new Circle1(1); 
+
+console.log(circle1)
+```
+
 ### Class
 
 ```js
