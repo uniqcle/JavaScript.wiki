@@ -67,6 +67,21 @@ shape.getWidth();
 
 ## ```.bind()```, ```.call()```, ```.apply()```
 
+```js
+function Circle(radius){
+    this.radius = radius; 
+    this.draw = function(){
+        console.log('drawing')
+    }
+}
+
+Circle.call({}, 1);  // new Circle(1); 
+Circle.apply({}, [1, 2, 3, 4])
+
+const another = new Circle(2); 
+```
+
+Example
 
 ```js
 const elem = document.querySelector('.b-1');
