@@ -365,9 +365,11 @@ propName = 'location';
 circle[propName] = {value: 12}
 
 delete circle.location; 
+```
 
+### Enumarating properties in an object
 
-//enumarating properties in an object
+```js
 for(let key in circle){
     if(typeof circle[key] !== 'function')
         console.log(key, circle[key])
