@@ -1,10 +1,10 @@
-* Creating Object (```Literal Notation```, ```Factory Function```, ```Constructor```)
-* Class
-* ```Object.create()```
+* Creating Object ([```Literal Notation```](https://github.com/uniqcle/JavaScript/wiki/Object#literal-notation), [```Factory Function```](https://github.com/uniqcle/JavaScript/wiki/Object#factory-function), [```Constructor```](https://github.com/uniqcle/JavaScript/wiki/Object#constructor) )
+* [Class](https://github.com/uniqcle/JavaScript/wiki/Object#class)
+* [```Object.create()```](https://github.com/uniqcle/JavaScript/wiki/Object#objectcreate)
 * Properties/Methods
-  - Adding/Updating/Deleting Props
-  - Enumarating props in an object
-  - Cloning an object
+  - [Adding/Updating/Deleting Props](https://github.com/uniqcle/JavaScript/wiki/Object#addingupdatingdeleting-props)
+  - [Enumarating props in an object](https://github.com/uniqcle/JavaScript/wiki/Object#enumarating-props-in-an-object)
+  - [Cloning an object](https://github.com/uniqcle/JavaScript/wiki/Object#cloning-an-object)
   
 
 ## Creating Object 
