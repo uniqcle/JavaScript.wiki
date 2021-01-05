@@ -160,7 +160,7 @@
 
 </details>
 
-### Additional Info
+### API's, Tutorials
 
 <details> 
 <summary> Links </summary> 
