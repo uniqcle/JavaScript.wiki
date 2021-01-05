@@ -1,5 +1,17 @@
 Объект String используется для хранения и обработки текстовой информации.
 
+```js
+const name = 'Jonh Dow'
+// string literals
+const message = 'This is my first \n message'
+
+//template literals
+const another = `This is ${name}
+second ${2+3} message`
+
+console.log(another)
+```
+
 ### Свойства
 
 | Свойство  |     Значение    |   
