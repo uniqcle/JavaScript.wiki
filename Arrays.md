@@ -99,7 +99,6 @@ numbers.unshift(1,2);
 
 //in middle. adding/changing/deleting
 // array.splice(start[, deleteCount[, item1[, item2[, ...]]]])
-numbers
 numbers.splice(2, 0, 'a', 'b'); //[ 1, 2, 'a', 'b', 3, 4 ]
 numbers.splice(2, 1, 'c', 'd') //[ 1, 2, 'c', 'd', 4 ]
 numbers.splice(3, 1, 'e') //[ 1, 2, 3, 'e' ]
