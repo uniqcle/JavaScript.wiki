@@ -98,7 +98,7 @@
 <details> 
 <summary> Intro </summary> 
 
-  - [WebServer](https://github.com/uniqcle/JavaScript/wiki/Resource-jQuery)
+  - [WebServer](https://github.com/uniqcle/JavaScript/wiki/WebServer)
 
 </details>
 
