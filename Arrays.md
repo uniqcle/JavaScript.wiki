@@ -119,13 +119,6 @@ var myArray = ["Андрей", "Кирилл", "Ксения", "Ирина"];
 	myArray.shift();         //Удаление элемента сначала
 document.write("Имя последнего студента "+ myArray[myArray.length-1]); 
 
-//Метод splice. Добавление, удаление, замена элементов в массиве
-var myArray = ["Андрей", "Кирилл", "Ксения", "Ирина"]; 
-	myArray.splice(2,1); //Удаление. 2 - с какого эл-та, 1 - кол-во элементов
-	myArray.splice(2, 0, "Алина"); //Добавление. 2 - с какого эл-та, 0 - ничего не удаляем, что добавляем
-	myArray.splice(3, 3, "Кирилл"); //Замена элементов 
-document.write(myArray); 
-
 //reverse() - реверс
 var Names = ["Andrey", "Kirill", "Ksenya", "Alina", "Irina"]; 
 document.write(Names.reverse()); 
