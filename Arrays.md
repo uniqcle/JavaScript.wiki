@@ -1,3 +1,12 @@
+* Creating Array
+* Arrays of Objects and Objects in Arrays
+* Array Methods
+  - Adding new elements
+  - Finding elements
+  - Removing elements
+  - Splitting arrays
+  - Combining arrays
+
 ## Creating Array
 literal
 ```javascript
