@@ -1,7 +1,7 @@
 * Creating Array
 * Arrays of Objects and Objects in Arrays
 * Array Methods
-  - Adding new elements
+  - [Adding new elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#adding-new-elements)
   - Finding elements
   - Removing elements
   - Splitting arrays
