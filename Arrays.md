@@ -8,22 +8,15 @@
   - Combining arrays
 
 ## Creating Array
-literal
+> literal
 ```javascript
 var colors; 
 colors = ['белый', 'черный', 'пользовательский'];
 
 var el = document.getElementById('colors');
 el.textContent = colors[0];
-
-/* 
-NOTE: textContent не работает в браузере IE8 и версии ниже
-Вы можете использовать innerHTML, но возникает угроза безопасности сайта, как описано в книге:
-
-el.textContent = colors[0];
-*/
 ```
-constructor
+> constructor
 ```javascript
 var colors = new Array('белый', 
                        'черный',
@@ -31,13 +24,6 @@ var colors = new Array('белый',
 
 var el = document.getElementById('colors');
 el.textContent = colors[0];
-
-/* 
-ПРИМЕЧАНИЕ: textContent не работает в браузере IE8 и версии ниже
-Вы можете использовать innerHTML в строке 10, но возникает угроза безопасности сайта, как описано в книге:
-
-el.innerHTML = colors[0];
-*/
 ```
 ### Arrays of Objects and Objects in Arrays
 
