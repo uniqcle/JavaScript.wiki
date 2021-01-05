@@ -1,4 +1,4 @@
-* Creating Array
+* [Creating Array](https://github.com/uniqcle/JavaScript/wiki/Arrays#creating-array)
 * Arrays of Objects and Objects in Arrays
 * Array Methods
   - [Adding new elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#adding-new-elements)
