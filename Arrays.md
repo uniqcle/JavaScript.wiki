@@ -88,22 +88,34 @@ costs = [420, 460, 230, 620];
 | 2	| {accom: 230, food: 0, phone: 0} |
 | 3	| {accom: 620, food: 150, phone: 60} |
 
-### Array Methods
+## Array Methods
 
+### Adding new elements
+```js
+const numbers = [3, 4]; 
 
+//in beginning
+numbers.unshift(1,2); 
+
+//in middle. adding/changing/deleting
+// array.splice(start[, deleteCount[, item1[, item2[, ...]]]])
+numbers
+numbers.splice(2, 0, 'a', 'b'); //[ 1, 2, 'a', 'b', 3, 4 ]
+numbers.splice(2, 1, 'c', 'd') //[ 1, 2, 'c', 'd', 4 ]
+numbers.splice(3, 1, 'e') //[ 1, 2, 3, 'e' ]
+numbers.splice(2, 2) //[ 1, 2 ]
+
+//in end
+numbers.push(5, 6); 
+```
 
 
 ```javascript
-//length - кол-во элементов в массиве
-var myArray = [34, 23, 54, 99]; 
-var countArray = myArray.length;
-document.write("Кол-во элементов на массиве "+countArray); 
+ 
 
 //Метод добавления элементов в массив
 var myArray = ["Андрей", "Кирилл", "Ксения", "Ирина"]; 
-	myArray.push("Виктор"); //добавление в конец
-	myArray.unshift("Алина");//добавление в начало
-	myArray.pop();           //Удаление послед. элемента
+ 	myArray.pop();           //Удаление послед. элемента
 	myArray.shift();         //Удаление элемента сначала
 document.write("Имя последнего студента "+ myArray[myArray.length-1]); 
 
