@@ -59,24 +59,6 @@ costs = [
 
 ## Array Methods
 
-### Adding new elements
-```js
-const numbers = [3, 4]; 
-
-//in beginning
-numbers.unshift(1,2); 
-
-//in middle. adding/changing/deleting
-// array.splice(start[, deleteCount[, item1[, item2[, ...]]]])
-numbers.splice(2, 0, 'a', 'b'); //[ 1, 2, 'a', 'b', 3, 4 ]
-numbers.splice(2, 1, 'c', 'd') //[ 1, 2, 'c', 'd', 4 ]
-numbers.splice(3, 1, 'e') //[ 1, 2, 3, 'e' ]
-numbers.splice(2, 2) //[ 1, 2 ]
-
-//in end
-numbers.push(5, 6); 
-```
-
 ### Finding elements
 
 > Primitives
@@ -111,6 +93,24 @@ const resValue = courses.find(function(course){
 const resIndex = courses.findIndex(function(course){
     return course.name === 'c'
 })
+```
+
+### Adding new elements
+```js
+const numbers = [3, 4]; 
+
+//in beginning
+numbers.unshift(1,2); 
+
+//in middle. adding/changing/deleting
+// array.splice(start[, deleteCount[, item1[, item2[, ...]]]])
+numbers.splice(2, 0, 'a', 'b'); //[ 1, 2, 'a', 'b', 3, 4 ]
+numbers.splice(2, 1, 'c', 'd') //[ 1, 2, 'c', 'd', 4 ]
+numbers.splice(3, 1, 'e') //[ 1, 2, 3, 'e' ]
+numbers.splice(2, 2) //[ 1, 2 ]
+
+//in end
+numbers.push(5, 6); 
 ```
 
 ### Removing elements 
