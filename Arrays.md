@@ -114,6 +114,19 @@ const resIndex = courses.findIndex(function(course){
 ```
 
 ### Removing elements 
+```js
+const numbers = [1, 2, 3, 4, 5];
+
+//beginning
+const firstElement = numbers.shift(); 
+
+//in middle. adding/changing/deleting
+// array.splice(start[, deleteCount[, item1[, item2[, ...]]]])
+const middleElement = numbers.splice(1, 1)
+
+//end
+const lastElement = numbers.pop()
+```
  
 ## Object Map
 ```https://itchief.ru/javascript/associative-arrays```
