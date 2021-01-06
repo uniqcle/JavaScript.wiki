@@ -5,6 +5,7 @@
   - [Adding new elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#adding-new-elements)
   - [Removing elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#removing-elements)
   - [Emptying an Array](https://github.com/uniqcle/JavaScript/wiki/Arrays#emptying-an-array)
+  - [Combining and Slicing Arrays]()
   - Splitting arrays
   - Combining arrays
 
@@ -144,6 +145,8 @@ numbers.splice(0, numbers.length)
 while(numbers.length > 0)
     numbers.pop(); 
 ```
+
+### Combining and Slicing Arrays
 
  
 ## Object Map
