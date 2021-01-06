@@ -148,6 +148,32 @@ while(numbers.length > 0)
 
 ### Combining and Slicing Arrays
 
+> Primitives
+
+```js
+const first = [1, 2, 3]; 
+const second = [4, 5, 6]; 
+
+//concat
+const combined = first.concat(second); 
+
+//arr.slice([begin[, end]])
+const slice = combined.slice(2, 4); 
+```
+
+> Reference types. NOT copying arrays only reference
+
+```js
+const obj1 = [{id: 10}]
+const obj2 = [ 
+        {id: 20}, 
+        {id: 30}
+      ]
+
+
+obj1[0].id = 50
+const concat = obj1.concat(obj2); //[ { id: 50 }, { id: 20 }, { id: 30 } ]
+```
  
 ## Object Map
 ```https://itchief.ru/javascript/associative-arrays```
