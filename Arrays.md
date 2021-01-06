@@ -77,66 +77,43 @@ numbers.splice(2, 2) //[ 1, 2 ]
 numbers.push(5, 6); 
 ```
 
+### Finding elements
 
-```javascript
+> Primitives
+
+```js
+const numbers = [1, 2, 3, 4, 5];
+
+//return index of element, or -1 if false
+numbers.indexOf(2) 
+
+//return last index
+numbers.lastIndexOf(4)
+
+//if include in array
+numbers.includes(1) //numbers.indexOf(2) !== -1
+```
+
+> Reference Types
+
+```js
+const courses = [
+    {id: 1, name: 'a'}, 
+    {id: 2, name: 'b'}, 
+    {id: 3, name: 'c'}, 
+    {id: 4, name: 'd'}
+]; 
+
+const resValue = courses.find(function(course){
+    return course.name === 'a';  //{ id: 1, name: 'a' }
+})
+
+const resIndex = courses.findIndex(function(course){
+    return course.name === 'c'
+})
+```
+
  
-
-//Метод добавления элементов в массив
-var myArray = ["Андрей", "Кирилл", "Ксения", "Ирина"]; 
- 	myArray.pop();           //Удаление послед. элемента
-	myArray.shift();         //Удаление элемента сначала
-document.write("Имя последнего студента "+ myArray[myArray.length-1]); 
-
-//reverse() - реверс
-var Names = ["Andrey", "Kirill", "Ksenya", "Alina", "Irina"]; 
-document.write(Names.reverse()); 
-
-//sort() - сортировка. Лучше для строк
-var Names = ["Andrey", "Kirill", "Ksenya", "Alina", "Irina"]; 
-document.write(Names.sort()); 
-
-//join() - замена разделителя
-var Names = ["Andrey", "Kirill", "Ksenya", "Alina", "Irina"]; 
-document.write(Names.join(".")); 
-
-//concat() - соединение массивов
-var Names = ["Andrey", "Kirill", "Ksenya", "Alina", "Irina"]; 
-var Surname = ["Anuchkin", "Klemenkova"]; 
-var total = Names.concat(Surname); 
-document.write(total); 
-
-//slice() - вырезка из массива. Параметры (Start, [End]) (не включительно)
-var Names = ["Andrey", "Kirill", "Ksenya", "Alina", "Irina"]; 
-var happyNames = Names.slice(0,2); 
-document.write(happyNames); 
-```
-Callback функции в работе с массивами
-```javascript
-var arr = [1, 2, 3, 4, 5];
-
-arr.pop(); //Удаляет с конца
-arr.push(6); //Добавляет в конец
-arr.shift(); //Удаляет с начала
-arr.unshift(0); //Добавляет в начало
-
-// for(var i = 0; i< arr.length; i++){
-//     console.log(arr[i]);
-// }
-//console.log(arr); 
-
-arr.forEach(function(item, i, arr){
-    console.log('Элемент ' + i + ' в массиве ('+ arr + ' )' + ' равен ' + item); 
-}); 
-
-let massive = [11, 12, 13, 14, 15]; 
-for(let key in massive){
-    console.log(key); 
-}
-
-let massive = [11, 12, 13, 14, 15]; 
-for(let key of massive){
-    console.log(key); 
-}
-```
+ 
 ## Object Map
 ```https://itchief.ru/javascript/associative-arrays```
