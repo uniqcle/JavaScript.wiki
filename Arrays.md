@@ -4,6 +4,7 @@
   - [Finding elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#finding-elements)
   - [Adding new elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#adding-new-elements)
   - [Removing elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#removing-elements)
+  - [Emptying an Array]()
   - Splitting arrays
   - Combining arrays
 
@@ -127,6 +128,9 @@ const middleElement = numbers.splice(1, 1)
 //end
 const lastElement = numbers.pop()
 ```
+
+### Emptying an Array
+
  
 ## Object Map
 ```https://itchief.ru/javascript/associative-arrays```
