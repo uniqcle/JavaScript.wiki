@@ -2,7 +2,7 @@
 * [Arrays of Objects and Objects in Arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#arrays-of-objects-and-objects-in-arrays)
 * Array Methods
   - [Adding new elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#adding-new-elements)
-  - Finding elements
+  - [Finding elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#finding-elements)
   - Removing elements
   - Splitting arrays
   - Combining arrays
