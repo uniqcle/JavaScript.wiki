@@ -111,9 +111,11 @@ x+y;
 //2. 
 data => console.log(data)
 //3. 
-function(data){
-    console.log(data)
-} 
+const resValue = courses.find(function(course){
+    return course.name === 'a';   
+})
+
+const courseValue = courses.find( course => course.name === 'a' )
 ```
 
 Захватывают this из окружающего контекста
