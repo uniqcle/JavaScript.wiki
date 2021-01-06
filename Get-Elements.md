@@ -1,14 +1,14 @@
 - **Ручной обход дерева, начиная с корневого элемента**
 - **Поиск по ID, тегу или названию класса**
-  - [getElementById()](https://github.com/uniqcle/JavaScript/wiki/Get-Elements#getelementbyid)
-  - [getElementsByClassName()](https://github.com/uniqcle/JavaScript/wiki/Get-Elements#getelementsbyclassname)
-  - [getElementsByTagName()](https://github.com/uniqcle/JavaScript/wiki/Get-Elements#getelementsbytagname)
-  - [getElementsByName()](https://github.com/uniqcle/JavaScript/wiki/Get-Elements#getelementsbyname)
+  - [```getElementById()```](https://github.com/uniqcle/JavaScript/wiki/Get-Elements#getelementbyid)
+  - [```getElementsByClassName()```](https://github.com/uniqcle/JavaScript/wiki/Get-Elements#getelementsbyclassname)
+  - [```getElementsByTagName()```](https://github.com/uniqcle/JavaScript/wiki/Get-Elements#getelementsbytagname)
+  - [```getElementsByName()```](https://github.com/uniqcle/JavaScript/wiki/Get-Elements#getelementsbyname)
 - **Поиск по CSS-селектору (querySelector/querySelectorAll)**
-  - [querySelector()](https://github.com/uniqcle/JavaScript/wiki/Get-Elements#queryselector)
-  - [querySelectorAll()](https://github.com/uniqcle/JavaScript/wiki/Get-Elements#queryselectorall)
+  - [```querySelector()```](https://github.com/uniqcle/JavaScript/wiki/Get-Elements#queryselector)
+  - [```querySelectorAll()```](https://github.com/uniqcle/JavaScript/wiki/Get-Elements#queryselectorall)
 - **Выбор эл-в из коллекции NodeList**
-  - [Метод item()](https://github.com/uniqcle/JavaScript/wiki/Get-Elements#item)
+  - [Метод ```item()```](https://github.com/uniqcle/JavaScript/wiki/Get-Elements#item)
   - [Синтаксис массивов](https://github.com/uniqcle/JavaScript/wiki/Get-Elements#elements)
 
 
