@@ -4,7 +4,7 @@
   - [Finding elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#finding-elements)
   - [Adding new elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#adding-new-elements)
   - [Removing elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#removing-elements)
-  - [Emptying an Array]()
+  - [Emptying an Array](https://github.com/uniqcle/JavaScript/wiki/Arrays#emptying-an-array)
   - Splitting arrays
   - Combining arrays
 
