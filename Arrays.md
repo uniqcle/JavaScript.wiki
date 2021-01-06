@@ -3,7 +3,7 @@
 * Array Methods
   - [Adding new elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#adding-new-elements)
   - [Finding elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#finding-elements)
-  - Removing elements
+  - [Removing elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#removing-elements)
   - Splitting arrays
   - Combining arrays
 
