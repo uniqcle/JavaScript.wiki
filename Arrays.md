@@ -1,8 +1,8 @@
 * [Creating Array](https://github.com/uniqcle/JavaScript/wiki/Arrays#creating-array)
 * [Arrays of Objects and Objects in Arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#arrays-of-objects-and-objects-in-arrays)
 * Array Methods
-  - [Adding new elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#adding-new-elements)
   - [Finding elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#finding-elements)
+  - [Adding new elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#adding-new-elements)
   - [Removing elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#removing-elements)
   - Splitting arrays
   - Combining arrays
