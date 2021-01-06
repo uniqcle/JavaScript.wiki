@@ -160,20 +160,20 @@
 
 </details>
 
-### API's, Tutorials
+### Tools, API's, Tutorials
 
 <details> 
-<summary> Links </summary> 
+<summary> Tools, API's </summary> 
 
-  - [Учебник JS](https://itchief.ru/javascript/)
   - [API](https://github.com/uniqcle/JavaScript/wiki/API)
   - [Debug](https://github.com/uniqcle/JavaScript/wiki/Debug)
 
 </details>
 
 <details> 
-<summary> Tasks </summary>  
+<summary> Tutorials </summary>  
 
+  - [Учебник JS](https://itchief.ru/javascript/)
   - [Mine](https://github.com/uniqcle/JavaScript/wiki/How-To:-Mine)
   - [JS Examples](https://www.tutorialrepublic.com/javascript-examples.php)
   - [HowTo](https://www.w3schools.com/howto/default.asp)
