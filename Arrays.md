@@ -113,7 +113,7 @@ const resIndex = courses.findIndex(function(course){
 })
 ```
 
- 
+### Removing elements 
  
 ## Object Map
 ```https://itchief.ru/javascript/associative-arrays```
