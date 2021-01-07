@@ -7,7 +7,7 @@
   - [Emptying an Array](https://github.com/uniqcle/JavaScript/wiki/Arrays#emptying-an-array)
   - [Combining and Slicing Arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#combining-and-slicing-arrays)
   - [Spread Operator](https://github.com/uniqcle/JavaScript/wiki/Arrays#spread-operator)
-  - [Iterating an array]()
+  - [Iterating an array](https://github.com/uniqcle/JavaScript/wiki/Arrays#iterating-an-array)
 
 ## Creating Array
 > literal
