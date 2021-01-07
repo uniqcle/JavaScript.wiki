@@ -8,7 +8,7 @@
   - [Combining and Slicing Arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#combining-and-slicing-arrays)
   - [Spread Operator](https://github.com/uniqcle/JavaScript/wiki/Arrays#spread-operator)
   - [Iterating an array](https://github.com/uniqcle/JavaScript/wiki/Arrays#iterating-an-array)
-  - [Joining arrays]()
+  - [Joining arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#joining-arrays)
 
 ## Creating Array
 > literal
