@@ -9,6 +9,7 @@
   - [Spread Operator](https://github.com/uniqcle/JavaScript/wiki/Arrays#spread-operator)
   - [Iterating an array](https://github.com/uniqcle/JavaScript/wiki/Arrays#iterating-an-array)
   - [Joining arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#joining-arrays)
+  - [Sorting arrays]()
 
 ## Creating Array
 > literal
@@ -261,6 +262,8 @@ const combined = parts.join(' ');
 //example
 const linked = message.split(' ').join('-'); //This-is-string-for-split-method
 ```
+
+### Sorting arrays
 
  
 ## Object Map
