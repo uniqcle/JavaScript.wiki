@@ -9,7 +9,7 @@
   - [Spread Operator](https://github.com/uniqcle/JavaScript/wiki/Arrays#spread-operator)
   - [Iterating an array](https://github.com/uniqcle/JavaScript/wiki/Arrays#iterating-an-array)
   - [Joining arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#joining-arrays)
-  - [Sorting arrays]()
+  - [Sorting arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#sorting-arrays)
 
 ## Creating Array
 > literal
@@ -265,6 +265,40 @@ const linked = message.split(' ').join('-'); //This-is-string-for-split-method
 
 ### Sorting arrays
 
+> Primitives
+
+```js
+const numbers = [2, 3, 1]; 
+
+numbers.sort(); //[ 2, 3, 1 ]
+
+numbers.reverse(); //[ 1, 3, 2 ]
+```
+
+> Objects
+
+```js
+const courses = [
+    {id: 1, name: 'a'}, 
+    {id: 3, name: 'm'}, 
+    {id: 4, name: 'e'}, 
+    {id: 2, name: 'c'},
+]; 
+//sorting by name
+ courses.sort(function(a, b){
+     //a<b = -1
+     //a>b = 1
+     //a === b = 0
+     const nameA = a.name.toUpperCase(); 
+     const nameB = b.name.toUpperCase(); 
+
+     if(nameA < nameB) return -1; 
+     if(nameA > nameB) return 1; 
+     return 0; 
+ }); 
+
+ console.log(courses)
+```
  
 ## Object Map
 ```https://itchief.ru/javascript/associative-arrays```
