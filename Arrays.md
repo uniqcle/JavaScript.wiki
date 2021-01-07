@@ -59,7 +59,7 @@ costs = [
 Значением элемента в массиве может быть объект. Доступ к значению ```costs[2].phone```
  
 
-## Array Methods
+## Methods
 
 ### Finding elements
 
