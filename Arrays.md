@@ -8,6 +8,7 @@
   - [Combining and Slicing Arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#combining-and-slicing-arrays)
   - [Spread Operator](https://github.com/uniqcle/JavaScript/wiki/Arrays#spread-operator)
   - [Iterating an array](https://github.com/uniqcle/JavaScript/wiki/Arrays#iterating-an-array)
+  - [Joining arrays]()
 
 ## Creating Array
 > literal
@@ -241,6 +242,24 @@ for(let number of numbers)
 numbers.forEach( (number, index) =>{
     console.log(number, index)
 }) 
+```
+
+### Joining arrays
+
+```js
+const numbers = [1,2,3,4,5]; 
+
+//arr.join() return string
+const joined = numbers.join(','); 
+
+//split разбивает объект String на массив строк путём разделения строки указанной подстрокой.
+const message = 'This is string for split method'; 
+const parts = message.split(' ')
+
+const combined = parts.join(' '); 
+
+//example
+const linked = message.split(' ').join('-'); //This-is-string-for-split-method
 ```
 
  
