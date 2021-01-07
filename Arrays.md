@@ -214,6 +214,18 @@ const divs = document.querySelectorAll('div'); //collection dom elements. is not
 const nodes = [...divs] //array
 ```
 
+> Rest Operatior
+
+```js
+//const first = [1, 2, 3, 4, 5, 6]; 
+
+function sum(a, b, ...rest){
+    console.log(...rest); //3,4,5,6
+    console.log( a+b ); //3
+}
+
+sum(...first); //3
+```
  
 ## Object Map
 ```https://itchief.ru/javascript/associative-arrays```
