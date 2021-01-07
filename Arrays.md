@@ -1,4 +1,4 @@
-* [**Creating Array**](https://github.com/uniqcle/JavaScript/wiki/Arrays#creating-array)
+* [**Creating Array**](https://github.com/uniqcle/JavaScript/wiki/Arrays#creating-array) ```[]```, ```new Array()```
 * [**Arrays of Objects and Objects in Arrays**](https://github.com/uniqcle/JavaScript/wiki/Arrays#arrays-of-objects-and-objects-in-arrays)
 * **Methods**
   - [Finding elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#finding-elements) ```arr.indexOf()```, ```arr.lastIndexOf()```, ```arr.includes()```
