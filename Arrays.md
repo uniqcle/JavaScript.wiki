@@ -2,14 +2,14 @@
 * [**Arrays of Objects and Objects in Arrays**](https://github.com/uniqcle/JavaScript/wiki/Arrays#arrays-of-objects-and-objects-in-arrays)
 * **Methods**
   - [Finding elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#finding-elements) ```arr.indexOf()```, ```arr.lastIndexOf()```, ```arr.includes()```
-  - [Adding new elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#adding-new-elements)
-  - [Removing elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#removing-elements)
+  - [Adding new elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#adding-new-elements) ```arr.unshift()```, ```arr.splice()```, ```arr.push()```
+  - [Removing elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#removing-elements) ```arr.shift()```, ```arr.splice()```, ```arr.pop()```
   - [Emptying an Array](https://github.com/uniqcle/JavaScript/wiki/Arrays#emptying-an-array)
-  - [Combining and Slicing Arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#combining-and-slicing-arrays)
-  - [Spread Operator](https://github.com/uniqcle/JavaScript/wiki/Arrays#spread-operator)
-  - [Iterating an array](https://github.com/uniqcle/JavaScript/wiki/Arrays#iterating-an-array)
-  - [Joining arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#joining-arrays)
-  - [Sorting arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#sorting-arrays)
+  - [Combining and Slicing Arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#combining-and-slicing-arrays) ```arr.concat()```, ```arr.slice()```
+  - [Spread Operator](https://github.com/uniqcle/JavaScript/wiki/Arrays#spread-operator) ```...arr```
+  - [Iterating an array](https://github.com/uniqcle/JavaScript/wiki/Arrays#iterating-an-array) ```for...of```, ```ar.forEach()```
+  - [Joining arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#joining-arrays) ```arr.join()```, ```arr.split()```
+  - [Sorting arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#sorting-arrays) ```arr.sort()```, ```arr.reverse()```
 
 ## Creating Array
 > literal
