@@ -173,6 +173,47 @@ const obj2 = [
 obj1[0].id = 50
 const concat = obj1.concat(obj2); //[ { id: 50 }, { id: 20 }, { id: 30 } ]
 ```
+
+### Spread Operator
+
+> Arrays
+
+```js
+const first = [1, 2, 3]; 
+const second = [4, 5, 6]; 
+
+const numbers = [...first, ...second]; 
+```
+
+> Objects
+
+```js
+const russiaCities = {
+    Moscow: 10, 
+    Novosibirsk: 2, 
+    Omsk: 1
+}; 
+
+const europeCities = {
+    Berlin: 10, 
+    Paris: 7, 
+    Rome: 2
+}
+
+const cities = {...russiaCities, ...europeCities}; 
+```
+
+> Use in functions
+
+```js
+//Solution 1
+const max = Math.max(...numbers); //max  = Math.max.apply(null, numbers); 
+
+//Solution 2
+const divs = document.querySelectorAll('div'); //collection dom elements. is not array
+const nodes = [...divs] //array
+```
+
  
 ## Object Map
 ```https://itchief.ru/javascript/associative-arrays```
