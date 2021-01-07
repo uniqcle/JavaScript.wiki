@@ -214,7 +214,7 @@ const divs = document.querySelectorAll('div'); //collection dom elements. is not
 const nodes = [...divs] //array
 ```
 
-> Rest Operatior
+> Rest Operator
 
 ```js
 //const first = [1, 2, 3, 4, 5, 6]; 
