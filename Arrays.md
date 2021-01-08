@@ -346,6 +346,22 @@ const filteredCourses = courses.filter(course=>{
 
 ### Mapping and array ```arr.map()```
 
+```js
+const numbers = [1,2,3,4,5]; 
+const items = numbers.map(number=>{
+    return '<li>' + number + '</li>'; 
+}); 
+const list = '<ul>' + items.join('') + '</ul>'; 
+
+//return object
+const objItems = numbers.map(number=>{
+   return {value: number}; 
+}); 
+
+const items = numbers
+    .filter(number=>number>2)     //профильтровали массив 
+    .map(number => ({value: number})); //создали элементы объектов
+```
 
  
 ## Object Map
