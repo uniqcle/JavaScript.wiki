@@ -13,7 +13,7 @@
   - [Testing elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#testing-elements-arrevery-arrsome) ```arr.every()```, ```arr.some()```
   - [Filtering an array](https://github.com/uniqcle/JavaScript/wiki/Arrays#filtering-an-array-arrfilter)```arr.filter()```
   - [Mapping and array]() ```arr.map()```
-  - [Reducing an array]() ```arr.reduce()```
+  - [Reducing an array](https://github.com/uniqcle/JavaScript/wiki/Arrays#reducing-an-array-arrreduce) ```arr.reduce()```
 
 ## Creating Array
 > literal
