@@ -11,6 +11,7 @@
   - [Joining arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#joining-arrays) ```arr.join()```, ```arr.split()```
   - [Sorting arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#sorting-arrays) ```arr.sort()```, ```arr.reverse()```
   - [Testing elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#testing-elements-arrevery-arrsome) ```arr.every()```, ```arr.some()```
+  - [Filtering an array]()```arr.filter()```
 
 ## Creating Array
 > literal
@@ -317,6 +318,30 @@ const atLeastOnePositive = numbers.some(function(number){
 })
 ```
 
+### Filtering an array ```arr.filter()```
+
+```js
+//Primitives
+const numbers = [1, -2, 4, -5, 6, 7]; 
+
+const filteredNumbers = numbers.filter(number=>{
+    return number >=0; 
+})
+//or short entry
+const filtereNumbers = numbers.filter(number=> (number>=0))
+
+
+//Objects
+const courses = [
+    {id: 1, name: 'a'}, 
+    {id: 2, name: 'b'}, 
+    {id: 3, name: 'c'}
+]
+
+const filteredCourses = courses.filter(course=>{
+    return course.id ===1
+})
+```
 
  
 ## Object Map
