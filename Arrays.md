@@ -13,6 +13,7 @@
   - [Testing elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#testing-elements-arrevery-arrsome) ```arr.every()```, ```arr.some()```
   - [Filtering an array](https://github.com/uniqcle/JavaScript/wiki/Arrays#filtering-an-array-arrfilter)```arr.filter()```
   - [Mapping and array]() ```arr.map()```
+  - [Reducing an array]() ```arr.reduce()```
 
 ## Creating Array
 > literal
@@ -368,6 +369,20 @@ const items = numbers
     })
 ```
 
+### Reducing an array ```arr.reduce()```
+
+```js
+const numbers = [1,2,3,-1, 0, -2, 4,5]; 
+
+let sum = 0; 
+for(let n of numbers)
+    sum+= n; 
+
+//another way
+const total = numbers.reduce((accumulator, number)=>{
+    return accumulator+number
+}, 0); //initial value for accumulator
+```
  
 ## Object Map
 ```https://itchief.ru/javascript/associative-arrays```
