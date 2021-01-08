@@ -12,6 +12,7 @@
   - [Sorting arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#sorting-arrays) ```arr.sort()```, ```arr.reverse()```
   - [Testing elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#testing-elements-arrevery-arrsome) ```arr.every()```, ```arr.some()```
   - [Filtering an array](https://github.com/uniqcle/JavaScript/wiki/Arrays#filtering-an-array-arrfilter)```arr.filter()```
+  - [Mapping and array]() ```arr.map()```
 
 ## Creating Array
 > literal
@@ -342,6 +343,9 @@ const filteredCourses = courses.filter(course=>{
     return course.id ===1
 })
 ```
+
+### Mapping and array ```arr.map()```
+
 
  
 ## Object Map
