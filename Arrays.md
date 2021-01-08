@@ -358,9 +358,14 @@ const objItems = numbers.map(number=>{
    return {value: number}; 
 }); 
 
+const numbers = [1,2,3,-1, 0, -2, 4,5]; 
+
 const items = numbers
-    .filter(number=>number>2)     //профильтровали массив 
-    .map(number => ({value: number})); //создали элементы объектов
+    .filter(number=>number>0)     //профильтровали массив 
+    .map(number => ({value: number})) //создали элементы объектов
+    .filter(object => {
+        return object.value > 2
+    })
 ```
 
  
