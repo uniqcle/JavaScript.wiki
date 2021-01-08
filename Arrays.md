@@ -304,6 +304,18 @@ const courses = [
 
 ### Testing elements ```arr.every()```, ```arr.some()```
 
+```js
+const numbers = [1,2,3,4,5]; 
+//arr.every() удовлетворяют ли все элементы массива условию
+const allPositive = numbers.every(function(number){
+    return number >= 0; 
+})
+
+//arr.some() проверяет, удовлетворяет ли какой-либо элемент массива условию
+const atLeastOnePositive = numbers.some(function(number){
+    return number <=0; 
+})
+```
 
 
  
