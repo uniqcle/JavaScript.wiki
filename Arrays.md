@@ -1,15 +1,15 @@
 * [**Creating Array**](https://github.com/uniqcle/JavaScript/wiki/Arrays#creating-array) ```[]```, ```new Array()```
 * [**Arrays of Objects and Objects in Arrays**](https://github.com/uniqcle/JavaScript/wiki/Arrays#arrays-of-objects-and-objects-in-arrays)
 * **Methods**
-  - [Finding elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#finding-elements) ```arr.indexOf()```, ```arr.lastIndexOf()```, ```arr.includes()```
-  - [Adding new elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#adding-new-elements) ```arr.unshift()```, ```arr.splice()```, ```arr.push()```
-  - [Removing elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#removing-elements) ```arr.shift()```, ```arr.splice()```, ```arr.pop()```
-  - [Emptying an Array](https://github.com/uniqcle/JavaScript/wiki/Arrays#emptying-an-array) ```[]```, ```arr.length=0```
-  - [Combining and Slicing Arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#combining-and-slicing-arrays) ```arr.concat()```, ```arr.slice()```
-  - [Spread Operator](https://github.com/uniqcle/JavaScript/wiki/Arrays#spread-operator) ```...arr```
-  - [Joining arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#joining-arrays) ```arr.join()```, ```arr.split()```
-  - [Iterating an array](https://github.com/uniqcle/JavaScript/wiki/Arrays#iterating-an-array) ```for...of```, ```ar.forEach()```
-  - [Sorting arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#sorting-arrays) ```arr.sort()```, ```arr.reverse()```
+  - [Finding elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#finding-elements-arrindexof-arrlastindexof) ```arr.indexOf()```, ```arr.lastIndexOf()```, ```arr.includes()```
+  - [Adding new elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#adding-new-elements-arrunshift-arrsplice-arrpush) ```arr.unshift()```, ```arr.splice()```, ```arr.push()```
+  - [Removing elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#removing-elements-arrshift-arrsplice-arrpop) ```arr.shift()```, ```arr.splice()```, ```arr.pop()```
+  - [Emptying an Array](https://github.com/uniqcle/JavaScript/wiki/Arrays#emptying-an-array--arrlength0) ```[]```, ```arr.length=0```
+  - [Combining and Slicing Arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#combining-and-slicing-arrays-arrconcat-arrslice) ```arr.concat()```, ```arr.slice()```
+  - [Spread Operator](https://github.com/uniqcle/JavaScript/wiki/Arrays#spread-operator-arr) ```...arr```
+  - [Iterating an array](https://github.com/uniqcle/JavaScript/wiki/Arrays#iterating-an-array-forof-arforeach) ```for...of```, ```ar.forEach()```
+  - [Joining arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#joining-arrays-arrjoin-arrsplit) ```arr.join()```, ```arr.split()```
+  - [Sorting arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#sorting-arrays-arrsort-arrreverse) ```arr.sort()```, ```arr.reverse()```
   - [Testing elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#testing-elements-arrevery-arrsome) ```arr.every()```, ```arr.some()```
   - [Filtering an array](https://github.com/uniqcle/JavaScript/wiki/Arrays#filtering-an-array-arrfilter)```arr.filter()```
   - [Mapping and array](https://github.com/uniqcle/JavaScript/wiki/Arrays#mapping-and-array-arrmap) ```arr.map()```
