@@ -10,6 +10,7 @@
   - [Iterating an array](https://github.com/uniqcle/JavaScript/wiki/Arrays#iterating-an-array) ```for...of```, ```ar.forEach()```
   - [Joining arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#joining-arrays) ```arr.join()```, ```arr.split()```
   - [Sorting arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#sorting-arrays) ```arr.sort()```, ```arr.reverse()```
+  - [Testing elements]() ```arr.every()```, ```arr.some()```
 
 ## Creating Array
 > literal
@@ -299,6 +300,12 @@ const courses = [
 
  console.log(courses)
 ```
+
+
+### Testing elements ```arr.every()```, ```arr.some()```
+
+
+
  
 ## Object Map
 ```https://itchief.ru/javascript/associative-arrays```
