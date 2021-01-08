@@ -7,8 +7,8 @@
   - [Emptying an Array](https://github.com/uniqcle/JavaScript/wiki/Arrays#emptying-an-array) ```[]```, ```arr.length=0```
   - [Combining and Slicing Arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#combining-and-slicing-arrays) ```arr.concat()```, ```arr.slice()```
   - [Spread Operator](https://github.com/uniqcle/JavaScript/wiki/Arrays#spread-operator) ```...arr```
-  - [Iterating an array](https://github.com/uniqcle/JavaScript/wiki/Arrays#iterating-an-array) ```for...of```, ```ar.forEach()```
   - [Joining arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#joining-arrays) ```arr.join()```, ```arr.split()```
+  - [Iterating an array](https://github.com/uniqcle/JavaScript/wiki/Arrays#iterating-an-array) ```for...of```, ```ar.forEach()```
   - [Sorting arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#sorting-arrays) ```arr.sort()```, ```arr.reverse()```
   - [Testing elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#testing-elements-arrevery-arrsome) ```arr.every()```, ```arr.some()```
   - [Filtering an array](https://github.com/uniqcle/JavaScript/wiki/Arrays#filtering-an-array-arrfilter)```arr.filter()```
@@ -67,7 +67,7 @@ costs = [
 
 ## Methods
 
-### Finding elements
+### Finding elements ```arr.indexOf()```, ```arr.lastIndexOf()```
 
 > Primitives
 
@@ -103,7 +103,7 @@ const resIndex = courses.findIndex(function(course){
 })
 ```
 
-### Adding new elements
+### Adding new elements ```arr.unshift()```, ```arr.splice()```, ```arr.push()```
 ```js
 const numbers = [3, 4]; 
 
@@ -121,7 +121,7 @@ numbers.splice(2, 2) //[ 1, 2 ]
 numbers.push(5, 6); 
 ```
 
-### Removing elements 
+### Removing elements ```arr.shift()```, ```arr.splice()```, ```arr.pop()```
 ```js
 const numbers = [1, 2, 3, 4, 5];
 
@@ -136,7 +136,7 @@ const middleElement = numbers.splice(1, 1)
 const lastElement = numbers.pop()
 ```
 
-### Emptying an Array
+### Emptying an Array ```[]```, ```arr.length=0```
 ```js
 //Solution 1
 numbers = []; 
@@ -152,7 +152,7 @@ while(numbers.length > 0)
     numbers.pop(); 
 ```
 
-### Combining and Slicing Arrays
+### Combining and Slicing Arrays ```arr.concat()```, ```arr.slice()```
 
 > Primitives
 
@@ -181,7 +181,7 @@ obj1[0].id = 50
 const concat = obj1.concat(obj2); //[ { id: 50 }, { id: 20 }, { id: 30 } ]
 ```
 
-### Spread Operator
+### Spread Operator ```...arr```
 
 > Arrays
 
@@ -221,7 +221,7 @@ const divs = document.querySelectorAll('div'); //collection dom elements. is not
 const nodes = [...divs] //array
 ```
 
-> Rest Operator
+> Rest Operator ```for...of```, ```ar.forEach()```
 
 ```js
 //const first = [1, 2, 3, 4, 5, 6]; 
@@ -234,7 +234,7 @@ function sum(a, b, ...rest){
 sum(...first); //3
 ```
 
-### Iterating an array
+### Iterating an array ```for...of```, ```ar.forEach()```
 
 ```js
 const numbers = [1,2,3,4,5]; 
@@ -249,7 +249,7 @@ numbers.forEach( (number, index) =>{
 }) 
 ```
 
-### Joining arrays
+### Joining arrays ```arr.join()```, ```arr.split()```
 
 ```js
 const numbers = [1,2,3,4,5]; 
@@ -267,7 +267,7 @@ const combined = parts.join(' ');
 const linked = message.split(' ').join('-'); //This-is-string-for-split-method
 ```
 
-### Sorting arrays
+### Sorting arrays ```arr.sort()```, ```arr.reverse()```
 
 > Primitives
 
