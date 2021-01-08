@@ -11,7 +11,7 @@
   - [Joining arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#joining-arrays) ```arr.join()```, ```arr.split()```
   - [Sorting arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#sorting-arrays) ```arr.sort()```, ```arr.reverse()```
   - [Testing elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#testing-elements-arrevery-arrsome) ```arr.every()```, ```arr.some()```
-  - [Filtering an array]()```arr.filter()```
+  - [Filtering an array](https://github.com/uniqcle/JavaScript/wiki/Arrays#filtering-an-array-arrfilter)```arr.filter()```
 
 ## Creating Array
 > literal
