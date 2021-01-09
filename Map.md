@@ -67,3 +67,21 @@ map.clear()
 ```
 
 ## Iterating map
+
+```js
+for(let entry of map.entries() ){
+    console.log(entry)
+}
+
+for(let [key, value] of map){
+    console.log(key, value)
+}
+
+for(let value of map.values() ){
+    console.log(value)
+}
+
+map.forEach((value, key, map)=>{
+    console.log(value, key)
+})
+```
