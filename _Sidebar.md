@@ -30,6 +30,7 @@
   - [Date](https://github.com/uniqcle/JavaScript/wiki/Date-Object)
   - [Forms](https://github.com/uniqcle/JavaScript/wiki/Forms) 
   - [JSON](https://github.com/uniqcle/JavaScript/wiki/JSON)
+  - [Map](https://github.com/uniqcle/JavaScript/wiki/Map)
 
 </details> 
 
