@@ -66,4 +66,4 @@ map.has('newField1') //true/false
 map.clear()
 ```
 
-
+## Iterating map
