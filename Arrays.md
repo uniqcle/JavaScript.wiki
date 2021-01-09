@@ -130,7 +130,7 @@ const firstElement = numbers.shift();
 
 //in middle. adding/changing/deleting
 // array.splice(start[, deleteCount[, item1[, item2[, ...]]]])
-const middleElement = numbers.splice(1, 1)
+const middleElement = numbers.splice(1, 1) //return array
 
 //end
 const lastElement = numbers.pop()
