@@ -1,6 +1,6 @@
 - Map ```Map()```
   * [Creating Map](https://github.com/uniqcle/JavaScript/wiki/Map#creating-map)
-  * Methods ```map.get()```, ```map.set()```, ```map.has()```, ```map.delete()```, ```map.clear()```
+  * [Methods](https://github.com/uniqcle/JavaScript/wiki/Map#methods-mapget-mapset-maphas-mapdelete-mapclear) ```map.get()```, ```map.set()```, ```map.has()```, ```map.delete()```, ```map.clear()```
   * Iterating map
   * Advantages of Usage
 - Set ```Set()```
