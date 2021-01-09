@@ -1,5 +1,5 @@
 - Creating Map
-- Methods
+- Methods ```map.get()```, ```map.set()```, ```map.has()```, ```map.delete()```, ```map.clear()```
 - Iterating map
 
 ## Creating Map
@@ -40,29 +40,30 @@ map instanceof Map     // true
 map.size              //3
 ```
 
-## Methods
-
-### ```map.get()``` 
+## Methods ```map.get()```, ```map.set()```, ```map.has()```, ```map.delete()```, ```map.clear()```
 
 ```js
+//get
 const value = map.get('job') //Fullstack
-```
 
-### ```map.set()```
-
-```js
+//set
+// > Map принимают любой тип данных в качестве ключа, но не допускают дублирования ключей.
 map
     .set('newField1', 34)
-    .set('newField2', 'test value')
-/*
-Map(5) {
-  'name' => 'Andrey',
-  'age' => 36,
-  'job' => 'Fullstack',
-  'newField1' => 34,
-  'newField2' => 'test value'
-}
-*/
+    .set(person, 'Value of Object')
+    .set(NaN, 'value for Nan')
+
+console.log( map.get(person) ) //Value of Object
+console.log( map.get(NaN)) //value for Nan
+
+//delete
+map.delete('newField1') // true/false
+
+//has
+map.has('newField1') //true/false
+
+//clear
+map.clear()
 ```
 
 
