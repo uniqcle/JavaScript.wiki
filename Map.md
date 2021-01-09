@@ -32,7 +32,8 @@ const object = Object.fromEntries(entries) //{ name: 'Andrey', age: 36, job: 'Fu
 ```js
 const map = new Map( Object.entries( person ) ); //{ 'name' => 'Andrey', 'age' => 36, 'job' => 'Fullstack' }
 const object = Object.fromEntries( map ); //{ name: 'Andrey', age: 36, job: 'Fullstack' }
-const arr = Object.entries( object ) //[ [ 'name', 'Andrey' ], [ 'age', 36 ], [ 'job', 'Fullstack' ] ]
+const arr = Object.entries( object )     //[ [ 'name', 'Andrey' ], [ 'age', 36 ], [ 'job', 'Fullstack' ] ]
+const arr = Array.from(map)             //[ [ 'name', 'Andrey' ], [ 'age', 36 ], [ 'job', 'Fullstack' ] ]
 
 map instanceof Object   // true
 map instanceof Map     // true
