@@ -23,8 +23,8 @@ const entries = [
     ['job', 'Fullstack']
 ]; 
 
-// console.log( Object.entries(person) ); 
-// console.log( Object.fromEntries(entries) ); 
+const arr = Object.entries(person)         //[ [ 'name', 'Andrey' ], [ 'age', 36 ], [ 'job', 'Fullstack' ] ]
+const object = Object.fromEntries(entries) //{ name: 'Andrey', age: 36, job: 'Fullstack' }
 ```
 
 > JavaScript представил два новых типа итерируемых объектов в спецификации ECMAScript 2015: ```Maps``` (упорядоченные коллекции пар «ключ-значение») и ```Sets``` (коллекции уникальных значений).
