@@ -384,5 +384,4 @@ const total = numbers.reduce((accumulator, number)=>{
 }, 0); //initial value for accumulator
 ```
  
-## Object Map
-```https://itchief.ru/javascript/associative-arrays```
+ 
