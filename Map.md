@@ -60,8 +60,8 @@ forEach()	// Итерация по Map в порядке вставки	N/A
 size	        // Возвращает количество элементов в Map. return number
 ```
 
-
 </details>
+
 ```js
 //get
 const value = map.get('job') //Fullstack
