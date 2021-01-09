@@ -2,7 +2,7 @@
   * [Creating Map](https://github.com/uniqcle/JavaScript/wiki/Map#creating-map)
   * [Methods](https://github.com/uniqcle/JavaScript/wiki/Map#methods-mapget-mapset-maphas-mapdelete-mapclear) ```map.get()```, ```map.set()```, ```map.has()```, ```map.delete()```, ```map.clear()```
   * [Iterating map](https://github.com/uniqcle/JavaScript/wiki/Map#iterating-map)
-  * Advantages of Usage
+  * [Advantages of Usage](https://github.com/uniqcle/JavaScript/wiki/Map#advantages-of-usage)
 - Set ```Set()```
 
 ## Map ```Map()```
