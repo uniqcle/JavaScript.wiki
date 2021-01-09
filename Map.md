@@ -44,6 +44,24 @@ map.size              //3
 ### ```map.get()``` 
 
 ```js
-map.get('name'); 
+const value = map.get('job') //Fullstack
 ```
+
+### ```map.set()```
+
+```js
+map
+    .set('newField1', 34)
+    .set('newField2', 'test value')
+/*
+Map(5) {
+  'name' => 'Andrey',
+  'age' => 36,
+  'job' => 'Fullstack',
+  'newField1' => 34,
+  'newField2' => 'test value'
+}
+*/
+```
+
 
