@@ -1,10 +1,13 @@
-- Creating Map
-- Methods ```map.get()```, ```map.set()```, ```map.has()```, ```map.delete()```, ```map.clear()```
-- Iterating map
-- Advantages of Usage
+- Map ```Map()```
+  * Creating Map
+  * Methods ```map.get()```, ```map.set()```, ```map.has()```, ```map.delete()```, ```map.clear()```
+  * Iterating map
+  * Advantages of Usage
+- Set ```Set()```
 
+## Map ```Map()```
 
-## Creating Map
+### Creating Map
 
 > Объекты для хранения пар «ключ-значение»
 
@@ -43,7 +46,7 @@ map instanceof Map     // true
 map.size              //3
 ```
 
-## Methods ```map.get()```, ```map.set()```, ```map.has()```, ```map.delete()```, ```map.clear()```
+### Methods ```map.get()```, ```map.set()```, ```map.has()```, ```map.delete()```, ```map.clear()```
 
 <details>
 <summary>Methods</summary>
@@ -107,7 +110,7 @@ map.forEach((value, key, map)=>{
 })
 ```
 
-## Advantages of Usage
+### Advantages of Usage
 
 Map похожи на объекты тем, что они тоже состоят из пар ключ-значение. Но Map имеют несколько преимуществ перед объектами:
 
@@ -121,7 +124,7 @@ Map похожи на объекты тем, что они тоже состоя
 - JSON: объекты безупречно работают с функциями JSON.parse() и JSON.stringify(). Это важно потому, что JSON – очень распространенный формат данных, с которым работают многие REST API.
 - Работа с одним элементом: работая с известным значением в объекте, вы можете обращаться к нему напрямую с помощью ключа без необходимости использования метода типа get().
 
-## Set
+## Set ```Set()```
 
 ```js
 const set = new Set([1,2,3,3,4,5,6,6,7,7,7,9]); //Создаем массив уникальных значений
