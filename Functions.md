@@ -2,6 +2,7 @@
 - [Function-expression](https://github.com/uniqcle/JavaScript/wiki/Functions#function-expression) ```Named```, ```Anonymous```, ```Immediately Called```
 - [Arrow Function](https://github.com/uniqcle/JavaScript/wiki/Functions#arrow-function)
 - [Closures](https://github.com/uniqcle/JavaScript/wiki/Functions#closures)
+- [Arguments]()
 
 ## Function Declaration
 ```javascript
@@ -214,3 +215,22 @@ bind(person2, logPerson)();
 ```
 
 </details>
+
+## Arguments
+
+```arguments``` объект функции, в который входят параметры функции. 
+
+```js
+function sum(a, b){
+    
+    //console.log(arguments) 
+    
+    var total = 0; 
+    for(let argument of arguments)
+        total+=argument; 
+
+    return total; 
+}
+
+console.log( sum(2,2) ); 
+```
