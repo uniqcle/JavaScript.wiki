@@ -6,18 +6,15 @@
 - [Arrow Function](https://github.com/uniqcle/JavaScript/wiki/Functions#arrow-function)
 - [Closures](https://github.com/uniqcle/JavaScript/wiki/Functions#closures)
 
-### Simple Function
+### Function Declaration
 ```javascript
-// Создаем переменную с именем msg для хранения сообщения
 var msg = 'Подпишитесь на нашу рассылку и получите скидку 10%!';
 
-// Создаем функцию для обновления содержимого элемента
 function updateMessage() {
   var el = document.getElementById('message');
   el.textContent = msg;
 }
 
-// Вызываем функцию
 updateMessage();
 ```
 ### Return Array
