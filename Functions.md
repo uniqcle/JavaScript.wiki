@@ -1,12 +1,9 @@
-- [Simple Function](https://github.com/uniqcle/JavaScript/wiki/Functions#simple-function)
-- [Return Array](https://github.com/uniqcle/JavaScript/wiki/Functions#return-array)
-- [Function-expression. Named](https://github.com/uniqcle/JavaScript/wiki/Functions#function-expression-named)
-- [Function-expression. Anonymous](https://github.com/uniqcle/JavaScript/wiki/Functions#function-expression-anonymous)
-- [Function-expression Immediately Called](https://github.com/uniqcle/JavaScript/wiki/Functions#function-expression-immediately-called)
+- [Function Declaration](https://github.com/uniqcle/JavaScript/wiki/Functions#function-declaration)
+- [Function-expression](https://github.com/uniqcle/JavaScript/wiki/Functions#function-expression-named) ```Named```, ```Anonymous```, ```Immediately Called```
 - [Arrow Function](https://github.com/uniqcle/JavaScript/wiki/Functions#arrow-function)
 - [Closures](https://github.com/uniqcle/JavaScript/wiki/Functions#closures)
 
-### Function Declaration
+## Function Declaration
 ```javascript
 var msg = 'Подпишитесь на нашу рассылку и получите скидку 10%!';
 
@@ -17,7 +14,22 @@ function updateMessage() {
 
 updateMessage();
 ```
-### Return Array
+
+## Function-expression. 
+
+> Named.
+
+```js
+function getSize(width, height){
+	return width * height; 
+}
+
+var size = getSize(2, 3); 
+```
+
+<details>  
+<summary> Return Array</summary> 
+
 ```javascript
 function getSize(width, height, depth){
 	var area = width * height; 
@@ -30,15 +42,12 @@ function getSize(width, height, depth){
 var areaOne = getSize(3, 2, 5)[0]; 
 var volumeOne = getSize(3, 2, 1)[1];
 ```
-### Function-expression. Named.
-```js
-function getSize(width, height){
-	return width * height; 
-}
 
-var size = getSize(2, 3); 
-```
-### Function-expression. Anonymous
+</details>
+
+
+> Anonymous Function-expression. 
+
 ```js
 var size = function(width, height){
 	return width*height; 
@@ -48,7 +57,9 @@ var area = size(3, 3);
 ```
 > Ф-ия выражение не обрабатывается, пока интерпретатор не дойдет до инструкции, в которой она содержится. 
 Следовательно нельзя вызвать такую ф-ию прежде, чем интерпретатор ее обнаружит. 
-### Function-expression Immediately Called
+
+> Immediately Called Function-expression
+
 ```js
 // Конечные скобки дают команду интерпретатору немедленно вызвать ф-ию
 // Внешние скобки гарантируют, что интерпретатор будет тракторвать этот код как выражение
@@ -58,7 +69,7 @@ var area = (function(){
 	return width * height; 
 }() ); 
 ```
-Анонимные ф-ии применяются для работы с кодом, который должен выполниться в рамказ задачи всего один раз, а не многократно вызываться в разных частях сценария. 
+Анонимные ф-ии применяются для работы с кодом, который должен выполниться в рамках задачи всего один раз, а не многократно вызываться в разных частях сценария. 
 
 Например,
 
