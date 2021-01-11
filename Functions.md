@@ -260,17 +260,8 @@ console.log(height); //170
 console.log(grade); //[ 'adf', 'zzz', 123 ]
 ```
 
-> Object Destructuring
-
-```js
-const objForDestruct = {name : "Player1", x: 50, y: 40} 
-const {name: playerName, x: playerX, y: playerY} = {name : "Player1", x: 50, y: 40}; 
-
-console.log( playerName, playerX, playerY ) //Player1 50 40
-```
-
 <details>
-<summary>examples</summary>
+<summary>rest example</summary>
 
 ```js
 const alphabet = ['A', 'B', 'C', 'D', 'E', 'F']; 
@@ -286,7 +277,11 @@ const [a, b, c, ...rest] = alphabet;
 console.log(a, b, c, rest); //A B C [ 'D', 'E', 'F' ]
 ```
 
-> Combine arrays
+</details>
+
+
+<details>
+<summary>Combine arrays</summary>
 
 ```js
 //const newArr = alphabet.concat(numbers);  //deprecated
@@ -295,7 +290,10 @@ const newArr = [...alphabet, ...numbers];
 console.log(newArr); //['A', 'B', 'C', 'D', 'E', 'F', '1', '2', '3', '4', '5', '6' ]
 ```
 
-> Usage in functions
+</details>
+
+<details>
+<summary>Destructuring in functions</summary>
 
 ```js
 function sumAndMultiply(a,b){
@@ -305,6 +303,47 @@ function sumAndMultiply(a,b){
 const [sum, multiply, division = 'no division'] = sumAndMultiply(2,3); 
 
 console.log(sum, multiply, division); //5 6 no division
+```
+
+</details>
+
+> Object Destructuring
+
+```js
+const objForDestruct = {name : "Player1", x: 50, y: 40} 
+const {name: playerName, x: playerX, y: playerY} = {name : "Player1", x: 50, y: 40}; 
+
+console.log( playerName, playerX, playerY ) //Player1 50 40
+```
+
+<details>
+<summary>Destructuring in objects</summary>
+
+```js
+const personOne = {
+    name: 'Kyle', 
+    age: 24, 
+    address: {
+        city: 'Somewhere', 
+        state: 'One of them'
+    }
+}
+
+const personTwo = {
+    name: 'Sally', 
+    age: 32, 
+    favoriteFood: 'lemon', 
+    address: {
+        city: 'Somewhere else', 
+        state: 'Another one of them'
+    }
+}
+
+const {name: firstName, age, favoriteFood = 'Rice', ...rest} = personOne; 
+const {name: secondName, address: {city} } = personTwo
+
+console.log(firstName, age, favoriteFood, rest); //Sally 32 lemon { address: { city: 'Somewhere else', state: 'Another one of them' } }
+console.log(secondName, city) //Sally Somewhere else
 ```
 
 </details>
