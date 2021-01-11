@@ -3,7 +3,7 @@
 - [Arrow Function](https://github.com/uniqcle/JavaScript/wiki/Functions#arrow-function)
 - [Closures](https://github.com/uniqcle/JavaScript/wiki/Functions#closures)
 - [Arguments](https://github.com/uniqcle/JavaScript/wiki/Functions#arguments)
-- [Spread/Rest]()
+- [Array/Object Destructuring]() ```Spread```, ```Rest```
 
 ## Function Declaration
 ```javascript
@@ -236,28 +236,33 @@ function sum(a, b){
 console.log( sum(2,2) ); 
 ```
 
-## Spread/Rest ```...rest```, ```...rest```
+## Array/Object Destructuring ```...spread```, ```...rest```
+
+> Variable Destructuring
 
 ```js
-//Деструктуризация переменных
 let a = 13; 
 let b = 27; 
 
 [a, b] = [b, a]; 
+console.log(a, b) //27 13 Раньше чтобы поменять переменные нужна была 3-яя
+```
 
-// console.log(a, b)
+> Array Destructuring
 
-
-//Деструктуризация массива
+```js
 let [age, height, grade] = [16, 178, 10]; 
 
-// console.log(age); 
-// console.log(height); 
-// console.log(grade); 
+console.log(age);  //16
+console.log(height); //170
+console.log(grade); //[ 'adf', 'zzz', 123 ]
+```
 
-//Деструктуризация объекта
+> Object Destructuring
+
+```js
 const objForDestruct = {name : "Player1", x: 50, y: 40} 
 const {name: playerName, x: playerX, y: playerY} = {name : "Player1", x: 50, y: 40}; 
 
-//console.log( playerName, playerX, playerY )
+console.log( playerName, playerX, playerY ) //Player1 50 40
 ```
