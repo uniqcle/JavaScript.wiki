@@ -238,6 +238,8 @@ console.log( sum(2,2) );
 
 ## Array/Object Destructuring ```...spread```, ```...rest```
 
+```Деструктуризация (destructuring assignment)``` – особый синтаксис присваивания, при котором можно присвоить массив или объект сразу нескольким переменным. 
+
 > Variable Destructuring
 
 ```js
