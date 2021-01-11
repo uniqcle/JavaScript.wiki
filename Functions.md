@@ -347,3 +347,34 @@ console.log(secondName, city) //Sally Somewhere else
 ```
 
 </details>
+
+<details>
+<summary>Combining objects</summary>
+
+```js
+const personOne = {
+    name: 'Kyle', 
+}
+
+const personTwo = {
+    name: 'Sally', 
+    age: 32, 
+    favoriteFood: 'lemon', 
+    address: {
+        city: 'Somewhere else', 
+        state: 'Another one of them'
+    }
+}
+
+
+const personThree = {...personOne, ...personTwo}
+
+// {
+//     name: 'Sally',
+//     age: 32,
+//     favoriteFood: 'lemon',
+//     address: { city: 'Somewhere else', state: 'Another one of them' }
+//   }
+```
+
+</details>
