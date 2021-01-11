@@ -3,6 +3,7 @@
 - [Arrow Function](https://github.com/uniqcle/JavaScript/wiki/Functions#arrow-function)
 - [Closures](https://github.com/uniqcle/JavaScript/wiki/Functions#closures)
 - [Arguments](https://github.com/uniqcle/JavaScript/wiki/Functions#arguments)
+- [Spread/Rest]()
 
 ## Function Declaration
 ```javascript
@@ -233,4 +234,30 @@ function sum(a, b){
 }
 
 console.log( sum(2,2) ); 
+```
+
+## Spread/Rest ```...rest```, ```...rest```
+
+```js
+//Деструктуризация переменных
+let a = 13; 
+let b = 27; 
+
+[a, b] = [b, a]; 
+
+// console.log(a, b)
+
+
+//Деструктуризация массива
+let [age, height, grade] = [16, 178, 10]; 
+
+// console.log(age); 
+// console.log(height); 
+// console.log(grade); 
+
+//Деструктуризация объекта
+const objForDestruct = {name : "Player1", x: 50, y: 40} 
+const {name: playerName, x: playerX, y: playerY} = {name : "Player1", x: 50, y: 40}; 
+
+//console.log( playerName, playerX, playerY )
 ```
