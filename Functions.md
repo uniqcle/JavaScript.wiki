@@ -296,7 +296,15 @@ console.log(newArr); //['A', 'B', 'C', 'D', 'E', 'F', '1', '2', '3', '4', '5', '
 ```
 
 > Usage in functions
+
 ```js
+function sumAndMultiply(a,b){
+    return [a+b, a*b ]
+}
+
+const [sum, multiply, division = 'no division'] = sumAndMultiply(2,3); 
+
+console.log(sum, multiply, division); //5 6 no division
 ```
 
 </details>
