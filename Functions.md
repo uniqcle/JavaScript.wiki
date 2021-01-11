@@ -378,3 +378,35 @@ const personThree = {...personOne, ...personTwo}
 ```
 
 </details>
+
+<details>
+<summary>Desctructing objects in functions </summary>
+
+```js
+
+const personTwo = {
+    name: 'Sally', 
+    age: 32, 
+    favoriteFood: 'lemon', 
+    address: {
+        city: 'Somewhere else', 
+        state: 'Another one of them'
+    }
+}
+
+//without Destructuring
+function printUser(user){
+    console.log( `Name is : ${user.name}. Age is ${user.age}. Food is ${user.favoriteFood}`); 
+}
+
+printUser(personTwo); //Name is : Sally. Age is 32. Food is lemon
+
+//Desctructing
+function printUser({name, age, favoriteFood}){
+    console.log( `Name is : ${name}. Age is ${age}. Food is ${favoriteFood}`);
+}
+    
+printUser(personTwo); //Name is : Sally. Age is 32. Food is lemon
+```
+
+</details>
