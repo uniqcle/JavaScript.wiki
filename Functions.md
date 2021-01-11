@@ -268,3 +268,35 @@ const {name: playerName, x: playerX, y: playerY} = {name : "Player1", x: 50, y: 
 
 console.log( playerName, playerX, playerY ) //Player1 50 40
 ```
+
+<details>
+<summary>examples</summary>
+
+```js
+const alphabet = ['A', 'B', 'C', 'D', 'E', 'F']; 
+const numbers = ['1', '2', '3', '4', '5', '6']; 
+
+//deprecated old
+// const a = alphabet[0]; 
+// const b = alphabet[1]; 
+
+//new
+const [a, b, c, ...rest] = alphabet; 
+
+console.log(a, b, c, rest); //A B C [ 'D', 'E', 'F' ]
+```
+
+> Combine arrays
+
+```js
+//const newArr = alphabet.concat(numbers);  //deprecated
+const newArr = [...alphabet, ...numbers];
+
+console.log(newArr); //['A', 'B', 'C', 'D', 'E', 'F', '1', '2', '3', '4', '5', '6' ]
+```
+
+> Usage in functions
+```js
+```
+
+</details>
