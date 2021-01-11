@@ -3,7 +3,7 @@
 - [Arrow Function](https://github.com/uniqcle/JavaScript/wiki/Functions#arrow-function)
 - [Closures](https://github.com/uniqcle/JavaScript/wiki/Functions#closures)
 - [Arguments](https://github.com/uniqcle/JavaScript/wiki/Functions#arguments)
-- [Array/Object Destructuring]() ```Spread```, ```Rest```
+- [Array/Object Destructuring](https://github.com/uniqcle/JavaScript/wiki/Functions#arrayobject-destructuring-spread-rest) ```Spread```, ```Rest```
 
 ## Function Declaration
 ```javascript
