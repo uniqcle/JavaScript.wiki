@@ -38,6 +38,7 @@
 <summary> Advanced </summary> 
 
   - [Asynchronous JS](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-JS)
+  - [Regular Expressions](https://github.com/uniqcle/JavaScript/wiki/Regular-Expressions)
 
 </details>
  
