@@ -1,0 +1,50 @@
+```abc…```	Letters
+
+```123…```	Digits
+
+```\d```Any Digit
+
+```\D``` Any Non-digit character
+
+```.```Любой символ
+
+```\.```	Экранирование точки
+
+```[abc]```	Only a, b, or c
+
+```[^abc]```	Not a, b, nor c
+
+```[a-z]```	Символы от А до Z
+
+```[0-9]```	Числа от 0 до 9
+
+```\w```	Любой буквенно-цифровой символ. Только цифры и буквы
+
+```\W```	Любой не буквенно-цифровой символ. Пунктуация
+
+```\b```    Граница между словами
+
+```{m}```	m Repetitions
+
+```{m,n}```	m to n Repetitions
+
+``` * ```	Zero or more repetitions
+
+```+```	One or more repetitions
+
+```?```	Необязательный символ
+
+```\s```	Any Whitespace
+
+```\S```	Any Non-whitespace character
+
+```^…$```	Начало и конец
+
+```(…)```	Capture Group
+
+```(a(bc))```Capture Sub-group
+
+```(.*)```	Capture all
+
+```(abc|def)```	Matches abc or def
+
