@@ -382,6 +382,15 @@ for(let n of numbers)
 const total = numbers.reduce((accumulator, number)=>{
     return accumulator+number
 }, 0); //initial value for accumulator
+
+//shopping cart with discount
+function shop(discount, ...prices){
+    const total = prices.reduce( (a, b)=> a+b); 
+    return total - (total*0.1)/1;  
+    //return total * (1-discount)
+}
+
+shop(0.1, 20, 30); //45
 ```
  
  
