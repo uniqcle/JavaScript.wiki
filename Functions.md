@@ -455,3 +455,34 @@ console.log (person.fullNameSample );  // get
 ```
 
 ## Try/Catch
+
+```js
+const person = {
+    firstName: 'Andrey',
+    lastName: 'Anuchkin',
+    age: 36,
+    get info(){
+        return `${this.firstName} ${this.lastName} ${this.age}`
+    }, 
+    set info(string) {
+        if( typeof string !== 'string')
+            throw new Error('Value is not a string!')
+        
+        const arr = string.split(' ');
+
+        if(arr.length !== 3)
+            throw new Error('Enter First, Last Name and Age'); 
+
+        this.firstName = arr[0];
+        this.lastName = arr[1]
+        this.age = arr[2]
+    }
+}
+
+
+try {
+    person.info = 'Andrey Anuchkin 27';
+} catch(e){
+    console.error( e );  
+}
+```
