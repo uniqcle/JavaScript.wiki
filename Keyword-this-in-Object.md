@@ -66,7 +66,7 @@ shape.getWidth();
 ```
 
 <details>
-<summary></summary>
+<summary>this keyword </summary>
 
 > method - object
 
