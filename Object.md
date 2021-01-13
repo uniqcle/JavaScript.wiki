@@ -18,8 +18,8 @@ var hotel = {
 	name: 'Тула', 
 	rooms: 42,
 	booked: 12, 
-
-	checkAvailability(){
+        checkAvailability: function(){} 
+	checkAvailability(){          // ES 6
 		return this.rooms-this.booked; 
 	}
 }; 
