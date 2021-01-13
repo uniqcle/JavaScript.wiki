@@ -44,6 +44,13 @@ start();
 
 ### ```var/let```
 
+```var``` is accessible of ```{} of for/if```. It's limited to the function in which it's defined. 
+```js
+var => function-scoped variables
+let, const => block-scoped variables
+```
+
+
 ### Without ```''```
 ```js
 `${name} ${lastName}`
