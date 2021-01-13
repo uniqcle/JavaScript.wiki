@@ -49,6 +49,7 @@ start();
 var => function-scoped variables
 let, const => block-scoped variables
 ```
+```var``` is attached to the window object if it is global variable. If the third party library uses the same name that variable can override your variable. 
 
 
 ### Without ```''```
