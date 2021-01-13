@@ -1,6 +1,6 @@
 - [Function Declaration](https://github.com/uniqcle/JavaScript/wiki/Functions#function-declaration)
 - [Function-expression](https://github.com/uniqcle/JavaScript/wiki/Functions#function-expression) ```Named```, ```Anonymous```, ```Immediately Called```
-- [Arrow Function](https://github.com/uniqcle/JavaScript/wiki/Functions#arrow-function)
+- [Arrow Function](https://github.com/uniqcle/JavaScript/wiki/Functions#arrow-function) ```()=>{}```
 - [Closures](https://github.com/uniqcle/JavaScript/wiki/Functions#closures)
 - [Arguments](https://github.com/uniqcle/JavaScript/wiki/Functions#arguments)
 - [Default Parameters](https://github.com/uniqcle/JavaScript/wiki/Functions#default-parameters)
