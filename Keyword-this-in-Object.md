@@ -107,6 +107,22 @@ function Video(title){
 const v = new Video('a') //Video { title: 'a' }
 ```
 
+> this in callback functions are global
+
+```js
+const video = {
+    title: 'a', 
+    tags: ['a', 'b', 'c'], 
+    showTags(){
+        this.tags.forEach((tag)=>{
+            console.log(this.title, tag);
+        }, this);
+    }
+}
+
+video.showTags(); 
+```
+
 </details>
 
 ## ```.bind()```, ```.call()```, ```.apply()```
