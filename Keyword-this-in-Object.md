@@ -65,6 +65,50 @@ shape.getWidth = showWidth;
 shape.getWidth(); 
 ```
 
+<details>
+<summary></summary>
+
+> method - object
+
+```js
+const video = {
+    title: 'a', 
+    play(){
+        console.log(this)
+    }
+}
+video.stop = function(){
+    console.log('this')
+}
+
+video.stop(); // { title: 'a', play: [Function: play], stop: [Function (anonymous)] }
+video.play(); // { title: 'a', play: [Function: play], stop: [Function (anonymous)] }
+```
+
+> function - global (window, global)
+
+```js
+function playVideo(){
+    console.log(this)
+}
+
+playVideo(); //global object Window
+```
+
+> constructor function
+
+```js
+function Video(title){ 
+    this.title = title; 
+    console.log(this)
+}
+
+//new creates {} empty object
+const v = new Video('a') //Video { title: 'a' }
+```
+
+</details>
+
 ## ```.bind()```, ```.call()```, ```.apply()```
 
 ```js
