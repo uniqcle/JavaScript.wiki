@@ -3,6 +3,7 @@
 - [Arrow Function](https://github.com/uniqcle/JavaScript/wiki/Functions#arrow-function)
 - [Closures](https://github.com/uniqcle/JavaScript/wiki/Functions#closures)
 - [Arguments](https://github.com/uniqcle/JavaScript/wiki/Functions#arguments)
+- [Default Parameters]()
 - [Array/Object Destructuring](https://github.com/uniqcle/JavaScript/wiki/Functions#arrayobject-destructuring-spread-rest) ```Spread```, ```Rest```
 
 ## Function Declaration
@@ -234,6 +235,20 @@ function sum(a, b){
 }
 
 console.log( sum(2,2) ); 
+```
+
+## Default Parameters
+
+```js
+function interest(principal, rate = 3.5, year){
+
+    // rate = rate || 3.5; 
+    // year = year || 5; 
+
+    return principal * rate / 100 * year; 
+}
+
+interest(10000, undefined , 5) 
 ```
 
 ## Array/Object Destructuring ```...spread```, ```...rest```
