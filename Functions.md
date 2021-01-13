@@ -426,3 +426,29 @@ printUser(personTwo); //Name is : Sally. Age is 32. Food is lemon
 ```
 
 </details>
+
+### Getters/Setters Methods
+
+```js
+const person = {
+    name: 'Andrey', 
+    lastName: 'Anuchkin', 
+    fullName: function(){
+        return this.name + ' ' + this.lastName
+    }, 
+    get fullNameSample() { //ES 6
+        return this.name + ' ' + this.lastName; 
+    }, 
+    set fullNameSample(value){
+        const parts = value.split(' '); 
+        this.name = parts[0]; 
+        this.lastName = parts[1]
+    }
+}; 
+
+console.log( `${person.name} ${person.lastName}`); 
+
+person.fullNameSample = 'John Doe'; // set
+
+console.log (person.fullNameSample );  // get
+```
