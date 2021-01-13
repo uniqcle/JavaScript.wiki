@@ -5,7 +5,7 @@
 - [Arguments](https://github.com/uniqcle/JavaScript/wiki/Functions#arguments)
 - [Default Parameters](https://github.com/uniqcle/JavaScript/wiki/Functions#default-parameters)
 - [Getters/Setters Methods](https://github.com/uniqcle/JavaScript/wiki/Functions#getterssetters-methods)
-- [Try/Catch]()
+- [Try/Catch](https://github.com/uniqcle/JavaScript/wiki/Functions#trycatch)
 - [Array/Object Destructuring](https://github.com/uniqcle/JavaScript/wiki/Functions#arrayobject-destructuring-spread-rest) ```Spread```, ```Rest```
 
 ## Function Declaration
