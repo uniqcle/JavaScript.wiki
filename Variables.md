@@ -24,8 +24,23 @@ console.log(message)
 
 start(); 
 ```
+> local constants precedence over global constant. Avoid global constants 
 
+```js
+const color = 'red' //global scope
 
+function start(){
+    const message = 'hi'; 
+    const color = 'blue'; // local constants precedence over global constant
+    console.log(color)
+}
+
+function end(){
+    const message = 'bye'
+}
+
+start(); 
+```
 
 ### ```var/let```
 
