@@ -128,6 +128,23 @@ video.showTags();
 ## ```.bind()```, ```.call()```, ```.apply()```
 
 ```js
+function playVideo(a=1, b=2){
+    console.log(a, b); 
+    console.log(this) //widnow object
+}
+
+ 
+playVideo.call({title: 'Mosh'}, 3, 4);
+playVideo.apply({title: 'Mosh'}, [5,6]) 
+playVideo.bind({ title: 'Mosh' })(7,8); 
+//another solution bind
+const fn = playVideo.bind({title: 'Mosh'}); 
+fn(); 
+
+playVideo(); 
+```
+
+```js
 function Circle(radius){
     this.radius = radius; 
     this.draw = function(){
