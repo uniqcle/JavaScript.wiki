@@ -15,8 +15,8 @@
 <summary> Object Oriented JS </summary> 
 
   - [Object](https://github.com/uniqcle/JavaScript/wiki/Object)
-  - [Prototypes](https://github.com/uniqcle/JavaScript/wiki/Prototypes)
   - [Keyword ```this```, ```bind```, ```call```, ```apply```](https://github.com/uniqcle/JavaScript/wiki/Keyword-this-in-Object)
+  - [Prototypes](https://github.com/uniqcle/JavaScript/wiki/Prototypes)
   - [Ineheritance & Composition](https://github.com/uniqcle/JavaScript/wiki/Inheritance-&-Composition)
 
 </details>
