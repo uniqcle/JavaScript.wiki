@@ -225,8 +225,6 @@ function logInfo(phone, email){
     console.log(`Имя: ${this.name}, Телефон: ${phone}, Email: ${email}`); 
 }
 
-
-
 function call(fn, context, ...args){
 	 const uniqID = Date.now().toString(); 
 	 context[uniqID] = fn; 
@@ -234,7 +232,6 @@ function call(fn, context, ...args){
 	 delete context[uniqID]
 	 return result; 
 }; 
-
 
 call(logInfo, person, '234234', 'uniqcle@yandex.ru'); 
 ```
@@ -251,8 +248,6 @@ function logInfo(phone, email){
     console.log(`Имя: ${this.name}, Телефон: ${phone}, Email: ${email}`); 
 }
 
-
-
 function apply(fn, context, args){
 	 const uniqID = Date.now().toString(); 
 	 context[uniqID] = fn; 
@@ -260,7 +255,6 @@ function apply(fn, context, args){
 	 delete context[uniqID]
 	 return result; 
 }; 
-
 
 apply(logInfo, person, ['234234', 'uniqcle@yandex.ru']); 
 ```
@@ -341,7 +335,7 @@ bind(logInfo, person, '234234', 'uniqcle@yandex.ru')();
 </details>
 
 <details>
-<summary> Пример привязки </summary> 
+<summary> example call, apply, bind </summary> 
 
 ```js
 function sayHello(){
