@@ -93,7 +93,6 @@ var area = (function(){
 
 ### Arrow Function
 ```js
-//JavaScript
 function (x) { return x*x; }
 
 // Краткая форма
