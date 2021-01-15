@@ -146,73 +146,6 @@ fn();
 playVideo(); 
 ```
 
-<details>
-<summary>function Circle(radius) </summary>
-
-```js
-function Circle(radius){
-    this.radius = radius; 
-    this.draw = function(){
-        console.log('drawing')
-    }
-}
-
-Circle.call({}, 1);  // new Circle(1); 
-Circle.apply({}, [1, 2, 3, 4])
-
-const another = new Circle(2); 
-```
-
-</details>
-
-
-<details>
-<summary> example call, apply, bind </summary>
-
-Example
-
-```js
-const elem = document.querySelector('.b-1');
-const elem2 = document.querySelector('.b-2');
-```
-
->  CALL
-
-```js
-//elem.onclick = test; 
-
-function test(color){
-    this.style.background = color; 
-}
-
-// test.call(elem); Вызываем ф-ию и передаем контекст
-
-elem2.addEventListener("click", function(){
-    test.call(elem, 'orange'); // аргументы передаем списком
-}); 
-```
-
-> APPLY
-
-```js
-elem2.addEventListener("click", function(){
-     test.apply(elem, ['orange']); // аргументы передаем массивом
- }); 
-```
-
-> BIND привязываем контекст и создаем новый экземпляр ф-ии
-
-```js
-const a = test.bind(elem, 'orange'); 
-const b = test.bind(elem2, 'green'); 
-
-elem.onclick = a; 
-elem2.onclick = b; 
-```
-
-</details>
-
-
 ### ```.call()```
 
 ```js
@@ -381,6 +314,70 @@ fnLenaLog;
 //.apply() 2-й аргумент массив
 const fnLenaLog = person.logInfo.apply(lena, ["Frontend", "23423423"]); 
 fnLenaLog; 
+```
+
+</details>
+
+<details>
+<summary>function Circle(radius) </summary>
+
+```js
+function Circle(radius){
+    this.radius = radius; 
+    this.draw = function(){
+        console.log('drawing')
+    }
+}
+
+Circle.call({}, 1);  // new Circle(1); 
+Circle.apply({}, [1, 2, 3, 4])
+
+const another = new Circle(2); 
+```
+
+</details>
+
+
+<details>
+<summary> example call, apply, bind </summary>
+
+```js
+const elem = document.querySelector('.b-1');
+const elem2 = document.querySelector('.b-2');
+```
+
+>  CALL
+
+```js
+//elem.onclick = test; 
+
+function test(color){
+    this.style.background = color; 
+}
+
+// test.call(elem); Вызываем ф-ию и передаем контекст
+
+elem2.addEventListener("click", function(){
+    test.call(elem, 'orange'); // аргументы передаем списком
+}); 
+```
+
+> APPLY
+
+```js
+elem2.addEventListener("click", function(){
+     test.apply(elem, ['orange']); // аргументы передаем массивом
+ }); 
+```
+
+> BIND привязываем контекст и создаем новый экземпляр ф-ии
+
+```js
+const a = test.bind(elem, 'orange'); 
+const b = test.bind(elem2, 'green'); 
+
+elem.onclick = a; 
+elem2.onclick = b; 
 ```
 
 </details>
