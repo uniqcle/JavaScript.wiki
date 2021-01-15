@@ -44,7 +44,7 @@ start();
 
 ### ```var/let```
 
-```let``` is accessible of ```{}```, ```for```, ```if``````. It's limited to the function in which it's defined. 
+```let``` is accessible of ```{}```, ```for```, ```if``` . It's limited to the function in which it's defined. 
 ```
 var => function-scoped variables
 let, const => block-scoped variables
