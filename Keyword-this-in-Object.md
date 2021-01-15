@@ -146,6 +146,9 @@ fn();
 playVideo(); 
 ```
 
+<details>
+<summary>function Circle(radius) </summary>
+
 ```js
 function Circle(radius){
     this.radius = radius; 
@@ -160,13 +163,22 @@ Circle.apply({}, [1, 2, 3, 4])
 const another = new Circle(2); 
 ```
 
+</details>
+
+
+<details>
+<summary> example call, apply, bind </summary>
+
 Example
 
 ```js
 const elem = document.querySelector('.b-1');
 const elem2 = document.querySelector('.b-2');
+```
 
-// CALL
+>  CALL
+
+```js
 //elem.onclick = test; 
 
 function test(color){
@@ -178,13 +190,19 @@ function test(color){
 elem2.addEventListener("click", function(){
     test.call(elem, 'orange'); // аргументы передаем списком
 }); 
+```
 
-// APPLY
+> APPLY
+
+```js
 elem2.addEventListener("click", function(){
      test.apply(elem, ['orange']); // аргументы передаем массивом
  }); 
+```
 
-// BIND привязываем контекст и создаем новый экземпляр ф-ии
+> BIND привязываем контекст и создаем новый экземпляр ф-ии
+
+```js
 const a = test.bind(elem, 'orange'); 
 const b = test.bind(elem2, 'green'); 
 
@@ -192,9 +210,65 @@ elem.onclick = a;
 elem2.onclick = b; 
 ```
 
+</details>
+
+
+### ```.call()```
+
+```js
+const person = {
+    name: 'Andrey', 
+    age: 22
+}
+
+function logInfo(phone, email){
+    console.log(`Имя: ${this.name}, Телефон: ${phone}, Email: ${email}`); 
+}
+
+
+
+function call(fn, context, ...args){
+	 const uniqID = Date.now().toString(); 
+	 context[uniqID] = fn; 
+	 const result = context[uniqID](...args); 
+	 delete context[uniqID]
+	 return result; 
+}; 
+
+
+call(logInfo, person, '234234', 'uniqcle@yandex.ru'); 
+```
+
+### ```.apply()```
+
+```js
+const person = {
+    name: 'Andrey', 
+    age: 22
+}
+
+function logInfo(phone, email){
+    console.log(`Имя: ${this.name}, Телефон: ${phone}, Email: ${email}`); 
+}
+
+
+
+function apply(fn, context, args){
+	 const uniqID = Date.now().toString(); 
+	 context[uniqID] = fn; 
+	 const result = context[uniqID](...args); 
+	 delete context[uniqID]
+	 return result; 
+}; 
+
+
+apply(logInfo, person, ['234234', 'uniqcle@yandex.ru']); 
+```
+
 ### ```.bind()```
 
-> Варианты реализации ```bind```
+<details>
+<summary> Варианты реализации bind </summary>
 
 ```js
 const person = {
@@ -264,60 +338,7 @@ bind(logInfo, person, '234234')('uniqcle@yandex.ru');
 bind(logInfo, person, '234234', 'uniqcle@yandex.ru')(); 
 ```
 
- 
-
-### ```.call()```
-
-```js
-const person = {
-    name: 'Andrey', 
-    age: 22
-}
-
-function logInfo(phone, email){
-    console.log(`Имя: ${this.name}, Телефон: ${phone}, Email: ${email}`); 
-}
-
-
-
-function call(fn, context, ...args){
-	 const uniqID = Date.now().toString(); 
-	 context[uniqID] = fn; 
-	 const result = context[uniqID](...args); 
-	 delete context[uniqID]
-	 return result; 
-}; 
-
-
-call(logInfo, person, '234234', 'uniqcle@yandex.ru'); 
-```
-
-### ```.apply()```
-
-```js
-const person = {
-    name: 'Andrey', 
-    age: 22
-}
-
-function logInfo(phone, email){
-    console.log(`Имя: ${this.name}, Телефон: ${phone}, Email: ${email}`); 
-}
-
-
-
-function apply(fn, context, args){
-	 const uniqID = Date.now().toString(); 
-	 context[uniqID] = fn; 
-	 const result = context[uniqID](...args); 
-	 delete context[uniqID]
-	 return result; 
-}; 
-
-
-apply(logInfo, person, ['234234', 'uniqcle@yandex.ru']); 
-```
-
+</details>
 
 <details>
 <summary> Пример привязки </summary> 
