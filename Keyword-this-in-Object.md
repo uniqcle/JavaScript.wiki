@@ -1,5 +1,8 @@
 * [Keyword ```this```](https://github.com/uniqcle/JavaScript/wiki/Keyword-this-in-Object#keyword-this)
-* [```.bind()```, ```.call()```, ```.apply()```](https://github.com/uniqcle/JavaScript/wiki/Keyword-this-in-Object#bind-call-apply)
+* [Changing ```this```]()
+  - [```.call()```]()
+  - [```.apply()```]()
+  - [```.bind()```]()
 
 
 ## Keyword ```this```
@@ -127,7 +130,7 @@ video.showTags();
 
 </details>
 
-## ```.bind()```, ```.call()```, ```.apply()```
+## Changing ```this```
 
 ```js
 function playVideo(a=1, b=2){
