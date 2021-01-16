@@ -467,7 +467,7 @@ const circle = new Circle(1);
 
 ### Getters/Setters
 
-> ```Object.defineProperty()```
+> ```Object.defineProperty()``` with Object function
 
 ```js
 function Circle(radius){
@@ -502,8 +502,29 @@ circle.defaultLocation = {x : 1, y: 2}    // { x: 1, y: 2 }
 console.log( circle.defaultLocation )
 ```
 
-> Keyword ```get```/```set```
+> Keyword ```get```/```set``` with literal notation
 
 ```js
+const person = {
+    name: 'Andrey', 
+    lastName: 'Anuchkin', 
+    fullName: function(){
+        return this.name + ' ' + this.lastName
+    }, 
+    get fullNameSample() { //ES 6
+        return this.name + ' ' + this.lastName; 
+    }, 
+    set fullNameSample(value){
+        const parts = value.split(' '); 
+        this.name = parts[0]; 
+        this.lastName = parts[1]
+    }
+}; 
+
+console.log( `${person.name} ${person.lastName}`); 
+
+person.fullNameSample = 'John Doe'; // set
+
+console.log (person.fullNameSample );  // get
 ```
 
