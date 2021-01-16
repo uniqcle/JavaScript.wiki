@@ -13,7 +13,7 @@
 
 ### Literal Notation 
 
-Простейший и наиболее популярный способ создания объектов. 
+> The simplest way to create an object
 
 ```js
 const circle = {
@@ -34,10 +34,9 @@ circle.draw_es6();
 ```
  
 <details>
-<summary>Пример создание объектов при помощи литеральной нотации</summary>
+<summary>Literal Notation Example </summary>
  
 ```js
-// Создаем объект
 var hotel = {
   name : 'Тула',
   rooms : 40,
@@ -47,7 +46,7 @@ var hotel = {
 	}
 };
 
-// Обновляем HTML
+// Update HTML
 var elName = document.getElementById('hotelName'); // Получаем элемент
 elName.textContent = hotel.name;                   // Обновляем HTML со свойством объекта
 
@@ -108,29 +107,7 @@ const another = new Circle(3);
 ```
 
 <details>
-<summary>Создание нескольких объектов с помощью функции конструктора </summary>
-
-```js
-function Hotel(hotel, rooms, booked){
-	this.name = hotel;
-	this.rooms = rooms; 
-	this.booked = booked; 
-
-	this.checkAvailable = function(){
-		return this.rooms - this.booked; 
-	}
-}
-```
-Создание экземпляра объекта с помощью функции конструктора
-```js
-var quayHotel = Hotel('Тула', 50, 20);
-var parkHotel = Hotel('Пляж', 45, 15);  
-```
-
-</details>
-
-<details>
-<summary>Пример создания объектов и доступ к ним при помощи нотации конструктора</summary>
+<summary> Creating objects with Contructor Function </summary>
 
 ```js
 // Создаем шаблон для объектов отелей
@@ -352,6 +329,22 @@ for(let key in person){
 
 ## Properties/Methods
 
+> In JavaScript, functions are objects. They have properties and methods. 
+
+```js
+Circle.name; 
+Circle.length;
+Circle.constructor; // returns Function()
+Circle.call({}, 1); // to call the Circle function 
+Circle.apply({}, [1]);
+```
+
+```
+// Value types are copied by their value, reference types are copied by their reference. 
+// Value types in JavaScript are: String, Number, Boolean, Symbol, undefined and null
+// Reference types are: Object, Function and Array 
+```
+
 ### Adding/Updating/Deleting Props
 
 ```js
@@ -467,7 +460,7 @@ const circle = new Circle(1);
 
 ### Getters/Setters
 
-> ```Object.defineProperty()``` with Object function
+> To define a getter/setter use ```Object.defineProperty()``` (with Object function)
 
 ```js
 function Circle(radius){
