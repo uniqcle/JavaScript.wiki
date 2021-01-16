@@ -6,7 +6,7 @@
   - [Enumarating props in an object](https://github.com/uniqcle/JavaScript/wiki/Object#enumarating-props-in-an-object)
   - [Cloning an object](https://github.com/uniqcle/JavaScript/wiki/Object#cloning-an-object)
   - [Private Props/Methods](https://github.com/uniqcle/JavaScript/wiki/Object#private-propsmethods)
-  - [Getters/Setters]()
+  - [Getters/Setters](https://github.com/uniqcle/JavaScript/wiki/Object#getterssetters)
   
 
 ## Creating Object 
