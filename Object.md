@@ -6,6 +6,7 @@
   - [Enumarating props in an object](https://github.com/uniqcle/JavaScript/wiki/Object#enumarating-props-in-an-object)
   - [Cloning an object](https://github.com/uniqcle/JavaScript/wiki/Object#cloning-an-object)
   - [Private Props/Methods](https://github.com/uniqcle/JavaScript/wiki/Object#private-propsmethods)
+  - [Getters/Setters]()
   
 
 ## Creating Object 
@@ -463,3 +464,46 @@ const circle = new Circle(1);
 
  console.log(circle.draw()); 
 ```
+
+### Getters/Setters
+
+> ```Object.defineProperty()```
+
+```js
+function Circle(radius){
+    let color = 'green'; 
+
+    let computeValue = function(){   //private function
+        return color;               //call private variable
+    }
+
+    this.defaultLocation = { x: 1, y: 2 }; 
+    this.draw = function(){
+        console.log( computeValue() )   //call private function
+    }; 
+
+    Object.defineProperty(this, 'defaultLocation', {
+        get: function(){
+            return defaultLocation; 
+        }, 
+        set: function(value){
+            if( (value.x !== 1) || (value.y !== 2) )
+                throw new Error('Invalid defaultLocation')
+            defaultLocation = value; 
+        }
+    }); 
+
+}
+
+const circle = new Circle(1)
+//circle.defaultLocation = { x: 3, y: 4}  //Invalid defaultLocation
+circle.defaultLocation = {x : 1, y: 2}    // { x: 1, y: 2 }
+
+console.log( circle.defaultLocation )
+```
+
+> Keyword ```get```/```set```
+
+```js
+```
+
