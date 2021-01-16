@@ -30,27 +30,7 @@ const circle = {
 
 circle.draw_es6(); 
 ```
-
-<details>
-<summary> Example Object Literals </summary>
-
-```js
-const circle = {
-    radius: 1, 
-    location: {
-        x: 1, 
-        y: 1
-    }, 
-    draw: function(){
-        console.log('draw. Location ' + this.location.x )
-    }
-}
-
-circle.draw(); 
-```
-</details>
-
-
+ 
 <details>
 <summary>Пример создание объектов при помощи литеральной нотации</summary>
  
