@@ -442,37 +442,3 @@ elGym.className = hotel.gym;                       // Обновляем HTML с
 ```
 
 </details>
-
-
-
-<details>
-<summary>Доступ к свойствам и методам</summary>
-
-> Такой синтаксис можно использовать для добавления свойств и методов к любому созданному вами объекту. Вне зависимости как он создан
-
-```js
-// Доступ к свойства или методам объекта осуществляется при помощи точечной нотации. 
-var hotelName = hotel.name; 
-var roomsFree = hotel.checkAvailability(); 
-
-// Также доступ к свойства возможен при помощи квадратных скобок. 
-var hotelName = hotel['name']; 
-
-//Добавление или обновление
-hotel.name = 'Наутилус';
-// или
-hotel['name'] = 'Пляж';
-
-//Удаление свойств
-delete hotel.name; 
-
-//Очистка свойств
-hotel.name = '';
-
-//Добавление метода
-hotel.checkAvailable = function(){
-   return this.rooms-this.booked;
-};
-``` 
-
-</details>
