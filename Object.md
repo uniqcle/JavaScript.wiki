@@ -5,6 +5,7 @@
   - [Adding/Updating/Deleting Props](https://github.com/uniqcle/JavaScript/wiki/Object#addingupdatingdeleting-props)
   - [Enumarating props in an object](https://github.com/uniqcle/JavaScript/wiki/Object#enumarating-props-in-an-object)
   - [Cloning an object](https://github.com/uniqcle/JavaScript/wiki/Object#cloning-an-object)
+  - [Private Props/Methods]()
   
 
 ## Creating Object 
@@ -442,3 +443,6 @@ elGym.className = hotel.gym;                       // Обновляем HTML с
 ```
 
 </details>
+
+### Private Props/Methods
+
