@@ -60,16 +60,22 @@ elRooms.textContent = hotel.checkAvailability();   // Обновляем HTML с
 
 ```js
 function createCircle(radius){
-    return { 
-        radius,  
+    return {
+        radius, 
+        location: {
+            x: 1, 
+            y: 2
+        }, 
         draw: function(){
-            console.log('draw'); 
+            console.log('draw')
+        }, 
+        draw_es6(){     //ES6
+            return this.radius + this.location.x; 
         }
     }
- 
 }
 
-const circle = createCircle(2); 
+const circle = createCircle(1); 
 ```
 
 ### Constructor 
