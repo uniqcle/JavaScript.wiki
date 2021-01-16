@@ -5,7 +5,7 @@
   - [Adding/Updating/Deleting Props](https://github.com/uniqcle/JavaScript/wiki/Object#addingupdatingdeleting-props)
   - [Enumarating props in an object](https://github.com/uniqcle/JavaScript/wiki/Object#enumarating-props-in-an-object)
   - [Cloning an object](https://github.com/uniqcle/JavaScript/wiki/Object#cloning-an-object)
-  - [Private Props/Methods]()
+  - [Private Props/Methods](https://github.com/uniqcle/JavaScript/wiki/Object#private-propsmethods)
   
 
 ## Creating Object 
