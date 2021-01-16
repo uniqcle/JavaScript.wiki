@@ -446,3 +446,20 @@ elGym.className = hotel.gym;                       // Обновляем HTML с
 
 ### Private Props/Methods
 
+```js
+function Circle(radius){
+    let color = 'red'; 
+    
+    let compute = function(){ //private function
+        console.log( color ); 
+    }; 
+
+    this.draw = function(){
+        compute();            //call private function
+    }
+}
+
+const circle = new Circle(1); 
+
+circle.draw(); 
+```
