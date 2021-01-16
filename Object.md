@@ -448,18 +448,18 @@ elGym.className = hotel.gym;                       // Обновляем HTML с
 
 ```js
 function Circle(radius){
-    let color = 'red'; 
+    let color = 'red';         //private variable
     
     let compute = function(){ //private function
-        console.log( color ); 
+        return color;         // use private varilable
     }; 
 
     this.draw = function(){
-        compute();            //call private function
+        return compute();            //call private function
     }
 }
 
 const circle = new Circle(1); 
 
-circle.draw(); 
+ console.log(circle.draw()); 
 ```
