@@ -14,15 +14,21 @@
 Простейший и наиболее популярный способ создания объектов. 
 
 ```js
-var hotel = {
-	name: 'Тула', 
-	rooms: 42,
-	booked: 12, 
-        checkAvailability: function(){} 
-	checkAvailability(){          // ES 6
-		return this.rooms-this.booked; 
-	}
+const circle = {
+    radius: 1, 
+    location: {
+        x: 1, 
+        y: 2
+    }, 
+    draw: function(){
+        console.log('draw')
+    }, 
+    draw_es6(){    //ES 6
+        return this.radius - this.location.y
+    }
 }; 
+
+circle.draw_es6(); 
 ```
 
 <details>
