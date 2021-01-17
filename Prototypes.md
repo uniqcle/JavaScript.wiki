@@ -21,8 +21,10 @@ lena.name = 'Elena';
 const str = 'Im string'; // str = new String('Im string')
 ```
 
+<details>
+<summary> multiBy </summary>
+
 ```js
-//Пример
 const array = [1, 2, 3, 4, 5];
 
 // function multiBy(arr, n){
@@ -38,3 +40,5 @@ Array.prototype.mutliBy = function(n){
     })
 }
 ```
+
+</details>
