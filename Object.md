@@ -521,3 +521,46 @@ person.fullNameSample = 'John Doe'; // set
 console.log (person.fullNameSample );  // get
 ```
 
+<details>
+<summary>Stopwatch</summary>
+
+```js
+function Stopwatch(){
+    let startTime, endTime, running, duration = 0; 
+    
+    this.start = function(){
+        if( running ) 
+            throw new Error('Stopwatch has already started')
+
+        running = true; 
+        startTime = new Date(); 
+
+    }
+    this.stop = function(){
+        if(!running)
+            throw new Error('Stopwatch has not been started' ); 
+
+        running = false; 
+        endTime = new Date(); 
+        const seconds = ( endTime.getTime() - startTime.getTime() ) / 1000;
+        duration += seconds;          
+    }
+    this.reset = function(){
+        duration = 0; 
+        startTime = null; 
+        endTime = null; 
+        running = false; 
+    }
+
+    Object.defineProperty(this, 'duration', {
+        get: function(){
+            return duration; 
+        }
+    }); 
+}
+ 
+    const sw = new Stopwatch(); 
+    sw.start()
+```
+
+</details>
