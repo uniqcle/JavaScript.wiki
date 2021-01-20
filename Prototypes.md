@@ -42,3 +42,12 @@ Array.prototype.mutliBy = function(n){
 ```
 
 </details>
+
+> Comparing objects
+
+```js
+Object.getPrototypeOf(x) === Object.getPrototypeOf(y);  //true/false
+
+//deprecated. Only for debugging
+x.__proto__ === y.__proto__
+```
