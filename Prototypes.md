@@ -67,13 +67,15 @@ for(let key in person)
 console.log( Object.keys( person ) );  
 
 let objectBase = Object.getPrototypeOf(person); //возвращает прототип
-let descriptor = Object.getOwnPropertyDescriptor(objectBase, 'toString') //возвращает дескриптор свойства для собственного свойства
+let descriptor = Object.getOwnPropertyDescriptor(objectBase, 'toString') //возвращает дескриптор св-ва для собств. св-ва
 
+/*
 console.log( descriptor )
 configurable: true //can delete this member if we want
 enumerable: false 
 value: ƒ toString()
 writable: true  //overwrite method
+*/
 ```
 
 <details>
