@@ -51,3 +51,41 @@ Object.getPrototypeOf(x) === Object.getPrototypeOf(y);  //true/false
 //deprecated. Only for debugging
 x.__proto__ === y.__proto__
 ```
+
+### Property Descriptors 
+
+```js
+let person = {name: 'Mosh'}; 
+```
+
+> None propps and methods defined in ObjectBase is visible. 
+
+```js
+for(let key in person)
+    console.log( key )
+
+console.log( Object.keys( person ) );  
+
+let objectBase = Object.getPrototypeOf(person); //возвращает прототип
+let descriptor = Object.getOwnPropertyDescriptor(objectBase, 'toString') //возвращает дескриптор свойства для собственного свойства
+
+console.log( descriptor )
+configurable: true //can delete this member if we want
+enumerable: false 
+value: ƒ toString()
+writable: true  //overwrite method
+```
+
+```js
+Object.defineProperty(person, 'name', {
+    writable: false, 
+    enumarable: false, 
+    configurable: false
+})
+
+person.name = 'John Doe'; 
+delete person.name; 
+
+console.log(person.name)
+console.log( Object.keys(person) )
+```
