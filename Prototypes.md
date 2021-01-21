@@ -76,6 +76,9 @@ value: ƒ toString()
 writable: true  //overwrite method
 ```
 
+<details>
+<summary>Set Property Descriptors </summary>
+
 ```js
 Object.defineProperty(person, 'name', {
     writable: false, 
@@ -89,3 +92,5 @@ delete person.name;
 console.log(person.name)
 console.log( Object.keys(person) )
 ```
+
+</details>
