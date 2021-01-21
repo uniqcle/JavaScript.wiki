@@ -67,7 +67,7 @@ for(let key in person)
 console.log( Object.keys( person ) );  
 
 let objectBase = Object.getPrototypeOf(person); //возвращает прототип
-let descriptor = Object.getOwnPropertyDescriptor(objectBase, 'toString') //возвращает дескриптор св-ва для собств. св-ва
+let descriptor = Object.getOwnPropertyDescriptor(objectBase, 'toString') //возвращает дескриптор св-ва
 
 /*
 console.log( descriptor )
