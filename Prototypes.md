@@ -1,3 +1,9 @@
+* Object prototype
+  - Changing native prototypes 
+  - Comparing prototypes of objects
+  - Borrowing from prototypes
+* Property Descriptors
+
 ## Object prototype
 
 Методы хранятся в прототипах (```Array.prototype```, ```Object.prototype```, ```Date.prototype```, ```Function.prototype``` и т.д.).
@@ -85,7 +91,7 @@ obj.join = Array.prototype.join;
 alert( obj.join(',') ); // Hello,world!
 ```
 
-### Property Descriptors 
+## Property Descriptors 
 
 ```js
 let person = {name: 'Mosh'}; 
