@@ -1,8 +1,8 @@
 * Object prototype
-  - Changing native prototypes 
-  - Comparing prototypes of objects
-  - Borrowing from prototypes
-* Property Descriptors
+  - [Changing native prototypes](https://github.com/uniqcle/JavaScript/wiki/Prototypes#changing-native-prototypes) 
+  - [Comparing prototypes of objects](https://github.com/uniqcle/JavaScript/wiki/Prototypes#comparing-prototypes-of-objects)
+  - [Borrowing from prototypes](https://github.com/uniqcle/JavaScript/wiki/Prototypes#borrowing-from-prototypes)
+* [Property Descriptors](https://github.com/uniqcle/JavaScript/wiki/Prototypes#property-descriptors)
 
 ## Object prototype
 
