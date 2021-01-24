@@ -1,6 +1,24 @@
-## Prototype
+## Object prototype
 
-С помощью него мы расширяем объекты
+Методы хранятся в прототипах (```Array.prototype```, ```Object.prototype```, ```Date.prototype```, ```Function.prototype``` и т.д.).
+
+```js
+let arr = [1,2,3]
+
+arr.__proto__ === Array.prototype              // true
+arr.__proto__.__proto__ === Object.prototype   // true
+arr.__proto__.__proto__.__proto__              // null на вершине иерархии
+```
+
+> Chaining
+
+```
+arr->Array.prototype->Object.prototype
+```
+
+Примитивы также хранят свои методы в прототипах объектов-обёрток: ```Number.prototype```, ```String.prototype```, ```Boolean.prototype```. Только у значений ```undefined``` и ```null``` нет объектов-обёрток.
+
+### Changing native prototypes 
 
 ```js
 const person = new Object({
@@ -10,7 +28,7 @@ const person = new Object({
         console.log('Hello'); 
     } 
 }); 
-// Создание прототипа
+
 Object.prototype.sayHello = function(){
     console.log('Hello, friend');
 }
@@ -34,6 +52,7 @@ const array = [1, 2, 3, 4, 5];
 // }
 // console.log(multiBy(array, 2)); 
 
+// метод становится доступен для всех массивов
 Array.prototype.mutliBy = function(n){
     return this.map(function(i){
         return i*n
@@ -43,13 +62,27 @@ Array.prototype.mutliBy = function(n){
 
 </details>
 
-> Comparing objects
+### Comparing prototypes of objects
 
 ```js
 Object.getPrototypeOf(x) === Object.getPrototypeOf(y);  //true/false
 
 //deprecated. Only for debugging
 x.__proto__ === y.__proto__
+```
+
+### Borrowing from prototypes
+
+```js
+let obj = {
+  0: "Hello",
+  1: "world!",
+  length: 2,
+};
+
+obj.join = Array.prototype.join;
+
+alert( obj.join(',') ); // Hello,world!
 ```
 
 ### Property Descriptors 
