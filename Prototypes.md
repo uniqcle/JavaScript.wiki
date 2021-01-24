@@ -6,7 +6,7 @@
 
 ## Object prototype
 
-Методы хранятся в прототипах (```Array.prototype```, ```Object.prototype```, ```Date.prototype```, ```Function.prototype``` и т.д.).
+Методы хранятся в прототипах (```Array.prototype```, ```Object.prototype```, ```Date.prototype```, ```Function.prototype```, ```Promise.prototype``` и т.д.).
 
 ```js
 let arr = [1,2,3]
