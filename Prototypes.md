@@ -46,6 +46,37 @@ const str = 'Im string'; // str = new String('Im string')
 ```
 
 <details>
+<summary> Circle </summary>
+
+```js
+function Circle(radius){
+    //instance members
+    this.radius = radius; 
+    this.move = function(){
+        console.log('move'); 
+    }
+ 
+}
+
+//prototype members
+Circle.prototype.draw = function(){
+    this.move();
+    console.log( 'draw ' + this.radius )
+}
+
+Circle.prototype.toString = function(){
+    console.log('Overwrited string method ' + this.radius )
+}
+
+const circle1 = new Circle(3); 
+const circle2 = new Circle(4); 
+
+circle1.draw(); 
+```
+
+</details>
+
+<details>
 <summary> multiBy </summary>
 
 ```js
