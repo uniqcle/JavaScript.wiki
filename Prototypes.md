@@ -1,6 +1,7 @@
 * Object prototype
   - [Changing native prototypes](https://github.com/uniqcle/JavaScript/wiki/Prototypes#changing-native-prototypes) 
   - [Comparing prototypes of objects](https://github.com/uniqcle/JavaScript/wiki/Prototypes#comparing-prototypes-of-objects)
+  - Iterating Instance and Prototype Members
   - [Borrowing from prototypes](https://github.com/uniqcle/JavaScript/wiki/Prototypes#borrowing-from-prototypes)
 * [Property Descriptors](https://github.com/uniqcle/JavaScript/wiki/Prototypes#property-descriptors)
 
@@ -106,6 +107,17 @@ Object.getPrototypeOf(x) === Object.getPrototypeOf(y);  //true/false
 
 //deprecated. Only for debugging
 x.__proto__ === y.__proto__
+```
+
+### Iterating Instance and Prototype Members 
+
+```js
+//Iterating members props
+console.log( Object.keys(circle) )
+
+//Iterating prototype props
+for( let prop in circle )
+    console.log( prop )
 ```
 
 ### Borrowing from prototypes
