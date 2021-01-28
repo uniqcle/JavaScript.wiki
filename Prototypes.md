@@ -118,6 +118,8 @@ console.log( Object.keys(circle) )
 //Iterating prototype props
 for( let prop in circle )
     console.log( prop )
+
+console.log( circle.hasOwnProperty('radius') ); //true/false
 ```
 
 ### Borrowing from prototypes
