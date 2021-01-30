@@ -1,7 +1,7 @@
 ## JavaScript
 
 <details> 
-<summary> Basic </summary> 
+<summary> Basics </summary> 
 
   - [variables](https://github.com/uniqcle/JavaScript/wiki/Variables)
   - [arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays)
