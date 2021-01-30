@@ -38,7 +38,7 @@ server.listen(port, function(error){
 
 
 <details>
-<summary>First app</summary>
+<summary> Weather App</summary>
 
 ```index.js```
 ```js
