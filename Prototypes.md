@@ -13,6 +13,27 @@
 Object.getPrototypeOf(obj); 
 ```
 
+```js
+// Constructors have a "prototype" property. It returns the object 
+// that will be used as the prototype for objects created by the constructor. 
+Object.prototype === Object.getPrototypeOf({})
+Array.prototype === Object.getPrototypeOf([])
+
+// All objects created with the same constructor will have the same prototype. 
+// A single instance of this prototype will be stored in the memory. 
+const x = {};
+const y = {};
+Object.getPrototypeOf(x) === Object.getPrototypeOf(y); // returns true 
+
+// Any changes to the prototype will be immediately visible to all objects 
+// referencing this prototype. 
+
+// When dealing with large number of objects, it's better to put their
+// methods on their prototype. This way, a single instance of the methods
+// will be in the memory. 
+Circle.prototype.draw = function() {}
+```
+
 Методы хранятся в прототипах (```Array.prototype```, ```Object.prototype```, ```Date.prototype```, ```Function.prototype```, ```Promise.prototype``` и т.д.).
 
 ```js
