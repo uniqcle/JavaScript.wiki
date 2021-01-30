@@ -7,6 +7,12 @@
 
 ## Object prototype
 
+```js
+// Every object (except the root object) has a prototype (parent). 
+// To get the prototype of an object:
+Object.getPrototypeOf(obj); 
+```
+
 Методы хранятся в прототипах (```Array.prototype```, ```Object.prototype```, ```Date.prototype```, ```Function.prototype```, ```Promise.prototype``` и т.д.).
 
 ```js
@@ -24,6 +30,11 @@ arr->Array.prototype->Object.prototype
 ```
 
 Примитивы также хранят свои методы в прототипах объектов-обёрток: ```Number.prototype```, ```String.prototype```, ```Boolean.prototype```. Только у значений ```undefined``` и ```null``` нет объектов-обёрток.
+
+```
+// In Chrome, you can inspect "__proto__" property. But you should 
+// not use that in the code. 
+```
 
 ### Changing native prototypes 
 
@@ -137,6 +148,10 @@ alert( obj.join(',') ); // Hello,world!
 ```
 
 ## Property Descriptors 
+```js
+// To get the attributes of a property:
+Object.getOwnPropertyDescriptor(obj, 'propertyName');
+```
 
 ```js
 let person = {name: 'Mosh'}; 
