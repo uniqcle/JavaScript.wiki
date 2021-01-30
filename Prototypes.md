@@ -177,6 +177,16 @@ writable: true  //overwrite method
 */
 ```
 
+> To set the attributes for a property
+
+```js
+Object.defineProperty(obj, 'propertyName', {
+    configurable: false,    // cannot be deleted
+    writable: false,
+    enumerable: false
+});
+```
+
 <details>
 <summary>Set Property Descriptors </summary>
 
