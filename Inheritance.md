@@ -6,14 +6,6 @@
 
 ### Own Prototypical Inheritance
 
-```js
-//Circle.prototype = Object.create( Object.prototype ); //Object base
-//Circle.prototype.constructor = Circle
-//new Circle.prototype.constructor() = new Circle()
-Circle.prototype = Object.create( Shape.prototype ); 
-Circle.prototype.constructor = Circle; 
-```
-
 > Circle->Shape->Object  
 
 ```js
@@ -25,6 +17,9 @@ Shape.prototype.duplicate = function(){
     console.log('duplicate')
 }
 
+//Circle.prototype = Object.create( Object.prototype ); //Object base
+//Circle.prototype.constructor = Circle
+//new Circle.prototype.constructor() = new Circle()
 Circle.prototype = Object.create( Shape.prototype ); 
 Circle.prototype.constructor = Circle; 
 
