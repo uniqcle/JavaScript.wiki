@@ -9,9 +9,7 @@
 > Circle->Shape->Object  
 
 ```js
-function Shape(){
-
-}
+function Shape(){}
 
 Shape.prototype.duplicate = function(){
     console.log('duplicate')
