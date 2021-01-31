@@ -112,3 +112,6 @@ expend(Square, Shape);
 
 const s = new Square(4, 'green')
 ```
+
+### Overwriting
+
