@@ -1,6 +1,6 @@
 * Object prototype
 * Manipulating prototype [```Changing```](https://github.com/uniqcle/JavaScript/wiki/Prototypes#changing-native-prototypes), [```Comparing```](https://github.com/uniqcle/JavaScript/wiki/Prototypes#comparing-prototypes-of-objects), [```Borrowing```](https://github.com/uniqcle/JavaScript/wiki/Prototypes#borrowing-from-prototypes)
-* Properties [Setting](), [Iterating]()
+* Properties [```Setting```](https://github.com/uniqcle/JavaScript/wiki/Prototypes#setting-the-attributes), [Iterating]()
 
 ## Object prototype
 
