@@ -2,8 +2,8 @@
 * [Calling the Super Constructor](https://github.com/uniqcle/JavaScript/wiki/Inheritance#calling-the-super-constructor)
 * [Intermediate Function Inheritance](https://github.com/uniqcle/JavaScript/wiki/Inheritance#intermediate-function-inheritance)
 * [Overwriting](https://github.com/uniqcle/JavaScript/wiki/Inheritance#overwriting)
-* [Composition](https://github.com/uniqcle/JavaScript/wiki/Inheritance#composition)
 * [Polymorphism](https://github.com/uniqcle/JavaScript/wiki/Inheritance#polymorphism)
+* [Composition](https://github.com/uniqcle/JavaScript/wiki/Inheritance#composition)
 
 ### Own Prototypical Inheritance
 
@@ -148,6 +148,57 @@ Circle.prototype.duplicate = function(){  //then, overwrite
 const c = new Circle(5, 'black')
 ```
 
+### Polymorphism
+
+```js
+function expend(Child, Parent){
+    Child.prototype = Object.create( Parent.prototype ); 
+    Child.prototype.constructor = Circle; 
+}
+
+function Shape(color){
+    this.color = color; 
+}
+
+Shape.prototype.duplicate = function(){
+    console.log('duplicate')
+}
+
+function Circle(radius, color){
+    Shape.call(this, color)
+    this.radius = radius; 
+}
+
+expend(Circle, Shape)
+
+Circle.prototype.duplicate = function(){
+    console.log('duplicate circle')
+}
+
+
+function Square(size, color){
+    Shape.call(this, color); 
+    this.size = size; 
+}
+
+Square.prototype.duplicate = function(){
+    console.log('duplicate square')
+}
+
+const c = new Circle(4, 'black'); 
+const s = new Square(5, 'red')
+
+const forms = [
+    new Circle(), 
+    new Square()
+]; 
+
+//Polymorphism 
+for(let form of forms ){
+    form.duplicate(); 
+}
+```
+
 ### Composition
 
 <details>
@@ -250,55 +301,4 @@ const programmer = createProgrammer('Alex');
 const front = createFrontend('Max'); 
 const back = createBackend('Mosh'); 
 const full = createFullStack('Andrey'); 
-```
-
-### Polymorphism
-
-```js
-function expend(Child, Parent){
-    Child.prototype = Object.create( Parent.prototype ); 
-    Child.prototype.constructor = Circle; 
-}
-
-function Shape(color){
-    this.color = color; 
-}
-
-Shape.prototype.duplicate = function(){
-    console.log('duplicate')
-}
-
-function Circle(radius, color){
-    Shape.call(this, color)
-    this.radius = radius; 
-}
-
-expend(Circle, Shape)
-
-Circle.prototype.duplicate = function(){
-    console.log('duplicate circle')
-}
-
-
-function Square(size, color){
-    Shape.call(this, color); 
-    this.size = size; 
-}
-
-Square.prototype.duplicate = function(){
-    console.log('duplicate square')
-}
-
-const c = new Circle(4, 'black'); 
-const s = new Square(5, 'red')
-
-const forms = [
-    new Circle(), 
-    new Square()
-]; 
-
-//Polymorphism 
-for(let form of forms ){
-    form.duplicate(); 
-}
 ```
