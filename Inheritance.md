@@ -148,3 +148,42 @@ const c = new Circle(5, 'black')
 ```
 
 ### Composition
+
+<details>
+<summary> Problem of multi inheritance </summary>
+
+```js
+class Programmer {
+    
+    constructor(name){
+        this.name = name; 
+    }
+
+    code(){
+        console.log(`${this.name} is coding...`)
+    }
+}
+
+class Frontend extends Programmer {
+
+    angular(){
+        console.log(`${this.name} is coding angular...`)
+    }
+}
+
+class Backend extends Programmer {
+    nodejs(){
+        console.log(`${this.name} is coding node js`)
+    }
+}
+
+class FullStack extends Programmer{
+    //...???
+}
+
+const prog = new Programmer('Alex'); 
+const front = new Frontend('Max'); 
+const back = new Backend('Mosh'); 
+```
+
+</details>
