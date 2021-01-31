@@ -117,3 +117,38 @@ const s = new Square(4, 'green')
 
 ### Overwriting
 
+```js
+function expend(Child, Parent){
+    Child.prototype = Object.create( Parent.prototype ); 
+    Child.prototype.constructor = Child; 
+}
+
+function Shape(color){
+    this.color = color; 
+}
+
+Shape.prototype.duplicate = function(){
+    console.log('duplicate shape')
+}; 
+
+
+function Circle(radius, color){
+    this.radius = radius;
+
+    Shape.call(this, color); 
+}
+
+Circle.prototype.draw = function(){
+    console.log('draw')
+}
+
+expend(Circle, Shape); //first, circle inherites from shape
+
+Circle.prototype.duplicate = function(){  //then, overwrite
+    //Shape.prototype.duplicate(); //if wanna inherites code from shape...
+    console.log('duplicate circle')
+}
+
+
+const c = new Circle(5, 'black')
+```
