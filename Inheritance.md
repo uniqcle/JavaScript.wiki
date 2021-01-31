@@ -146,3 +146,5 @@ Circle.prototype.duplicate = function(){  //then, overwrite
 
 const c = new Circle(5, 'black')
 ```
+
+### Composition
