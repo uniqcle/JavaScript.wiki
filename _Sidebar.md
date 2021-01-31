@@ -17,7 +17,7 @@
   - [Object](https://github.com/uniqcle/JavaScript/wiki/Object)
   - [Keyword ```this```, ```bind```, ```call```, ```apply```](https://github.com/uniqcle/JavaScript/wiki/Keyword-this-in-Object)
   - [Prototypes](https://github.com/uniqcle/JavaScript/wiki/Prototypes)
-  - [Ineheritance & Composition](https://github.com/uniqcle/JavaScript/wiki/Inheritance-&-Composition)
+  - [Ineheritance](https://github.com/uniqcle/JavaScript/wiki/Inheritance)
 
 </details>
 
