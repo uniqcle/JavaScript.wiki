@@ -1,9 +1,6 @@
 * Object prototype
-  - [Changing native prototypes](https://github.com/uniqcle/JavaScript/wiki/Prototypes#changing-native-prototypes) 
-  - [Comparing prototypes of objects](https://github.com/uniqcle/JavaScript/wiki/Prototypes#comparing-prototypes-of-objects)
-  - [Iterating Instance and Prototype Members](https://github.com/uniqcle/JavaScript/wiki/Prototypes#iterating-instance-and-prototype-members)
-  - [Borrowing from prototypes](https://github.com/uniqcle/JavaScript/wiki/Prototypes#borrowing-from-prototypes)
-* [Property Descriptors](https://github.com/uniqcle/JavaScript/wiki/Prototypes#property-descriptors)
+* Manipulating prototype [```Changing```](https://github.com/uniqcle/JavaScript/wiki/Prototypes#changing-native-prototypes), [```Comparing```](https://github.com/uniqcle/JavaScript/wiki/Prototypes#comparing-prototypes-of-objects), [```Iterating```](https://github.com/uniqcle/JavaScript/wiki/Prototypes#iterating-instance-and-prototype-members), [```Borrowing```](https://github.com/uniqcle/JavaScript/wiki/Prototypes#borrowing-from-prototypes)
+* [Property](https://github.com/uniqcle/JavaScript/wiki/Prototypes#property-descriptors)
 
 ## Object prototype
 
