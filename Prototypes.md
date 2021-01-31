@@ -1,6 +1,6 @@
 * Object prototype
 * Manipulating prototype [```Changing```](https://github.com/uniqcle/JavaScript/wiki/Prototypes#changing-native-prototypes), [```Comparing```](https://github.com/uniqcle/JavaScript/wiki/Prototypes#comparing-prototypes-of-objects), [```Iterating```](https://github.com/uniqcle/JavaScript/wiki/Prototypes#iterating-instance-and-prototype-members), [```Borrowing```](https://github.com/uniqcle/JavaScript/wiki/Prototypes#borrowing-from-prototypes)
-* [Property](https://github.com/uniqcle/JavaScript/wiki/Prototypes#property-descriptors)
+* [Property of Prototype](https://github.com/uniqcle/JavaScript/wiki/Prototypes#property-descriptors)
 
 ## Object prototype
 
@@ -154,19 +154,6 @@ arr.__proto__.__proto__.__proto__              // null на вершине ие�
 </details>
 
 
-### Iterating Instance and Prototype Members 
-
-```js
-// To get the own/instance properties:
-Object.keys(obj);
-
-// To get all the properties (own + prototype): 
-for (let key in obj) {}
-
-circle.hasOwnProperty('radius'); //true/false
-```
-
-
 ### Borrowing from prototypes
 
 ```js
@@ -181,51 +168,19 @@ obj.join = Array.prototype.join;
 alert( obj.join(',') ); // Hello,world!
 ```
 
-## Property Descriptors 
+## Properties
+
+### Setting the attributes 
+
 ```js
 // To get the attributes of a property:
 Object.getOwnPropertyDescriptor(obj, 'propertyName');
-```
 
-> None props and methods defined in ObjectBase is visible. 
-
-```js
-for(let key in person)
-    console.log( key )
-
-console.log( Object.keys( person ) );  
-
-let objectBase = Object.getPrototypeOf(person); //возвращает прототип
-let descriptor = Object.getOwnPropertyDescriptor(objectBase, 'toString') //возвращает дескриптор св-ва
-
-/*
-console.log( descriptor )
 configurable: true //can delete this member if we want
 enumerable: false 
 value: ƒ toString()
-writable: true  //overwrite method
-*/
+writable: true
 ```
-
-<details>
-<summary>Set Property Descriptors </summary>
-
-```js
-Object.defineProperty(person, 'name', {
-    writable: false, 
-    enumarable: false, 
-    configurable: false
-})
-
-person.name = 'John Doe'; 
-delete person.name; 
-
-console.log(person.name)
-console.log( Object.keys(person) )
-```
-
-</details>
-
 > To set the attributes for a property
 
 ```js
@@ -234,5 +189,21 @@ Object.defineProperty(obj, 'propertyName', {
     writable: false,
     enumerable: false
 });
+
+person.name = 'John Doe'; //false
+delete person.name;       //false
+Object.keys(person)       //false
 ```
 
+
+### Iterating Instance and Prototype Members 
+
+```js
+// To get the own/instance properties:
+Object.keys(obj);
+
+// To get all the properties (own + prototype): 
+for (let key in obj) {}
+
+circle.hasOwnProperty('radius'); //true/false
+```
