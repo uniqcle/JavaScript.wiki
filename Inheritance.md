@@ -145,7 +145,7 @@ Circle.prototype.draw = function(){
 expend(Circle, Shape); //first, circle inherites from shape
 
 Circle.prototype.duplicate = function(){  //then, overwrite
-    //Shape.prototype.duplicate(); //if wanna inherites code from shape...
+    Shape.prototype.duplicate.call(this); //if wanna inherites code from shape...
     console.log('duplicate circle')
 }
 
