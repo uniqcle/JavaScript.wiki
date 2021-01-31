@@ -1,1 +1,1 @@
-### Prototypical Inheritance
+### Own Prototypical Inheritance
