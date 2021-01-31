@@ -3,7 +3,7 @@
 * [Intermediate Function Inheritance](https://github.com/uniqcle/JavaScript/wiki/Inheritance#intermediate-function-inheritance)
 * [Overwriting](https://github.com/uniqcle/JavaScript/wiki/Inheritance#overwriting)
 * [Composition](https://github.com/uniqcle/JavaScript/wiki/Inheritance#composition)
-* Polymorphism
+* [Polymorphism](https://github.com/uniqcle/JavaScript/wiki/Inheritance#polymorphism)
 
 ### Own Prototypical Inheritance
 
