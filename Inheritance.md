@@ -108,5 +108,7 @@ function Square(size, color){
     this.size = size; 
 }
 
+expend(Square, Shape); 
+
 const s = new Square(4, 'green')
 ```
