@@ -20,9 +20,6 @@ Shape.prototype.duplicate = function(){
     console.log('duplicate')
 }
 
-//Circle.prototype = Object.create( Object.prototype ); //Object base
-//Circle.prototype.constructor = Circle
-//new Circle.prototype.constructor() = new Circle()
 Circle.prototype = Object.create( Shape.prototype ); 
 Circle.prototype.constructor = Circle; 
 
