@@ -67,3 +67,6 @@ Circle.prototype.draw = function(){
 
 const c = new Circle(5, 'black'); 
 ```
+
+### Intermediate Function Inheritance 
+
