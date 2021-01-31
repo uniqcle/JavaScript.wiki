@@ -13,36 +13,8 @@
 Object.getPrototypeOf(obj); 
 ```
 
-```js
-// Constructors have a "prototype" property. It returns the object 
-// that will be used as the prototype for objects created by the constructor. 
-Object.prototype === Object.getPrototypeOf({})
-Array.prototype === Object.getPrototypeOf([])
+> Методы хранятся в прототипах (```Array.prototype```, ```Object.prototype```, ```Date.prototype```, ```Function.prototype```, ```Promise.prototype``` и т.д.).
 
-// All objects created with the same constructor will have the same prototype. 
-// A single instance of this prototype will be stored in the memory. 
-const x = {};
-const y = {};
-Object.getPrototypeOf(x) === Object.getPrototypeOf(y); // returns true 
-
-// Any changes to the prototype will be immediately visible to all objects 
-// referencing this prototype. 
-
-// When dealing with large number of objects, it's better to put their
-// methods on their prototype. This way, a single instance of the methods
-// will be in the memory. 
-Circle.prototype.draw = function() {}
-```
-
-Методы хранятся в прототипах (```Array.prototype```, ```Object.prototype```, ```Date.prototype```, ```Function.prototype```, ```Promise.prototype``` и т.д.).
-
-```js
-let arr = [1,2,3]
-
-arr.__proto__ === Array.prototype              // true
-arr.__proto__.__proto__ === Object.prototype   // true
-arr.__proto__.__proto__.__proto__              // null на вершине иерархии
-```
 
 > Chaining
 
@@ -57,7 +29,19 @@ arr->Array.prototype->Object.prototype
 // not use that in the code. 
 ```
 
-### Changing native prototypes 
+### Changing prototypes 
+
+> Any changes to the prototype will be immediately visible to all objects referencing this prototype. 
+
+```js
+// When dealing with large number of objects, it's better to put their
+// methods on their prototype. This way, a single instance of the methods
+// will be in the memory. 
+Circle.prototype.draw = function() {}
+```
+
+<details>
+<summary> Changing prototype </summary>
 
 ```js
 const person = new Object({
@@ -77,6 +61,10 @@ lena.name = 'Elena';
 
 const str = 'Im string'; // str = new String('Im string')
 ```
+
+</details>
+
+
 
 <details>
 <summary> Circle </summary>
@@ -134,25 +122,53 @@ Array.prototype.mutliBy = function(n){
 
 ### Comparing prototypes of objects
 
-```js
-Object.getPrototypeOf(x) === Object.getPrototypeOf(y);  //true/false
 
-//deprecated. Only for debugging
-x.__proto__ === y.__proto__
+```js
+// Constructors have a "prototype" property. It returns the object 
+// that will be used as the prototype for objects created by the constructor. 
+Object.prototype === Object.getPrototypeOf({})
+Array.prototype === Object.getPrototypeOf([])
+
+// All objects created with the same constructor will have the same prototype. 
+// A single instance of this prototype will be stored in the memory. 
+const x = {};
+const y = {};
+Object.getPrototypeOf(x) === Object.getPrototypeOf(y); // returns true 
 ```
+
+> deprecated. Only for debugging
+
+```js
+x.__proto__ === y.__proto__
+``` 
+
+<details>
+<summary> __proto__ </summary>
+
+
+```js
+let arr = [1,2,3]
+
+arr.__proto__ === Array.prototype              // true
+arr.__proto__.__proto__ === Object.prototype   // true
+arr.__proto__.__proto__.__proto__              // null на вершине иерархии
+```
+
+</details>
+
 
 ### Iterating Instance and Prototype Members 
 
 ```js
-//Iterating members props
-console.log( Object.keys(circle) )
+// To get the own/instance properties:
+Object.keys(obj);
 
-//Iterating prototype props
-for( let prop in circle )
-    console.log( prop )
+// To get all the properties (own + prototype): 
+for (let key in obj) {}
 
-console.log( circle.hasOwnProperty('radius') ); //true/false
+circle.hasOwnProperty('radius'); //true/false
 ```
+
 
 ### Borrowing from prototypes
 
@@ -174,11 +190,7 @@ alert( obj.join(',') ); // Hello,world!
 Object.getOwnPropertyDescriptor(obj, 'propertyName');
 ```
 
-```js
-let person = {name: 'Mosh'}; 
-```
-
-> None propps and methods defined in ObjectBase is visible. 
+> None props and methods defined in ObjectBase is visible. 
 
 ```js
 for(let key in person)
@@ -196,16 +208,6 @@ enumerable: false
 value: ƒ toString()
 writable: true  //overwrite method
 */
-```
-
-> To set the attributes for a property
-
-```js
-Object.defineProperty(obj, 'propertyName', {
-    configurable: false,    // cannot be deleted
-    writable: false,
-    enumerable: false
-});
 ```
 
 <details>
@@ -226,3 +228,14 @@ console.log( Object.keys(person) )
 ```
 
 </details>
+
+> To set the attributes for a property
+
+```js
+Object.defineProperty(obj, 'propertyName', {
+    configurable: false,    // cannot be deleted
+    writable: false,
+    enumerable: false
+});
+```
+
