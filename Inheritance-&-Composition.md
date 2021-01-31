@@ -2,7 +2,10 @@
 
 ```js
 //Circle.prototype = Object.create( Object.prototype ); //Object base
+//Circle.prototype.constructor = Circle
+//new Circle.prototype.constructor() = new Circle()
 Circle.prototype = Object.create( Shape.prototype ); 
+Circle.prototype.constructor = Circle; 
 ```
 
 <details>
@@ -18,7 +21,10 @@ Shape.prototype.duplicate = function(){
 }
 
 //Circle.prototype = Object.create( Object.prototype ); //Object base
+//Circle.prototype.constructor = Circle
+//new Circle.prototype.constructor() = new Circle()
 Circle.prototype = Object.create( Shape.prototype ); 
+Circle.prototype.constructor = Circle; 
 
 function Circle(radius){
     this.radius = radius; 
