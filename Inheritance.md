@@ -2,6 +2,7 @@
 * Calling the Super Constructor
 * Intermediate Function Inheritance
 * Overwriting
+* Composition
 
 ### Own Prototypical Inheritance
 
