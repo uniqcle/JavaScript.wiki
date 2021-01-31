@@ -70,3 +70,43 @@ const c = new Circle(5, 'black');
 
 ### Intermediate Function Inheritance 
 
+```js
+//expending objects
+function expend(Child, Parent){
+    Child.prototype = Object.create( Parent.prototype ); 
+    Child.prototype.constructor = Circle; 
+}
+
+//Parent Object
+function Shape(color){
+    this.color = color; 
+}
+
+Shape.prototype.duplicate = function(){
+    console.log('duplicate')
+}
+
+//Expending Circle to Shape
+expend(Circle, Shape); 
+
+//Child Object
+function Circle(radius, color){
+    Shape.call( this, color )
+    this.radius = radius; 
+}
+
+Circle.prototype.draw = function(){
+    console.log('draw')
+}
+
+const c = new Circle(5, 'black')
+
+
+//Child Object 
+function Square(size, color){
+    Shape.call(this, color); 
+    this.size = size; 
+}
+
+const s = new Square(4, 'green')
+```
