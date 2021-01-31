@@ -1,8 +1,8 @@
-* Own Prototypical Inheritance
-* Calling the Super Constructor
-* Intermediate Function Inheritance
-* Overwriting
-* Composition
+* [Own Prototypical Inheritance](https://github.com/uniqcle/JavaScript/wiki/Inheritance#own-prototypical-inheritance)
+* [Calling the Super Constructor](https://github.com/uniqcle/JavaScript/wiki/Inheritance#calling-the-super-constructor)
+* [Intermediate Function Inheritance](https://github.com/uniqcle/JavaScript/wiki/Inheritance#intermediate-function-inheritance)
+* [Overwriting](https://github.com/uniqcle/JavaScript/wiki/Inheritance#overwriting)
+* [Composition](https://github.com/uniqcle/JavaScript/wiki/Inheritance#composition)
 
 ### Own Prototypical Inheritance
 
