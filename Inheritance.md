@@ -1,3 +1,8 @@
+* Own Prototypical Inheritance
+* Calling the Super Constructor
+* Intermediate Function Inheritance
+* Overwriting
+
 ### Own Prototypical Inheritance
 
 ```js
@@ -8,8 +13,7 @@ Circle.prototype = Object.create( Shape.prototype );
 Circle.prototype.constructor = Circle; 
 ```
 
-<details>
-<summary> Circle->Shape->Object </summary>
+> Circle->Shape->Object  
 
 ```js
 function Shape(){
@@ -35,8 +39,6 @@ Circle.prototype.draw = function(){
 const s = new Shape(); 
 const c = new Circle(2); 
 ```
-
-</details>
 
 
 ### Calling the Super Constructor
