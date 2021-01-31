@@ -187,3 +187,66 @@ const back = new Backend('Mosh');
 ```
 
 </details>
+
+```js
+//Base Class Programmer
+function createProgrammer(name){
+    const prog = {name}
+    return {
+        ...prog, 
+        ...canCode(prog)
+    }
+}
+
+function canCode({name}){
+    return {
+        code: () => console.log( `${name}  is coding...`)
+    }
+}
+
+// Frontend
+function createFrontend(name){
+    const programmer = createProgrammer(name); 
+    return {
+        ...programmer, 
+        ...canAngular(programmer), 
+    }
+}
+
+function canAngular({name}){
+    return {
+        angular: ()=>console.log(`${name} is angular...`)
+    }
+}
+
+//Backend
+function createBackend(name){
+    const programmer = createProgrammer(name); 
+    return {
+        ...programmer, 
+        ...canNodeJs(programmer)
+    }
+}
+
+function canNodeJs({name}){
+    return {
+        nodejs: () => console.log(`${name} is node js`)
+    }
+}
+
+//FullStack 
+function createFullStack(name){
+    const programmer = createProgrammer(name); 
+    return {
+        ...programmer,
+        ...canAngular(programmer), 
+        ...canNodeJs(programmer)
+    }
+}
+
+
+const programmer = createProgrammer('Alex'); 
+const front = createFrontend('Max'); 
+const back = createBackend('Mosh'); 
+const full = createFullStack('Andrey'); 
+```
