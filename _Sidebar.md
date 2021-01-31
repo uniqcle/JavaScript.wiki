@@ -12,16 +12,6 @@
 </details>
 
 <details> 
-<summary> Object Oriented JS </summary> 
-
-  - [Object](https://github.com/uniqcle/JavaScript/wiki/Object)
-  - [Keyword ```this```, ```bind```, ```call```, ```apply```](https://github.com/uniqcle/JavaScript/wiki/Keyword-this-in-Object)
-  - [Prototypes](https://github.com/uniqcle/JavaScript/wiki/Prototypes)
-  - [Ineheritance](https://github.com/uniqcle/JavaScript/wiki/Inheritance)
-
-</details>
-
-<details> 
 <summary> JS Objects </summary> 
 
   - [String](https://github.com/uniqcle/JavaScript/wiki/String-Object)
@@ -33,6 +23,16 @@
   - [Map/Set](https://github.com/uniqcle/JavaScript/wiki/Map-Set)
 
 </details> 
+
+<details> 
+<summary> Object Oriented JS </summary> 
+
+  - [Object](https://github.com/uniqcle/JavaScript/wiki/Object)
+  - [Keyword ```this```, ```bind```, ```call```, ```apply```](https://github.com/uniqcle/JavaScript/wiki/Keyword-this-in-Object)
+  - [Prototypes](https://github.com/uniqcle/JavaScript/wiki/Prototypes)
+  - [Ineheritance](https://github.com/uniqcle/JavaScript/wiki/Inheritance)
+
+</details>
 
 <details> 
 <summary> Advanced </summary> 
