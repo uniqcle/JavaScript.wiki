@@ -404,7 +404,7 @@ for(let key in circle){
 }
 ```
 
-> Object.assing(target, source)
+> Object.assing(target, source) копирование значений всех собственных перечисляемых свойств из исходных объектов в целевой объект.
 
 ```js
 const circle = new Circle(2); 
