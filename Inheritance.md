@@ -305,3 +305,34 @@ const full = createFullStack('Andrey');
 ```
 
 ### Mixins
+
+```js
+function mixin(target, ...sourse){
+    Object.assign(target, ...sourse); 
+}
+
+const canEat = {
+    eat: () => console.log('eating...')
+}
+
+const canWalk = {
+    walk: ()=> console.log('walking...')
+}
+
+const canSwim = {
+    swim: ()=>console.log('swimming...')
+}
+
+function Person(){}
+
+function Fish(){}
+
+// const p = Object.assign(Person.prototype, canEat, canWalk); 
+// const f = Object.assign(Fish.prototype, canSwim, canEat )
+
+mixin(Person.prototype, canEat, canWalk); 
+mixin(Fish.prototype, canEat, canSwim)
+
+const p = new Person(); 
+const f = new Fish(); 
+```
