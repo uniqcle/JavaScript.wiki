@@ -4,6 +4,7 @@
 * [Overwriting](https://github.com/uniqcle/JavaScript/wiki/Inheritance#overwriting)
 * [Polymorphism](https://github.com/uniqcle/JavaScript/wiki/Inheritance#polymorphism)
 * [Composition](https://github.com/uniqcle/JavaScript/wiki/Inheritance#composition)
+* [Mixins]()
 
 ### Own Prototypical Inheritance
 
@@ -302,3 +303,5 @@ const front = createFrontend('Max');
 const back = createBackend('Mosh'); 
 const full = createFullStack('Andrey'); 
 ```
+
+### Mixins
