@@ -306,8 +306,17 @@ const full = createFullStack('Andrey');
 
 ### Mixins
 
+
+> Don't create large inheritance hierarchies. 
+> One level of inheritance is fine. 
+
+> Use mixins to combine multiple objects 
+>  and implement composition in JavaScript. 
+
 ```js
 function mixin(target, ...sourse){
+    // Copies all the properties from all the source objects 
+    // to the target object. 
     Object.assign(target, ...sourse); 
 }
 
