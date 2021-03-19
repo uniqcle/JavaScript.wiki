@@ -564,3 +564,41 @@ function Stopwatch(){
 ```
 
 </details>
+
+### Setting the attributes 
+
+```js
+// To get the attributes of a property:
+Object.getOwnPropertyDescriptor(obj, 'propertyName');
+
+configurable: true //can delete this member if we want
+enumerable: false 
+value: ƒ toString()
+writable: true
+```
+> To set the attributes for a property
+
+```js
+Object.defineProperty(obj, 'propertyName', {
+    configurable: false,    // cannot be deleted
+    writable: false,
+    enumerable: false
+});
+
+person.name = 'John Doe'; //false
+delete person.name;       //false
+Object.keys(person)       //false
+```
+
+
+### Iterating Instance and Prototype Members 
+
+```js
+// To get the own/instance properties:
+Object.keys(obj);
+
+// To get all the properties (own + prototype): 
+for (let key in obj) {}
+
+circle.hasOwnProperty('radius'); //true/false
+```
