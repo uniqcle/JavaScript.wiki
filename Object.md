@@ -7,7 +7,8 @@
   - [Cloning an object](https://github.com/uniqcle/JavaScript/wiki/Object#cloning-an-object)
   - [Private Props/Methods](https://github.com/uniqcle/JavaScript/wiki/Object#private-propsmethods)
   - [Getters/Setters](https://github.com/uniqcle/JavaScript/wiki/Object#getterssetters)
-  
+  - [Setting the attributes](https://github.com/uniqcle/JavaScript/wiki/Object#setting-the-attributes)
+  - [Iterating Instance and Prototype Members](https://github.com/uniqcle/JavaScript/wiki/Object#iterating-instance-and-prototype-members)  
 
 ## Creating Object 
 
