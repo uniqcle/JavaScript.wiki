@@ -236,6 +236,56 @@ for(let form of forms ){
 }
 ```
 
+<details>
+<summary> HtmlElement, HtmlSelectElement, HtmlImageElement  </summary>
+
+```js
+function HtmlElement(){
+    this.click = function(){
+        console.log('clicked')
+    }
+}
+
+HtmlElement.prototype.focus = function(){
+    console.log('focused')
+}
+
+function HtmlSelectElement(items = []){
+    this.items = items; 
+
+    this.render = function(){
+
+        return `<select>${this.items.map(item => {
+                        return '<option>' + item + '</option>';
+                    }).join('')}</select>`; 
+    }
+}
+
+HtmlSelectElement.prototype = new HtmlElement(); 
+HtmlSelectElement.prototype.constructor = HtmlElement; 
+
+function HtmlImageElement(ref = ''){
+    this.ref = ref; 
+
+    this.render = function(){
+        return `<img src = ${this.ref}>`
+    }
+}
+
+HtmlImageElement.prototype = new HtmlElement();
+HtmlImageElement.prototype.constructor = HtmlImageElement; 
+
+const sel = new HtmlSelectElement([1,2,3,4,5]); 
+const img = new HtmlImageElement('http://');
+
+const elems = [
+    console.log( new HtmlSelectElement([1, 2, 3, 4, 5]).render() ),
+    console.log( new HtmlImageElement('http://').render() )
+]; 
+```
+
+</details>
+
 ### Composition
 
 <details>
