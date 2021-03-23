@@ -149,6 +149,42 @@ Circle.prototype.duplicate = function(){  //then, overwrite
 const c = new Circle(5, 'black')
 ```
 
+<details>
+<summary> HtmlElement->HtmlSelectElement </summary>
+
+```js
+function HtmlElement(){
+    this.click = function(){
+        console.log('clicked')
+    }
+}
+
+HtmlElement.prototype.focus = function(){
+    console.log('focused')
+}
+
+function HtmlSelectElement(elems = []){
+    this.elems = elems; 
+
+    this.addItem = function(elem){
+        this.elems.push(elem)
+    }
+
+    this.removeItem = function(elem){
+        this.elems.splice( this.elems.indexOf(elem), 1); 
+    }
+}
+
+//HtmlSelectElement.prototype = Object.create( HtmlElement.prototype );
+HtmlSelectElement.prototype = new HtmlElement(); 
+HtmlSelectElement.prototype.constructor = HtmlSelectElement; 
+
+const elem = new HtmlElement(); 
+const sel = new HtmlSelectElement(); 
+```
+
+</details>
+
 ### Polymorphism
 
 ```js
