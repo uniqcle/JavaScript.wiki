@@ -56,7 +56,7 @@ var volumeOne = getSize(3, 2, 1)[1];
 ```js
 var size = function(width, height){
 	return width*height; 
-}
+};
 
 var area = size(3, 3); //9
 var another = size; 
