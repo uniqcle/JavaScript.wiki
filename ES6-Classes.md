@@ -1,4 +1,4 @@
-### Class
+### ```class```
 
 ```js
 class Animal{
@@ -125,3 +125,5 @@ const c = new Circle({
 ```
 
 </details>
+
+### Static methods
