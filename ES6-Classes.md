@@ -4,6 +4,7 @@
 * [Private members using ```new WeakMap()```](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes#private-members-using-new-weakmap)
 * [Getters/Setters in ES6](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes#getterssetters-in-es6)
 * [Inheritance](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes#inheritance)
+* [Method Overriding]()
 
 ### ```class```
 
@@ -306,3 +307,5 @@ class Circle extends Shape{
 
 c = new Circle('black', 5); 
 ```
+
+### Method Overriding
