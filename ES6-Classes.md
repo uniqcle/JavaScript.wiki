@@ -300,7 +300,8 @@ class Shape{
 
 class Circle extends Shape{
     constructor(color, radius){
-        super(color);  //call parent constructor
+        // To call the base constructor 
+        super(color);   
         this.radius = radius;
     }
 
@@ -323,6 +324,7 @@ class Shape{
 
 class Circle extends Shape{
     move(){
+        // Call the base method 
         super.move(); 
         console.log('move circle')
     }
