@@ -332,3 +332,38 @@ class Circle extends Shape{
 
 const c = new Circle(); 
 ```
+
+<details>
+<summary> Stack </summary>
+
+```js
+const _arr = new WeakMap(); 
+const _count = new WeakMap(); 
+
+class Stack {
+    constructor(){
+        _arr.set(this, []); 
+        _count.set(this, 0); 
+    }
+
+    push(value){
+        _arr.get(this).push(value)        
+    }
+
+    pop(){
+        _arr.get(this).pop(); 
+    }
+
+    peep(){
+        return _arr.get(this)[_arr.get(this).length -1 ]
+    }
+
+    get count(){
+        return _arr.get(this).length; 
+    }
+}
+
+const stack = new Stack(); 
+```
+
+</details>
