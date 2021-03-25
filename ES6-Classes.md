@@ -253,3 +253,5 @@ class CoffeeMachine{
 
 const cm = new CoffeeMachine(500)
 ```
+
+### Getters/Setters in ES6
