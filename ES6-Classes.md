@@ -1,3 +1,9 @@
+* [```class```](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes#class)
+* [Static methods](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes#static-methods)
+* [Private members using ```Symbol()```](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes#private-members-using-symbol)
+* [Private members using ```new WeakMap()```](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes#private-members-using-new-weakmap)
+
+
 ### ```class```
 
 ```js
