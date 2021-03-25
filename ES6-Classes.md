@@ -279,3 +279,29 @@ class CoffeeMachine{
 const cm = new CoffeeMachine(500); 
 cm.power; 
 ```
+
+### Inheritance
+```js
+class Shape{
+    constructor(color){
+        this.color = color; 
+    }
+
+    draw(){
+        console.log('draw')
+    }
+}
+
+class Circle extends Shape{
+    constructor(color, radius){
+        super(color);  //call parent constructor
+        this.radius = radius;
+    }
+
+    move(){
+        this.draw(); 
+    }
+}
+
+c = new Circle('black', 5); 
+```
