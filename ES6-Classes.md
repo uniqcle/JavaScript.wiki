@@ -197,3 +197,29 @@ const scf = new SuperCoffeeMachine(300)
 ```
 
 ### Private members using ```new WeakMap()```
+
+```js
+const _power = new WeakMap(); 
+const _hide = new WeakMap();
+
+class CoffeeMachine{
+    
+    constructor(power){
+        //member
+        _power.set(this, power); 
+        // method
+        _hide.set(this, ()=>{
+            console.log('hiding...', this)
+        });
+    }
+
+    power(){
+        console.log( _power.get(this) )
+        //Вызов private метода
+        _hide.get(this)(); 
+    }
+}
+
+const cf = new CoffeeMachine(200)
+```
+
