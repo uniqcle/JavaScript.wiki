@@ -255,3 +255,27 @@ const cm = new CoffeeMachine(500)
 ```
 
 ### Getters/Setters in ES6
+
+```js
+const _power = new WeakMap(); 
+
+class CoffeeMachine{
+
+    constructor(watt){
+        _power.set(this, watt)
+    }
+
+    get power(){
+        return  _power.get(this); 
+    }
+
+    set power(watt){
+        if(watt < 0 ) throw new Error('Invalid value'); 
+        _power.set(this, watt)
+    }
+ 
+}
+
+const cm = new CoffeeMachine(500); 
+cm.power; 
+```
