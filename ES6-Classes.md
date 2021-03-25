@@ -177,3 +177,15 @@ class CoffeeMachine{
 const cf = new CoffeeMachine(200); 
 ```
 
+> Не наследуются скрытые свойства 
+
+```js
+class SuperCoffeeMachine extends CoffeeMachine{
+    power(){
+        console.log( [_hide]() )
+    }
+}
+
+const cf = new CoffeeMachine(200)
+const scf = new SuperCoffeeMachine(300)
+```
