@@ -18,7 +18,7 @@ class Animal{
         this.hasTail = options.hasTail, 
         this.draw = function(){}
     }
-
+    // These methods will be added to the prototype. 
     voice(){
         console.log('Im animal'); 
     }  
@@ -160,18 +160,19 @@ console.log( circle );
 ### Private members using ```Symbol()```
 
 ```js
-//Инициализация скрытый св-в и методов
+// Using symbols to implement private properties and methods
 const _power = Symbol(); 
 const _getPower = Symbol(); 
 
 class CoffeeMachine{
 
     constructor(power){
+        // "Kind of" private property
         this[_power] = power; 
         console.log('Создана кофемашина с мощностью ' + this[_power] )
     }
 
-    //Скрытый метод
+    // "Kind of" private method 
     [_getPower](){
         return this[_power]; 
     }
@@ -201,6 +202,7 @@ const scf = new SuperCoffeeMachine(300)
 ### Private members using ```new WeakMap()```
 
 ```js
+// using WeakMaps to implement private properties and methods
 const _power = new WeakMap(); 
 const _hide = new WeakMap();
 
@@ -255,6 +257,8 @@ class CoffeeMachine{
 
 const cm = new CoffeeMachine(500)
 ```
+
+> WeakMaps give us better protection than symbols. There is no way to access private members implemented using WeakMaps from the outside of an object. 
 
 ### Getters/Setters in ES6
 
