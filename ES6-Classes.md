@@ -337,33 +337,36 @@ const c = new Circle();
 <summary> Stack </summary>
 
 ```js
-const _arr = new WeakMap(); 
-const _count = new WeakMap(); 
+const _items = new WeakMap();
 
 class Stack {
-    constructor(){
-        _arr.set(this, []); 
-        _count.set(this, 0); 
+    constructor() {
+        _items.set(this, []);
     }
 
     push(value){
-        _arr.get(this).push(value)        
+        let items = _items.get(this)
+        items.push(value);
     }
 
     pop(){
-        _arr.get(this).pop(); 
+        let items = _items.get(this)
+        items.pop();
     }
 
     peep(){
-        return _arr.get(this)[_arr.get(this).length -1 ]
+        let items = _items.get(this)
+        return items[ items.length - 1 ];
     }
 
     get count(){
-        return _arr.get(this).length; 
+        let items = _items.get(this)
+        return items.length;
     }
+
 }
 
-const stack = new Stack(); 
+const stack = new Stack();
 ```
 
 </details>
