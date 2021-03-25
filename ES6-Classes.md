@@ -223,3 +223,33 @@ class CoffeeMachine{
 const cf = new CoffeeMachine(200)
 ```
 
+> Setting some props and methods
+
+```js
+const _privateProps = new WeakMap(); 
+
+class CoffeeMachine{
+    
+    constructor(power){
+        // set props and methods 
+        _privateProps.set(this, {
+            power: power, 
+            hide: ()=> {
+                console.log('hiding...')
+            }
+        }); 
+    }
+
+    power(){
+        //call private prop
+        return _privateProps.get(this).power;
+    }
+
+    show(){
+        //call private method
+        _privateProps.get(this).hide()
+    }
+}
+
+const cm = new CoffeeMachine(500)
+```
