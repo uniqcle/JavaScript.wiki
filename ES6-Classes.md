@@ -189,3 +189,5 @@ class SuperCoffeeMachine extends CoffeeMachine{
 const cf = new CoffeeMachine(200)
 const scf = new SuperCoffeeMachine(300)
 ```
+
+### Private members using ```new WeakMap()```
