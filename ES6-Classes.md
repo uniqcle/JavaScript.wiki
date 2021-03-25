@@ -148,3 +148,32 @@ const circle = Circle.parse('{"radius": 1}');
 //const c = new Circle(3)
 console.log( circle ); 
 ```
+
+### Private members using ```Symbol()```
+
+```js
+//Инициализация скрытый св-в и методов
+const _power = Symbol(); 
+const _getPower = Symbol(); 
+
+class CoffeeMachine{
+
+    constructor(power){
+        this[_power] = power; 
+        console.log('Создана кофемашина с мощностью ' + this[_power] )
+    }
+
+    //Скрытый метод
+    [_getPower](){
+        return this[_power]; 
+    }
+
+    cfpower() {
+        console.log('Мощность кофемашины ' + this[_getPower]() )
+    }
+}
+
+
+const cf = new CoffeeMachine(200); 
+```
+
