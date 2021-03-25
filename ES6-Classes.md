@@ -309,3 +309,20 @@ c = new Circle('black', 5);
 ```
 
 ### Method Overriding
+
+```js
+class Shape{
+    move(){
+        console.log('move shape')
+    }
+}
+
+class Circle extends Shape{
+    move(){
+        super.move(); 
+        console.log('move circle')
+    }
+}
+
+const c = new Circle(); 
+```
