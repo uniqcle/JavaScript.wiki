@@ -32,6 +32,7 @@
   - [Prototypes](https://github.com/uniqcle/JavaScript/wiki/Prototypes)
   - [Ineheritance](https://github.com/uniqcle/JavaScript/wiki/Inheritance)
   - [ES6 Classes](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes)
+  - [ES6 Tooling](https://github.com/uniqcle/JavaScript/wiki/ES6-Tooling)
 
 </details>
 
