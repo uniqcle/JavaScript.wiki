@@ -5,6 +5,8 @@
 * [Getters/Setters in ES6](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes#getterssetters-in-es6)
 * [Inheritance](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes#inheritance)
 * [Method Overriding](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes#method-overriding)
+* [CommonJS Modules](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes#commonjs-modules)
+* [ES6 Modules](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes#es6-modules)
 
 ### ```class```
 
