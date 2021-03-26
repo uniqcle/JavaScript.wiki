@@ -33,3 +33,6 @@ const Circle = require('./circle')
 const circle = new Circle(34);
 circle.draw();
 ```
+
+### ES6 Modules
+
