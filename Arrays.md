@@ -347,6 +347,8 @@ const filteredCourses = courses.filter(course=>{
 
 ### Mapping and array ```arr.map()```
 
+> create new array
+
 ```js
 const numbers = [1,2,3,4,5]; 
 const items = numbers.map(number=>{
