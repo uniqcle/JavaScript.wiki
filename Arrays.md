@@ -269,14 +269,20 @@ const linked = message.split(' ').join('-'); //This-is-string-for-split-method
 
 ### Sorting arrays ```arr.sort()```, ```arr.reverse()```
 
-> Primitives
+> Названия хорошо сортируются ```[a,b,c]```, а с цифрами нужно доработать
 
 ```js
-const numbers = [2, 3, 1]; 
+const numbers = [5,3,67,2,34,5];
+const sort = numbers.sort(sorting);
 
-numbers.sort(); //[ 2, 3, 1 ]
+function sorting(a,b){
+    // < 0, a comes first
+    // > 0, b comes first
+    // = 0, nothing will be changed
+    return a-b;
+}
+console.log( sort )
 
-numbers.reverse(); //[ 1, 3, 2 ]
 ```
 
 > Objects
