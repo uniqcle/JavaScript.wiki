@@ -269,7 +269,7 @@ const linked = message.split(' ').join('-'); //This-is-string-for-split-method
 
 ### Sorting arrays ```arr.sort()```, ```arr.reverse()```
 
-> Названия хорошо сортируются ```[a,b,c]```, а с цифрами нужно доработать
+> Sorting by Alphabet is good, but numbers must to recode. 
 
 ```js
 const numbers = [5,3,67,2,34,5];
@@ -310,6 +310,39 @@ const courses = [
  console.log(courses)
 ```
 
+<details>
+<summary>Sorting Object</summary>
+
+```js
+//working with objects
+const products = [
+    {
+        title: 'samsung x',
+        price: 12300,
+        count: 34
+    },
+    {
+        title: 'iphone y',
+        price: 17000,
+        count: 40
+    },
+    {
+        title: 'xiomi y',
+        price: 21000,
+        count: 500
+    }
+];
+
+const sortObj = products.sort(sortingObj);
+
+function sortingObj(a, b){
+    return a.count - b.count;
+}
+
+console.log( sortObj )
+```
+
+</details>
 
 ### Testing elements ```arr.every()```, ```arr.some()```
 
