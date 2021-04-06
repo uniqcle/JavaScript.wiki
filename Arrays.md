@@ -490,6 +490,16 @@ const total = numbers.reduce((accumulator, number)=>{
     return accumulator+number
 }, 0); //initial value for accumulator
 
+//another way
+const numbers = [1,2,3,4,5]
+
+const total = numbers.reduce( sum, 0);
+
+function sum(item, accum){
+    return accum + item;
+}
+console.log( total )
+
 //shopping cart with discount
 function shop(discount, ...prices){
     const total = prices.reduce( (a, b)=> a+b); 
