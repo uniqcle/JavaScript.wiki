@@ -1,7 +1,8 @@
 * [**Creating Array**](https://github.com/uniqcle/JavaScript/wiki/Arrays#creating-array) ```[]```, ```new Array()```
 * [**Arrays of Objects and Objects in Arrays**](https://github.com/uniqcle/JavaScript/wiki/Arrays#arrays-of-objects-and-objects-in-arrays)
 * **Methods**
-  - [Finding elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#finding-elements-arrindexof-arrlastindexof) ```arr.find```, ```arr.indexOf()```, ```arr.lastIndexOf()```, ```arr.includes()```
+  - [Finding elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#finding-elements-arrindexof-arrlastindexof) ```arr.find```
+  - [Finding elements by index](https://github.com/uniqcle/JavaScript/wiki/Arrays#finding-elements-arrindexof-arrlastindexof) ```arr.indexOf()```, ```arr.lastIndexOf()```, ```arr.includes()```
   - [Adding new elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#adding-new-elements-arrunshift-arrsplice-arrpush) ```arr.unshift()```, ```arr.splice()```, ```arr.push()```
   - [Updating elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#updating-elements-arrsplice-arrfill) ```arr.splice()```, ```arr.fill```
   - [Removing elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#removing-elements-arrshift-arrsplice-arrpop) ```arr.shift()```, ```arr.splice()```, ```arr.pop()```
