@@ -1,4 +1,4 @@
-* [**Creating Array**](https://github.com/uniqcle/JavaScript/wiki/Arrays#creating-array) ```[]```, ```new Array()```, ```arr.from()```
+* [**Creating Array**](https://github.com/uniqcle/JavaScript/wiki/Arrays#creating-array) ```[]```, ```new Array()```, ```Array.from(arr)```
 * **Methods**
   - [Finding elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#finding-elements-arrfind-arrfindindex) ```arr.find```, ```arr.findIndex()```
   - [Finding elements by index](https://github.com/uniqcle/JavaScript/wiki/Arrays#finding-element-by-index-arrindexof-arrlastindexof-arrincludes) ```arr.indexOf()```, ```arr.lastIndexOf()```, ```arr.includes()```
@@ -16,20 +16,32 @@
   - [Mapping and array](https://github.com/uniqcle/JavaScript/wiki/Arrays#mapping-and-array-arrmap) ```arr.map()```
   - [Reducing an array](https://github.com/uniqcle/JavaScript/wiki/Arrays#reducing-an-array-arrreduce) ```arr.reduce()```
 
-## Creating Array
-> literal
+## Creating ```[]```, ```new Array()```, ```Array.from(arr)```
+
+> literal []
+
 ```javascript
 var colors = ['белый', 'черный', 'пользовательский'];
 var el = document.getElementById('colors');
 el.textContent = colors[0];
 ```
-> constructor
+
+> constructor new Array()
+
 ```javascript
 var colors = new Array('белый', 
                        'черный',
                        'пользовательский');
 var el = document.getElementById('colors');
 el.textContent = colors[0];
+```
+
+> ```Array.from(arrayLike[, mapFn[, thisArg]])``` создаёт новый экземпляр Array из массивоподобного или итерируемого объекта.
+
+```js
+const arr = [1,23,4,5,5,6,7,8];
+
+const newArr = Array.from(arr, item => item * 2);
 ```
 
 <details>
