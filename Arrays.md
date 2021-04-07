@@ -1,5 +1,4 @@
 * [**Creating Array**](https://github.com/uniqcle/JavaScript/wiki/Arrays#creating-array) ```[]```, ```new Array()```
-* [**Arrays of Objects and Objects in Arrays**](https://github.com/uniqcle/JavaScript/wiki/Arrays#arrays-of-objects-and-objects-in-arrays)
 * **Methods**
   - [Finding elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#finding-elements-arrfind-arrfindindex) ```arr.find```, ```arr.findIndex()```
   - [Finding elements by index](https://github.com/uniqcle/JavaScript/wiki/Arrays#finding-element-by-index-arrindexof-arrlastindexof-arrincludes) ```arr.indexOf()```, ```arr.lastIndexOf()```, ```arr.includes()```
@@ -35,7 +34,9 @@ var colors = new Array('белый',
 var el = document.getElementById('colors');
 el.textContent = colors[0];
 ```
-### Arrays of Objects and Objects in Arrays
+
+<details>
+<summary> Arrays of Objects and Objects in Arrays </summary>
 
 Массивы - это особый тип объектов. Массив содержит множество взаимосвязанных пар "имя/значение" (как и любой обект), но ключом к каждому значению служит индекс. 
 
@@ -66,6 +67,7 @@ costs = [
 ```
 Значением элемента в массиве может быть объект. Доступ к значению ```costs[2].phone```
  
+</details>
 
 ## Methods
 
