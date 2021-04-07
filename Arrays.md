@@ -289,13 +289,18 @@ numbers.forEach( (number, index) =>{
 
 ### Joining arrays ```arr.join()```, ```arr.split()```
 
+> ```arr.join([separator])``` объединяет все элементы массива, если разделитель не задан, элементы массива разделяются запятой ```','```.
+
 ```js
 const numbers = [1,2,3,4,5]; 
 
 //arr.join() return string
 const joined = numbers.join(','); 
+```
 
-//split разбивает объект String на массив строк путём разделения строки указанной подстрокой.
+> ```str.split([separator[, limit]])``` разбивает объект String на массив строк путём разделения строки указанной подстрокой.
+
+```js
 const message = 'This is string for split method'; 
 const parts = message.split(' ')
 
