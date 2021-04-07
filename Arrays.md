@@ -1,7 +1,7 @@
 * [**Creating Array**](https://github.com/uniqcle/JavaScript/wiki/Arrays#creating-array) ```[]```, ```new Array()```
 * [**Arrays of Objects and Objects in Arrays**](https://github.com/uniqcle/JavaScript/wiki/Arrays#arrays-of-objects-and-objects-in-arrays)
 * **Methods**
-  - [Finding elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#finding-elements-arrfind) ```arr.find```
+  - [Finding elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#finding-elements-arrfind) ```arr.find```, ```arr.findIndex()```
   - [Finding elements by index](https://github.com/uniqcle/JavaScript/wiki/Arrays#finding-elements-arrindexof-arrlastindexof) ```arr.indexOf()```, ```arr.lastIndexOf()```, ```arr.includes()```
   - [Adding new elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#adding-new-elements-arrunshift-arrsplice-arrpush) ```arr.unshift()```, ```arr.splice()```, ```arr.push()```
   - [Updating elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#updating-elements-arrsplice-arrfill) ```arr.splice()```, ```arr.fill```
@@ -69,7 +69,7 @@ costs = [
 
 ## Methods
 
-### Finding elements ```arr.find()```
+### Finding elements ```arr.find()```, ```arr.findIndex()```
 
 ```arr.find(callback[, thisArg])``` возвращает значение первого найденного в массиве элемента, которое удовлетворяет условию переданному в callback функции.  В противном случае возвращается undefined.
 
@@ -82,6 +82,23 @@ function findNegative(item, index, arr){
 
 const res = numbers.find( findNegative ); //-3
 ``` 
+
+> ```arr.findIndex(callback[, thisArg])``` возвращает индекс в массиве, если элемент удовлетворяет условию проверяющей функции. В противном случае возвращается ```-1```.
+
+```js
+const persons = [
+    {name: 'Alex', age: 13},
+    {name: 'Kirill', age: 6},
+    {name: 'Andrew', age: 36}
+];
+
+function myFind(person){
+    return person.age === 36;
+}
+
+const res = persons.findIndex( myFind );
+console.log( res ) //2
+```
 
 ### Finding element by index ```arr.indexOf()```, ```arr.lastIndexOf()```
 
