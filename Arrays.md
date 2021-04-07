@@ -100,6 +100,25 @@ const res = persons.findIndex( myFind );
 console.log( res ) //2
 ```
 
+> Reference Types
+
+```js
+const courses = [
+    {id: 1, name: 'a'}, 
+    {id: 2, name: 'b'}, 
+    {id: 3, name: 'c'}, 
+    {id: 4, name: 'd'}
+]; 
+
+const resValue = courses.find(function(course){
+    return course.name === 'a';  //{ id: 1, name: 'a' }
+})
+
+const resIndex = courses.findIndex(function(course){
+    return course.name === 'c'
+})
+```
+
 ### Finding element by index ```arr.indexOf()```, ```arr.lastIndexOf()```, ```arr.includes()```
 
 > Primitives
@@ -118,25 +137,6 @@ numbers.lastIndexOf(4)
 
 ```
 numbers.includes(1) //numbers.indexOf(2) !== -1
-```
-
-> Reference Types
-
-```js
-const courses = [
-    {id: 1, name: 'a'}, 
-    {id: 2, name: 'b'}, 
-    {id: 3, name: 'c'}, 
-    {id: 4, name: 'd'}
-]; 
-
-const resValue = courses.find(function(course){
-    return course.name === 'a';  //{ id: 1, name: 'a' }
-})
-
-const resIndex = courses.findIndex(function(course){
-    return course.name === 'c'
-})
 ```
 
 ### Adding new elements ```arr.unshift()```, ```arr.splice()```, ```arr.push()```
