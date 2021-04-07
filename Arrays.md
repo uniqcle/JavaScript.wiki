@@ -3,6 +3,7 @@
 * **Methods**
   - [Finding elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#finding-elements-arrindexof-arrlastindexof) ```arr.indexOf()```, ```arr.lastIndexOf()```, ```arr.includes()```
   - [Adding new elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#adding-new-elements-arrunshift-arrsplice-arrpush) ```arr.unshift()```, ```arr.splice()```, ```arr.push()```
+  - [Updating elements]() ```arr.splice()```, ```arr.fill```
   - [Removing elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#removing-elements-arrshift-arrsplice-arrpop) ```arr.shift()```, ```arr.splice()```, ```arr.pop()```
   - [Emptying an Array](https://github.com/uniqcle/JavaScript/wiki/Arrays#emptying-an-array--arrlength0) ```[]```, ```arr.length=0```
   - [Combining and Slicing Arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#combining-and-slicing-arrays-arrconcat-arrslice) ```arr.concat()```, ```arr.slice()```
@@ -119,6 +120,34 @@ numbers.splice(2, 2) //[ 1, 2 ]
 
 //in end
 numbers.push(5, 6); 
+```
+
+### Updating elements ```arr.splice()```, ```arr.fill```
+
+>  ```array.splice(start[, deleteCount[, item1[, item2[, ...]]]])```
+
+```js
+const numbers = [1,2,3,4,5,6,7];
+const newArr = ["test1", "test2"]
+
+//удаляет 2 последних эл-та и заменяет их новым массивом
+const removed = numbers.splice( numbers.length-2, 2 , ...newArr);
+
+console.log( removed ) //[ 6, 7 ]
+console.log( numbers ); //[ 1, 2, 3, 4, 5, 'test1', 'test2' ]
+```
+
+> ```arr.fill(value[, start = 0[, end = this.length]])``` заполняет все элементы массива от начального до конечного индексов одним значением.
+
+```js
+const numbers = [1,2,3,4,5];
+console.log( numbers.fill("test", 1,4) ) //[ 1, 'test', 'test', 'test', 5 ]
+
+const filled = new Array(4).fill("1");
+console.log( filled ) //[ '1', '1', '1', '1' ]
+
+const numbers = [1,2,3,4,5];
+console.log( numbers.fill("6", 3, 5)) //[ 1, 2, 3, '6', '6' ]
 ```
 
 ### Removing elements ```arr.shift()```, ```arr.splice()```, ```arr.pop()```
