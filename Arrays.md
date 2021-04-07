@@ -80,8 +80,11 @@ numbers.indexOf(2)
 
 //return last index
 numbers.lastIndexOf(4)
+```
 
-//if include in array
+> ```arr.includes(searchElement[, fromIndex = 0])``` определяет, содержит ли массив определённый элемент, возвращая ```true```/```false```
+
+```
 numbers.includes(1) //numbers.indexOf(2) !== -1
 ```
 
