@@ -45,6 +45,19 @@ const newArr = Array.from(arr, item => item * 2); // 2, 46,  8, 10, 10, 12, 14, 
 ```
 
 <details>
+<summary> creating array with unique elements </summary>
+
+```js
+const numbers = [3,3,3,5,6,7,23,4,55,55,3];
+
+const uniq = Array.from( new Set(numbers) );
+
+console.log( uniq )
+```
+
+</details>
+
+<details>
 <summary> Arrays of Objects and Objects in Arrays </summary>
 
 Массивы - это особый тип объектов. Массив содержит множество взаимосвязанных пар "имя/значение" (как и любой обект), но ключом к каждому значению служит индекс. 
