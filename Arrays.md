@@ -1,4 +1,4 @@
-* [**Creating Array**](https://github.com/uniqcle/JavaScript/wiki/Arrays#creating-array) ```[]```, ```new Array()```
+* [**Creating Array**](https://github.com/uniqcle/JavaScript/wiki/Arrays#creating-array) ```[]```, ```new Array()```, ```arr.from()```
 * **Methods**
   - [Finding elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#finding-elements-arrfind-arrfindindex) ```arr.find```, ```arr.findIndex()```
   - [Finding elements by index](https://github.com/uniqcle/JavaScript/wiki/Arrays#finding-element-by-index-arrindexof-arrlastindexof-arrincludes) ```arr.indexOf()```, ```arr.lastIndexOf()```, ```arr.includes()```
@@ -19,9 +19,7 @@
 ## Creating Array
 > literal
 ```javascript
-var colors; 
-colors = ['белый', 'черный', 'пользовательский'];
-
+var colors = ['белый', 'черный', 'пользовательский'];
 var el = document.getElementById('colors');
 el.textContent = colors[0];
 ```
@@ -30,7 +28,6 @@ el.textContent = colors[0];
 var colors = new Array('белый', 
                        'черный',
                        'пользовательский');
-
 var el = document.getElementById('colors');
 el.textContent = colors[0];
 ```
