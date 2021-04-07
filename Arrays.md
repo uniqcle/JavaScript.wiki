@@ -1,7 +1,7 @@
 * [**Creating Array**](https://github.com/uniqcle/JavaScript/wiki/Arrays#creating-array) ```[]```, ```new Array()```
 * [**Arrays of Objects and Objects in Arrays**](https://github.com/uniqcle/JavaScript/wiki/Arrays#arrays-of-objects-and-objects-in-arrays)
 * **Methods**
-  - [Finding elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#finding-elements-arrindexof-arrlastindexof) ```arr.indexOf()```, ```arr.lastIndexOf()```, ```arr.includes()```
+  - [Finding elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#finding-elements-arrindexof-arrlastindexof) ```arr.find```, ```arr.indexOf()```, ```arr.lastIndexOf()```, ```arr.includes()```
   - [Adding new elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#adding-new-elements-arrunshift-arrsplice-arrpush) ```arr.unshift()```, ```arr.splice()```, ```arr.push()```
   - [Updating elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#updating-elements-arrsplice-arrfill) ```arr.splice()```, ```arr.fill```
   - [Removing elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#removing-elements-arrshift-arrsplice-arrpop) ```arr.shift()```, ```arr.splice()```, ```arr.pop()```
@@ -68,7 +68,21 @@ costs = [
 
 ## Methods
 
-### Finding elements ```arr.indexOf()```, ```arr.lastIndexOf()```
+### Finding elements ```arr.find()```
+
+```arr.find(callback[, thisArg])``` возвращает значение первого найденного в массиве элемента, которое удовлетворяет условию переданному в callback функции.  В противном случае возвращается undefined.
+
+```js
+const numbers = [1,2,-3,4,5,-65,6,7,35,345,54,6,7];
+
+function findNegative(item, index, arr){
+    if( item < 0 ) return arr[index]
+}
+
+const res = numbers.find( findNegative ); //-3
+``` 
+
+### Finding element by index ```arr.indexOf()```, ```arr.lastIndexOf()```
 
 > Primitives
 
