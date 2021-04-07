@@ -389,6 +389,8 @@ console.log( sortObj )
 
 ### Testing elements ```arr.every()```, ```arr.some()```
 
+> ```arr.every(callback(currentValue[, index[, array]])[, thisArg])``` все ли элементы в массиве соответствуют условию заданному в передаваемой функции.  Возвращает ```true```, если вызов callback вернёт ```true``` для каждого элемента arr.
+
 ```js
 const numbers = [1,2,3,4,5]; 
 //arr.every() удовлетворяют ли все элементы массива условию
@@ -396,7 +398,27 @@ const allPositive = numbers.every(function(number){
     return number >= 0; 
 })
 
-//arr.some() проверяет, удовлетворяет ли какой-либо элемент массива условию
+const numbers = [1,2,3,4,5,65,6,7,35,345,54,6,7];
+
+function bigEnough(number){
+    return number > 10;
+}
+
+if ( !numbers.every(bigEnough) ) console.log( 'Есть числа меньше 10')
+```
+
+> arr.some(callback) проверяет, удовлетворяет ли какой-либо элемент массива условию. Возвращает ```true```, если вызов callback вернёт ```true``` для какого-нибудь элемента arr
+
+```js
+const numbers = [1,2,3,4,5,65,6,7,35,345,54,6,7];
+
+function atLeast(number){
+    return number < 10;
+}
+
+if( numbers.some( atLeast )) console.log( 'Есть числа меньше 10')
+
+
 const atLeastOnePositive = numbers.some(function(number){
     return number <=0; 
 })
