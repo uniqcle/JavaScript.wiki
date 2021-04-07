@@ -3,7 +3,7 @@
 * **Methods**
   - [Finding elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#finding-elements-arrindexof-arrlastindexof) ```arr.indexOf()```, ```arr.lastIndexOf()```, ```arr.includes()```
   - [Adding new elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#adding-new-elements-arrunshift-arrsplice-arrpush) ```arr.unshift()```, ```arr.splice()```, ```arr.push()```
-  - [Updating elements]() ```arr.splice()```, ```arr.fill```
+  - [Updating elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#updating-elements-arrsplice-arrfill) ```arr.splice()```, ```arr.fill```
   - [Removing elements](https://github.com/uniqcle/JavaScript/wiki/Arrays#removing-elements-arrshift-arrsplice-arrpop) ```arr.shift()```, ```arr.splice()```, ```arr.pop()```
   - [Emptying an Array](https://github.com/uniqcle/JavaScript/wiki/Arrays#emptying-an-array--arrlength0) ```[]```, ```arr.length=0```
   - [Combining and Slicing Arrays](https://github.com/uniqcle/JavaScript/wiki/Arrays#combining-and-slicing-arrays-arrconcat-arrslice) ```arr.concat()```, ```arr.slice()```
