@@ -100,7 +100,7 @@ const res = persons.findIndex( myFind );
 console.log( res ) //2
 ```
 
-### Finding element by index ```arr.indexOf()```, ```arr.lastIndexOf()```
+### Finding element by index ```arr.indexOf()```, ```arr.lastIndexOf()```, ```arr.includes()```
 
 > Primitives
 
