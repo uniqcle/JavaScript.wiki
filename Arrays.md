@@ -18,7 +18,7 @@
 
 ## Creating ```[]```, ```new Array()```, ```Array.from(arr)```
 
-> literal []
+> literal ```[]```
 
 ```javascript
 var colors = ['белый', 'черный', 'пользовательский'];
@@ -26,7 +26,7 @@ var el = document.getElementById('colors');
 el.textContent = colors[0];
 ```
 
-> constructor new Array()
+> constructor ```new Array()```
 
 ```javascript
 var colors = new Array('белый', 
