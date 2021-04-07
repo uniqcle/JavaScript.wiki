@@ -41,7 +41,7 @@ el.textContent = colors[0];
 ```js
 const arr = [1,23,4,5,5,6,7,8];
 
-const newArr = Array.from(arr, item => item * 2);
+const newArr = Array.from(arr, item => item * 2); // 2, 46,  8, 10, 10, 12, 14, 16
 ```
 
 <details>
