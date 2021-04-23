@@ -92,6 +92,7 @@
 <summary> API Interfaces </summary> 
 
   - [Local Storage](https://github.com/uniqcle/JavaScript/wiki/Local-Storage)
+  - [Geolocation](https://github.com/uniqcle/JavaScript/wiki/geolocation)
   - Google Maps API
 
 </details> 
