@@ -3,7 +3,7 @@
 localStorage.setItem("number", 1);
 
 //Вытягиваем из Local Storage
-console.log( localStorage.getItem("number") ); 
+localStorage.getItem("number"); 
 
 //Удаляем
 localStorage.removeItem("number");
