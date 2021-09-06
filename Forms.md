@@ -472,3 +472,7 @@ elSelectPackage.addEventListener('change', packageHint, false);
   console.log(fileName.files.length);
   console.log(fileName.files[0]); // Первый файл
 ```
+
+```https://learn.javascript.ru/formdata```
+
+```https://developer.mozilla.org/ru/docs/Web/API/FormData```
