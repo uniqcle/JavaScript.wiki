@@ -166,17 +166,39 @@
 
 </details>
 
-### Libs
+## Libs
+
+<details> 
+<summary> Tools, API's </summary> 
+
+<details> 
+<summary> Lodash </summary>
 
   - [Lodash]()
-  - [Babel](https://github.com/uniqcle/JavaScript/wiki/Babel)
+
+</details> 
+
+
+<details> 
+<summary> Babel</summary>
+
+- [Babel](https://github.com/uniqcle/JavaScript/wiki/Babel)
+
+</details> 
+
+<details> 
+<summary> Webpack </summary>
+
   - [Webpack](https://github.com/uniqcle/JavaScript/wiki/Webpack)
+
+</details> 
+  
 
 ### Tools, API's, Tutorials
 
 <details> 
 <summary> Tools, API's </summary> 
-
+ 
   - [API](https://github.com/uniqcle/JavaScript/wiki/API)
   - [Debug](https://github.com/uniqcle/JavaScript/wiki/Debug)
 
