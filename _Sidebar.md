@@ -169,9 +169,6 @@
 ## Libs
 
 <details> 
-<summary> Tools, API's </summary> 
-
-<details> 
 <summary> Lodash </summary>
 
   - [Lodash]()
