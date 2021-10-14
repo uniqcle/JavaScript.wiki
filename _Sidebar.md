@@ -171,7 +171,7 @@
 <details> 
 <summary> Lodash </summary>
 
-  - [Lodash]()
+  - [Lodash](https://github.com/uniqcle/JavaScript/wiki/Lodash)
 
 </details> 
 
