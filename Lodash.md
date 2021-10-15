@@ -24,4 +24,5 @@ import { isArray } from 'lodash'
 _.dropRightWhile(myArr, function (item) {
         return item < 10 // удаляем пока меньше 10 
     })
+_.fill(myArr, 'Hi', 1, 3) //заполняет эл-ты с 1- по 3. Изменяет исходный массив
 ```
