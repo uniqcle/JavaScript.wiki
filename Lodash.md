@@ -8,3 +8,11 @@
 import _ from 'lodash'
 import { isArray } from 'lodash'
 ```
+
+### Finding
+
+```js
+ _.chunk(myArray); //chunk(array, [size])  Разбиваем массив на блоки нескольких массивов
+ _.compact(myArray2); //массив, который не содержит (false, null, NaN, undefined, 0, '')
+ _.drop(myArray, 3); //drop(arr, [size]) Удаляет c 1 по size элемент
+```
