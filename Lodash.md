@@ -19,6 +19,9 @@ import { isArray } from 'lodash'
  _.drop(myArray, 3); //drop(arr, [size]) Удаляет c 1 по size элемент
  _.dropRight(myArray2, 2) //аналогично, только справа
  _.dropWhile(myArr, function (item) {
-        return item < 10 //удаляем эл-т, кот. меньше 10
+        return item < 10 //удаляем пока меньше 10
+    })
+_.dropRightWhile(myArr, function (item) {
+        return item < 10 // удаляем пока меньше 10 
     })
 ```
