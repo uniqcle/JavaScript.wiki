@@ -17,4 +17,8 @@ import { isArray } from 'lodash'
  _.chunk(myArray); //chunk(array, [size])  Разбиваем массив на блоки нескольких массивов
  _.compact(myArray2); //массив, который не содержит (false, null, NaN, undefined, 0, '')
  _.drop(myArray, 3); //drop(arr, [size]) Удаляет c 1 по size элемент
+ _.dropRight(myArray2, 2) //аналогично, только справа
+ _.dropWhile(myArr, function (item) {
+        return item < 10 //удаляем эл-т, кот. меньше 10
+    })
 ```
