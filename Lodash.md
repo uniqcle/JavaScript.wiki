@@ -11,6 +11,14 @@ import { isArray } from 'lodash'
 
 ### Array Methods
 
+> Search
+
+```js
+_.findIndex(myArr2, function (item) { //поиск индекса эл-та
+        return item === 76
+    })
+```
+
 > Change
 
 ```js
