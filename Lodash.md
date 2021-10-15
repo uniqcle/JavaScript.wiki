@@ -36,3 +36,9 @@ _.dropRightWhile(myArr, function (item) {
 _.fill(myArr, 'Hi', 1, 3) //заполняет эл-ты с 1- по 3. Изменяет исходный массив
 
 ```
+
+> Delete 
+
+```js
+_.pull(myArr, 5) //удаляет 5-ки в массиве 
+```
