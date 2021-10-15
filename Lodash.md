@@ -14,8 +14,8 @@ import { isArray } from 'lodash'
 > Search
 
 ```js
-_.findIndex(myArr2, function (item) { //поиск индекса эл-та
-        return item === 76
+_.findIndex(myArrObj, item => {
+        return item.id === 3  //Поиск индекса. 
     })
 ```
 
@@ -33,4 +33,5 @@ _.dropRightWhile(myArr, function (item) {
         return item < 10 // удаляем пока меньше 10 
     })
 _.fill(myArr, 'Hi', 1, 3) //заполняет эл-ты с 1- по 3. Изменяет исходный массив
+
 ```
