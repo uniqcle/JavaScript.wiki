@@ -17,6 +17,7 @@ import { isArray } from 'lodash'
 _.findIndex(myArrObj, item => {
         return item.id === 3  //Поиск индекса. 
     })
+_.findIndex(myArrObj, { id: 3 }) //более коротка запись
 ```
 
 > Change
