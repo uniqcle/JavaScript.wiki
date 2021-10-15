@@ -9,7 +9,9 @@ import _ from 'lodash'
 import { isArray } from 'lodash'
 ```
 
-### Finding
+### Array Methods
+
+> Change
 
 ```js
  _.chunk(myArray); //chunk(array, [size])  Разбиваем массив на блоки нескольких массивов
