@@ -23,23 +23,24 @@ _.findIndex(myArrObj, { id: 3 }) //более коротка запись
 > Change
 
 ```js
- _.chunk(myArray); //chunk(array, [size])  Разбиваем массив на блоки нескольких массивов
- _.compact(myArray2); //массив, который не содержит (false, null, NaN, undefined, 0, '')
- _.drop(myArray, 3); //drop(arr, [size]) Удаляет c 1 по size элемент
- _.dropRight(myArray2, 2) //аналогично, только справа
+ _.chunk(myArray);                             //chunk(array, [size])  Разбиваем массив на блоки нескольких массивов
+ _.compact(myArray2);                          //массив, который не содержит (false, null, NaN, undefined, 0, '')
+ _.drop(myArray, 3);                           //drop(arr, [size]) Удаляет c 1 по size элемент
+ _.dropRight(myArray2, 2)                      //аналогично, только справа
  _.dropWhile(myArr, function (item) {
         return item < 10 //удаляем пока меньше 10
     })
 _.dropRightWhile(myArr, function (item) {
-        return item < 10 // удаляем пока меньше 10 
+        return item < 10                      // удаляем пока меньше 10 
     })
-_.fill(myArr, 'Hi', 1, 3) //заполняет эл-ты с 1- по 3. Изменяет исходный массив
- _.pullAt(myArr, 5) //удаляет по индексу. Возвращает эл-т, а модифицирует исходник
-_.join(myArr, '-') //соединяет эл-ты по символу
+_.fill(myArr, 'Hi', 1, 3)                    //заполняет эл-ты с 1- по 3. Изменяет исходный массив
+ _.pullAt(myArr, 5)                          //удаляет по индексу. Возвращает эл-т, а модифицирует исходник
+_.join(myArr, '-')                           //соединяет эл-ты по символу
 ```
 
 > Delete 
 
 ```js
-_.pull(myArr, 5) //удаляет 5-ки в массиве 
+_.pull(myArr, 5)        //удаляет 5-ки в массиве 
+_.without(myArr, 5, 6)  //удаляет эл-ты, при этом не изменяя исходник
 ```
