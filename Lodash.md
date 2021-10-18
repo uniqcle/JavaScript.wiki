@@ -70,5 +70,6 @@ function MultiByThree(obj){
   return obj.id === 1
 }
 
- _.filter( objLo, {active:true} )
+_.filter( objLo, {active:true} )
+_.filter( objLo, {active:true, id:1} )
 ```
