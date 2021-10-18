@@ -52,15 +52,18 @@ _.without(myArr, 5, 6)  //удаляет эл-ты, при этом не изм�
 _.forEach( objLo, item => {      // .each() Пробегается по всем элементам коллекции, 
 ...                             // запуская функцию обратного вызова для каждого элемента
 })
+
 _.map( objLo, item => {        // Создает массив элементов, 
-      return item.name + ' 3' // прогоняя каждый элемент коллекции через функцию обратного вызова
-    })
+    return item.name + ' 3' // прогоняя каждый элемент коллекции через функцию обратного вызова
+})
 
 let resObjLo =  _.map( objLo, MultiByThree )
 function MultiByThree(obj){
     return obj.id * 3
 }
-_.filter( objLo, MultiByThree )
+
+
+_.filter( objLo, MultiByThree )  // Возвращает по условию
 
 function MultiByThree(obj){
   return obj.id === 1
