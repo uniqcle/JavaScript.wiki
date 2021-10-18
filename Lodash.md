@@ -64,9 +64,7 @@ function MultiByThree(obj){
 
 
 _.filter( objLo, MultiByThree )  // Возвращает по условию
-
 function MultiByThree(obj){
   return obj.id === 1
 }
-//
 ```
