@@ -48,11 +48,13 @@ _.without(myArr, 5, 6)  //удаляет эл-ты, при этом не изм�
 > Iterating
 
 ```js
+_.forEach()
 // Для объектов и массивов
 _.forEach( objLo, item => {      // .each() Пробегается по всем элементам коллекции, 
 ...                             // запуская функцию обратного вызова для каждого элемента
 })
 
+//_.map()
 _.map( objLo, item => {        // Создает массив элементов, 
     return item.name + ' 3' // прогоняя каждый элемент коллекции через функцию обратного вызова
 })
@@ -62,9 +64,11 @@ function MultiByThree(obj){
     return obj.id * 3
 }
 
-
+// _.filter()
 _.filter( objLo, MultiByThree )  // Возвращает по условию
 function MultiByThree(obj){
   return obj.id === 1
 }
+
+ _.filter( objLo, {active:true} )
 ```
