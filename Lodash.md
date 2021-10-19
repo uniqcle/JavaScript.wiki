@@ -12,39 +12,58 @@ import { isArray } from 'lodash'
 
 ### Array Methods
 
-> Search
+> Search, Filter
 
 ```js
+//_.findIndex()
 _.findIndex(myArrObj, item => {
         return item.id === 3  //Поиск индекса. 
     })
 _.findIndex(myArrObj, { id: 3 }) //более коротка запись
+
+// _.filter()
+_.filter( objLo, MultiByThree )  // Возвращает по условию
+function MultiByThree(obj){
+  return obj.id === 1
+}
+
+_.filter( objLo, {active:true} )
+_.filter( objLo, {active:true, id:1} )
+_.filter( objLo, ['active', false] )
+
+//_.reject()
+_.reject(objLo, item => {          // обратная ф-ии filter
+    return item.id > 2
+  })
+
+//_.find()
+_.find( objLo, ['active', true] ) //Возвращает 1-й попавшийся эл-т
 ```
 
 > Change
 
 ```js
  _.chunk(myArray);                             //chunk(array, [size])  Разбиваем массив на блоки нескольких массивов
- _.compact(myArray2);                          //массив, который не содержит (false, null, NaN, undefined, 0, '')
- _.drop(myArray, 3);                           //drop(arr, [size]) Удаляет c 1 по size элемент
- _.dropRight(myArray2, 2)                      //аналогично, только справа
- _.dropWhile(myArr, function (item) {
-        return item < 10 //удаляем пока меньше 10
-    })
-_.dropRightWhile(myArr, function (item) {
-        return item < 10                      // удаляем пока меньше 10 
-    })
-_.fill(myArr, 'Hi', 1, 3)                    //заполняет эл-ты с 1- по 3. Изменяет исходный массив
-_.pullAt(myArr, 5)                          //удаляет по индексу. Возвращает эл-т, а модифицирует исходник
-_.join(myArr, '-')                           //соединяет эл-ты по символу
+_.fill(myArr, 'Hi', 1, 3)                     //заполняет эл-ты с 1- по 3. Изменяет исходный массив
+_.pullAt(myArr, 5)                            //удаляет по индексу. Возвращает эл-т, а модифицирует исходник
+_.join(myArr, '-')                            //соединяет эл-ты по символу
 ```
 
 > Delete 
 
 ```js
-_.pull(myArr, 5)             //удаляет 5-ки в массиве. Исходник меняется 
-_.without(myArr, 5, 6)      //удаляет эл-ты, при этом не изменяя исходник
-_.remove(arrLo, item => {   // удаляет по условию 
+ _.compact(myArray2);                          //массив, который не содержит (false, null, NaN, undefined, 0, '')
+ _.drop(myArray, 3);                           //drop(arr, [size]) Удаляет c 1 по size элемент
+ _.dropRight(myArray2, 2)                      //аналогично, только справа
+ _.dropWhile(myArr, function (item) {
+        return item < 10                       //удаляем пока меньше 10
+    })
+_.dropRightWhile(myArr, function (item) {
+        return item < 10                      // удаляем пока меньше 10 
+    })
+_.pull(myArr, 5)                              //удаляет 5-ки в массиве. Исходник меняется 
+_.without(myArr, 5, 6)                        //удаляет эл-ты, при этом не изменяя исходник
+_.remove(arrLo, item => {                     // удаляет по условию 
     return item > 5
   })
 
@@ -68,24 +87,6 @@ function MultiByThree(obj){
     return obj.id * 3
 }
 
-// _.filter()
-_.filter( objLo, MultiByThree )  // Возвращает по условию
-function MultiByThree(obj){
-  return obj.id === 1
-}
-
-_.filter( objLo, {active:true} )
-_.filter( objLo, {active:true, id:1} )
-_.filter( objLo, ['active', false] )
-
-//_.reject()
-_.reject(objLo, item => {          // обратная ф-ии filter
-    return item.id > 2
-  })
-
-//_.find()
-_.find( objLo, ['active', true] ) //Возвращает 1-й попавшийся эл-т
-
 //_.every()
 _.every(objLo, item => {          //проверяет удовлетво-т ли все эл-ты массива условию
     return item.id > 2
@@ -100,7 +101,11 @@ _.every(objLo, item => {          //проверяет удовлетво-т л�
 _.reduce(objLo, (memo, item) => {  //работает как аккумулятор, накапливая результат
     return memo + item.id
 }, 0)
+```
 
+> Sorting, Grouping
+
+```js
 //_.sortBy()
 _.sortBy(objLo, item => {         //сортировка по id (asc)
     return item.id
