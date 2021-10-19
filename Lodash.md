@@ -91,6 +91,11 @@ _.every(objLo, item => {          //проверяет удовлетво-т л�
     return item.id > 2
 })
 
+// _.some()
+ _.some(objLo, item => {         //есть хотя бы 1 эл-т, удовлетворяющ. условию
+    return item.id > 2
+})
+
 //_.reduce()
 _.reduce(objLo, (memo, item) => {  //работает как аккумулятор, накапливая результат
     return memo + item.id
