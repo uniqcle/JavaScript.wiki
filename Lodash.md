@@ -86,6 +86,16 @@ _.reject(objLo, item => {          // обратная ф-ии filter
 //_.find()
 _.find( objLo, ['active', true] ) //Возвращает 1-й попавшийся эл-т
 
+//_.every()
+_.every(objLo, item => {          //проверяет удовлетво-т ли все эл-ты массива условию
+    return item.id > 2
+})
+
+//_.reduce()
+_.reduce(objLo, (memo, item) => {  //работает как аккумулятор, накапливая результат
+    return memo + item.id
+}, 0)
+
 //_.groupBy()
 _.groupBy(objLo, "active")
 _.groupBy(objLo, item => {
