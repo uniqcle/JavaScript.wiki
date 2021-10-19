@@ -101,9 +101,14 @@ _.reduce(objLo, (memo, item) => {  //работает как аккумулят�
     return memo + item.id
 }, 0)
 
+//_.sortBy()
+_.sortBy(objLo, item => {         //сортировка по id (asc)
+    return item.id
+})
+
 //_.groupBy()
-_.groupBy(objLo, "active")
-_.groupBy(objLo, item => {
+_.groupBy(objLo, "active")       //группировка по полю active
+_.groupBy(objLo, item => {      
     return item.active
 })
 //false: (2) [{…}, {…}]
