@@ -1,7 +1,9 @@
-*  **Install** 
-* **Array Methods**
-  - Search  ```_.head(arr)```,  
-
+*  Install 
+*  Search, Filter  ```_.findIndex()```,  
+*  Change
+*  Delete 
+*  Iterating
+*  Sorting, Grouping
 
 ### Install
 
@@ -10,9 +12,7 @@ import _ from 'lodash'
 import { isArray } from 'lodash'
 ```
 
-### Array Methods
-
-> Search, Filter
+### Search, Filter
 
 ```js
 //_.findIndex()
@@ -40,7 +40,7 @@ _.reject(objLo, item => {          // обратная ф-ии filter
 _.find( objLo, ['active', true] ) //Возвращает 1-й попавшийся эл-т
 ```
 
-> Change
+### Change
 
 ```js
  _.chunk(myArray);                             //chunk(array, [size])  Разбиваем массив на блоки нескольких массивов
@@ -49,7 +49,7 @@ _.pullAt(myArr, 5)                            //удаляет по индекс
 _.join(myArr, '-')                            //соединяет эл-ты по символу
 ```
 
-> Delete 
+### Delete 
 
 ```js
  _.compact(myArray2);                          //массив, который не содержит (false, null, NaN, undefined, 0, '')
@@ -69,7 +69,7 @@ _.remove(arrLo, item => {                     // удаляет по услов�
 
 ```
 
-> Iterating
+### Iterating
 
 ```js
 //_.forEach()
@@ -103,7 +103,7 @@ _.reduce(objLo, (memo, item) => {  //работает как аккумулят�
 }, 0)
 ```
 
-> Sorting, Grouping
+### Sorting, Grouping
 
 ```js
 //_.sortBy()
