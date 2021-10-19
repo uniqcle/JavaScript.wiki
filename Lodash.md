@@ -76,4 +76,12 @@ _.filter( objLo, ['active', false] )
 
 //_.find()
 _.find( objLo, ['active', true] ) //Возвращает 1-й попавшийся эл-т
+
+//_.groupBy()
+_.groupBy(objLo, "active")
+_.groupBy(objLo, item => {
+    return item.active
+})
+//false: (2) [{…}, {…}]
+//true: (2) [{…}, {…}]
 ```
