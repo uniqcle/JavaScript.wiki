@@ -42,8 +42,12 @@ _.join(myArr, '-')                           //соединяет эл-ты по
 > Delete 
 
 ```js
-_.pull(myArr, 5)        //удаляет 5-ки в массиве. Исходник меняется 
-_.without(myArr, 5, 6)  //удаляет эл-ты, при этом не изменяя исходник
+_.pull(myArr, 5)             //удаляет 5-ки в массиве. Исходник меняется 
+_.without(myArr, 5, 6)      //удаляет эл-ты, при этом не изменяя исходник
+_.remove(arrLo, item => {   // удаляет по условию 
+    return item > 5
+  })
+
 ```
 
 > Iterating
@@ -73,6 +77,11 @@ function MultiByThree(obj){
 _.filter( objLo, {active:true} )
 _.filter( objLo, {active:true, id:1} )
 _.filter( objLo, ['active', false] )
+
+//_.reject()
+_.reject(objLo, item => {          // обратная ф-ии filter
+    return item.id > 2
+  })
 
 //_.find()
 _.find( objLo, ['active', true] ) //Возвращает 1-й попавшийся эл-т
