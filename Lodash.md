@@ -4,6 +4,7 @@
 *  Delete 
 *  Iterating
 *  Sorting, Grouping
+*  Number
 
 ### Install
 
@@ -118,4 +119,10 @@ _.groupBy(objLo, item => {
 })
 //false: (2) [{…}, {…}]
 //true: (2) [{…}, {…}]
+```
+
+### Number 
+
+```js
+_.add(2, 23) //сложение 2-х чисел
 ```
