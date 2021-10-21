@@ -7,7 +7,7 @@
 *  ***[Number](https://github.com/uniqcle/JavaScript/wiki/Lodash#number)***
 *  ***[String](https://github.com/uniqcle/JavaScript/wiki/Lodash#string)***
 *  ***[Object](https://github.com/uniqcle/JavaScript/wiki/Lodash#object)***
-*  Function
+*  ***[Function](https://github.com/uniqcle/JavaScript/wiki/Lodash#function)***
 *  Utils
 
 ### Install
@@ -188,26 +188,6 @@ _.cloneDeep()
   _.extend({ c: 3 }, new A, new B)
 ```
 ```js
-//.bindAll(this, [methods])
-  function User() {
-    this.name = "new user"
-    _.bindAll(this, ['sayHi'])    //! Связывает все методы с this
-  }
-
-  User.prototype = {
-    sayHi: function () {
-      console.log(this.name + ' says hello')
-    },
-    sayHiWithDelay: function (delay) {
-      setTimeout(this.sayHi, delay);           //window this
-      //setTimeout(this.sayHi.bind(this), delay) //binding
-    }
-  }
-
-  let user = new User();
-  user.sayHiWithDelay(2000);
-```
-```js
 //_.get() / _.set()
 
 const user = {
@@ -239,6 +219,26 @@ _.set(user, 'occupation.skillset[0]', 'jquery')
     },
     sayHiWithDelay: function (delay) {
       _.delay(this.sayHi, delay, 'Car');           //delay c параметром
+    }
+  }
+
+  let user = new User();
+  user.sayHiWithDelay(2000);
+```
+```js
+//.bindAll(this, [methods])
+  function User() {
+    this.name = "new user"
+    _.bindAll(this, ['sayHi'])    //! Связывает все методы с this
+  }
+
+  User.prototype = {
+    sayHi: function () {
+      console.log(this.name + ' says hello')
+    },
+    sayHiWithDelay: function (delay) {
+      setTimeout(this.sayHi, delay);           //window this
+      //setTimeout(this.sayHi.bind(this), delay) //binding
     }
   }
 
