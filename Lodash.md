@@ -3,7 +3,7 @@
 *  ***[Change](https://github.com/uniqcle/JavaScript/wiki/Lodash#change)*** ```_.chunk()```, ```_.fill()```, ```_.pullAt()```, ```_.join()```, ```_.range()```
 *  ***[Delete](https://github.com/uniqcle/JavaScript/wiki/Lodash#delete)*** ```_.compact```, ```_.drop()```, ```_.dropRigh()```, ```_.dropWhile()```, ```_.dropRightWhile()```, ```_.pull()```,```_.without()```, ```_.remove()```  
 *  ***[Iterating](https://github.com/uniqcle/JavaScript/wiki/Lodash#iterating)*** ```_.forEach()```, ```_.map()```, ```_.every()```, ```_.some()```, ```_.reduce()```
-*  ***[Sorting, Grouping](https://github.com/uniqcle/JavaScript/wiki/Lodash#sorting-grouping)***
+*  ***[Sorting, Grouping](https://github.com/uniqcle/JavaScript/wiki/Lodash#sorting-grouping)*** ```_.sortBy()```, ```_.groupBy()```, ```_.sortedUniq()```
 *  ***[Number](https://github.com/uniqcle/JavaScript/wiki/Lodash#number)***
 *  ***[String](https://github.com/uniqcle/JavaScript/wiki/Lodash#string)***
 *  ***[Object](https://github.com/uniqcle/JavaScript/wiki/Lodash#object)***
