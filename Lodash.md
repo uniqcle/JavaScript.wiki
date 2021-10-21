@@ -246,7 +246,7 @@ _.set(user, 'occupation.skillset[0]', 'jquery')
   user.sayHiWithDelay(2000);
 ```
 ```js
-// _.debounce() Возвращает функцию, которая запустит входную функцию только выдержав паузу после своего последнего запуска.
+// _.debounce() Возвращает ф-ю, кот. запустит входную ф-ю только выдержав паузу после своего последнего запуска.
 function validateEmail() {
     // Validate email here and show error message if not valid
 }
