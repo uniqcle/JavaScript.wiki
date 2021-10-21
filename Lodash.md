@@ -197,6 +197,11 @@ _.cloneDeep()
   user.sayHiWithDelay(2000);
 ```
 ```js
+//_.get() / _.set()
+ _.get(user, 'occupation.skillset[2]', ''); //object, what select, '' по-умолч. возврат empty
+_.set(user, 'occupation.skillset[0]', 'jquery')
+```
+```js
 //_.delay() Аналоги setTimeout только с параметром
   function User() {
     this.name = "new user"
