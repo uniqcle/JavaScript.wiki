@@ -198,7 +198,18 @@ _.cloneDeep()
 ```
 ```js
 //_.get() / _.set()
- _.get(user, 'occupation.skillset[2]', ''); //object, what select, '' по-умолч. возврат empty
+
+const user = {
+  name: 'uniqcle',
+  location: 'house',
+  occupation: {
+    title: 'developer',
+    experience: 'senior',
+    skillset: ['js', 'php',]
+  }
+}
+
+_.get(user, 'occupation.skillset[2]', ''); //object, what select, '' по-умолч. возврат empty
 _.set(user, 'occupation.skillset[0]', 'jquery')
 ```
 ```js
