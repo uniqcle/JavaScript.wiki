@@ -1,5 +1,5 @@
 *  Install 
-*  Search, Filter  ```_.findIndex()```,  
+*  [Search, Filter](https://github.com/uniqcle/JavaScript/wiki/Lodash#search-filter)  ```_.findIndex()```,  
 *  Change
 *  Delete 
 *  Iterating
