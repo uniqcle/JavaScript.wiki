@@ -152,6 +152,28 @@ _.words(strLo)    // подсчитывает кол-во слов и в мас�
 _.repeat("-", 10) // повторяет строку 10 раз
 ```
 
+### Object
+
+```js
+_.clone()     //клонирует объект, напр., чтоб не изменять по ссылке исходник
+_.cloneDeep()
+_.assign()   // Дополняет объект отсутствующими св-ми из др. объекта
+  function A() {
+    this.a = 1
+  }
+
+  function B(o) {
+    this.b = 2
+  }
+ _.assign({ c: 3 }, new A, new B)
+
+_.extend()   // Глубокое наследование
+  ...
+  A.prototype.aa = 11;
+  A.prototype.bb = 22;
+  _.extend({ c: 3 }, new A, new B)
+```
+
 ### Utils
 
 ```js
