@@ -225,3 +225,8 @@ _.isObject()
 _.isNull()
 _.isUndefined()
 ```
+```js
+_.template()
+let template = _.template('<div><%= name %>, <%= age %> </div>');
+console.log(template({ name: 'Kirill', age: 6 }));
+```
