@@ -171,7 +171,17 @@
 <details> 
 <summary> Lodash </summary>
 
-  - [Lodash](https://github.com/uniqcle/JavaScript/wiki/Lodash)
+  - [Install](https://github.com/uniqcle/JavaScript/wiki/Lodash#install) 
+  - [Search, Filter](https://github.com/uniqcle/JavaScript/wiki/Lodash#search-filter)
+  - [Change](https://github.com/uniqcle/JavaScript/wiki/Lodash#change)
+  - [Delete](https://github.com/uniqcle/JavaScript/wiki/Lodash#delete)  
+  - [Iterating](https://github.com/uniqcle/JavaScript/wiki/Lodash#iterating) 
+  - [Sorting, Grouping](https://github.com/uniqcle/JavaScript/wiki/Lodash#sorting-grouping) 
+  - [Number](https://github.com/uniqcle/JavaScript/wiki/Lodash#number) 
+  - [String](https://github.com/uniqcle/JavaScript/wiki/Lodash#string) 
+  - [Object](https://github.com/uniqcle/JavaScript/wiki/Lodash#object) 
+  - [Function](https://github.com/uniqcle/JavaScript/wiki/Lodash#function) 
+  - [Utils](https://github.com/uniqcle/JavaScript/wiki/Lodash#utils) 
 
 </details> 
 
