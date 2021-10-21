@@ -23,7 +23,8 @@ _.findIndex(myArrObj, item => {
         return item.id === 3  //Поиск индекса. 
     })
 _.findIndex(myArrObj, { id: 3 }) //более коротка запись
-
+```
+```js
 // _.filter()
 _.filter( objLo, MultiByThree )  // Возвращает по условию
 function MultiByThree(obj){
@@ -34,11 +35,13 @@ _.filter( objLo, {active:true} )
 _.filter( objLo, {active:true, id:1} )
 _.filter( objLo, ['active', false] )
 
+```js
 //_.reject()
 _.reject(objLo, item => {          // обратная ф-ии filter
     return item.id > 2
   })
-
+```
+```js
 //_.find()
 _.find( objLo, ['active', true] ) //Возвращает 1-й попавшийся эл-т
 ```
