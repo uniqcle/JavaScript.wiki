@@ -8,7 +8,7 @@
 *  ***[String](https://github.com/uniqcle/JavaScript/wiki/Lodash#string)***
 *  ***[Object](https://github.com/uniqcle/JavaScript/wiki/Lodash#object)***
 *  ***[Function](https://github.com/uniqcle/JavaScript/wiki/Lodash#function)***
-*  Utils
+*  ***[Utils](https://github.com/uniqcle/JavaScript/wiki/Lodash#utils)***
 
 ### Install
 
