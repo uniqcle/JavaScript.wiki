@@ -34,7 +34,7 @@ function MultiByThree(obj){
 _.filter( objLo, {active:true} )
 _.filter( objLo, {active:true, id:1} )
 _.filter( objLo, ['active', false] )
-
+```
 ```js
 //_.reject()
 _.reject(objLo, item => {          // обратная ф-ии filter
