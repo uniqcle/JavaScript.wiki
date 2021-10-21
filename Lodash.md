@@ -6,6 +6,7 @@
 *  Sorting, Grouping
 *  Number
 *  Object
+*  Function
 *  Utils
 
 ### Install
@@ -221,6 +222,9 @@ const user = {
 _.get(user, 'occupation.skillset[2]', ''); //object, what select, '' по-умолч. возврат empty
 _.set(user, 'occupation.skillset[0]', 'jquery')
 ```
+
+### Function
+
 ```js
 //_.delay() Аналоги setTimeout только с параметром
   function User() {
