@@ -157,7 +157,9 @@ _.repeat("-", 10) // повторяет строку 10 раз
 ```js
 _.clone()     //клонирует объект, напр., чтоб не изменять по ссылке исходник
 _.cloneDeep()
-_.assign()   // Дополняет объект отсутствующими св-ми из др. объекта
+```
+```js
+// _.assign()   // Дополняет объект отсутствующими св-ми из др. объекта
   function A() {
     this.a = 1
   }
@@ -166,12 +168,33 @@ _.assign()   // Дополняет объект отсутствующими с�
     this.b = 2
   }
  _.assign({ c: 3 }, new A, new B)
-
-_.extend()   // Глубокое наследование
+```
+```js
+// _.extend()   // Глубокое наследование
   ...
   A.prototype.aa = 11;
   A.prototype.bb = 22;
   _.extend({ c: 3 }, new A, new B)
+```
+```js
+//.bindAll(this, [methods])
+  function User() {
+    this.name = "new user"
+    _.bindAll(this, ['sayHi'])    //! Связывает все методы с this
+  }
+
+  User.prototype = {
+    sayHi: function () {
+      console.log(this.name + ' says hello')
+    },
+    sayHiWithDelay: function (delay) {
+      setTimeout(this.sayHi, delay);           //window this
+      //setTimeout(this.sayHi.bind(this), delay) //binding
+    }
+  }
+
+  let user = new User();
+  user.sayHiWithDelay(2000);
 ```
 
 ### Utils
