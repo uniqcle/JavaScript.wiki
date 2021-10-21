@@ -2,7 +2,7 @@
 *  ***[Search, Filter](https://github.com/uniqcle/JavaScript/wiki/Lodash#search-filter)***  ```_.findIndex()```, ```_.filter()```, ```_.reject()```, ```_.find()```
 *  ***[Change](https://github.com/uniqcle/JavaScript/wiki/Lodash#change)*** ```_.chunk()```, ```_.fill()```, ```_.pullAt()```, ```_.join()```, ```_.range()```
 *  ***[Delete](https://github.com/uniqcle/JavaScript/wiki/Lodash#delete)*** 
-*  Iterating
+*  ***[Iterating](https://github.com/uniqcle/JavaScript/wiki/Lodash#iterating)***
 *  Sorting, Grouping
 *  Number
 *  Object
