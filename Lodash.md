@@ -5,6 +5,8 @@
 *  Iterating
 *  Sorting, Grouping
 *  Number
+*  Object
+*  Utils
 
 ### Install
 
@@ -148,4 +150,14 @@ _.inRange(4, 10, 20)           // Находится ли 4 в дипазоне 
 ```js
 _.words(strLo)    // подсчитывает кол-во слов и в массив
 _.repeat("-", 10) // повторяет строку 10 раз
+```
+
+### Utils
+
+```js
+_.isString()
+_.isNumber()
+_.isObject()
+_.isNull()
+_.isUndefined()
 ```
