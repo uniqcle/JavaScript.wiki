@@ -4,7 +4,7 @@
 *  ***[Delete](https://github.com/uniqcle/JavaScript/wiki/Lodash#delete)*** 
 *  ***[Iterating](https://github.com/uniqcle/JavaScript/wiki/Lodash#iterating)***
 *  ***[Sorting, Grouping](https://github.com/uniqcle/JavaScript/wiki/Lodash#sorting-grouping)***
-*  Number
+*  ***[Number](https://github.com/uniqcle/JavaScript/wiki/Lodash#number)***
 *  Object
 *  Function
 *  Utils
