@@ -3,7 +3,7 @@
 *  ***[Change](https://github.com/uniqcle/JavaScript/wiki/Lodash#change)*** ```_.chunk()```, ```_.fill()```, ```_.pullAt()```, ```_.join()```, ```_.range()```
 *  ***[Delete](https://github.com/uniqcle/JavaScript/wiki/Lodash#delete)*** 
 *  ***[Iterating](https://github.com/uniqcle/JavaScript/wiki/Lodash#iterating)***
-*  Sorting, Grouping
+*  ***[Sorting, Grouping](https://github.com/uniqcle/JavaScript/wiki/Lodash#sorting-grouping)***
 *  Number
 *  Object
 *  Function
