@@ -7,7 +7,7 @@
 *  ***[Number](https://github.com/uniqcle/JavaScript/wiki/Lodash#number)*** ```_.add()```, ```_.multiply()```, ```_.subtract()```, ```_.divide()```, ```_.max/maxBy()```, ```_.min/minBy()```, ```_.mean/meanBy()```, ```_.sum/sumBy()```, ```_.random()```, ```_.inRange()```
 *  ***[String](https://github.com/uniqcle/JavaScript/wiki/Lodash#string)*** ```_.words()```, ```_.repeat()```
 *  ***[Object](https://github.com/uniqcle/JavaScript/wiki/Lodash#object)*** ```_.clone()```, ```_.cloneDeep()```, ```_.assign()```, ```_.get()/_.set()```
-*  ***[Function](https://github.com/uniqcle/JavaScript/wiki/Lodash#function)***
+*  ***[Function](https://github.com/uniqcle/JavaScript/wiki/Lodash#function)*** ```_.delay()```, ```_.bindAll()```
 *  ***[Utils](https://github.com/uniqcle/JavaScript/wiki/Lodash#utils)***
 
 ### Install
