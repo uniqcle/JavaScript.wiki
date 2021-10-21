@@ -124,6 +124,12 @@ _.groupBy(objLo, item => {
 //false: (2) [{…}, {…}]
 //true: (2) [{…}, {…}]
 ```
+```js
+//_.sortedUniq()
+var sortedArray = [1, 1, 2, 3, 3, 3, 5, 8, 8];
+var result = _.sortedUniq(sortedArray);
+// -> [1, 2, 3, 5, 8]
+```
 
 ### Number 
 
