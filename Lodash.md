@@ -7,7 +7,7 @@
 *  ***[Number](https://github.com/uniqcle/JavaScript/wiki/Lodash#number)*** ```_.add()```, ```_.multiply()```, ```_.subtract()```, ```_.divide()```, ```_.max/maxBy()```, ```_.min/minBy()```, ```_.mean/meanBy()```, ```_.sum/sumBy()```, ```_.random()```, ```_.inRange()```
 *  ***[String](https://github.com/uniqcle/JavaScript/wiki/Lodash#string)*** ```_.words()```, ```_.repeat()```
 *  ***[Object](https://github.com/uniqcle/JavaScript/wiki/Lodash#object)*** ```_.clone()```, ```_.cloneDeep()```, ```_.assign()```, ```_.get()/_.set()```
-*  ***[Function](https://github.com/uniqcle/JavaScript/wiki/Lodash#function)*** ```_.delay()```, ```_.bindAll()```
+*  ***[Function](https://github.com/uniqcle/JavaScript/wiki/Lodash#function)*** ```_.delay()```, ```_.bindAll()```, ```_.debounce()```, ```_.times```
 *  ***[Utils](https://github.com/uniqcle/JavaScript/wiki/Lodash#utils)*** ```_.isString()```, ```_.isNumber()```, ```_.isObject()```, ```_.isNull()```, ```_.isUndefined()```, ```_.template()```
 
 ### Install
@@ -244,6 +244,24 @@ _.set(user, 'occupation.skillset[0]', 'jquery')
 
   let user = new User();
   user.sayHiWithDelay(2000);
+```
+```js
+// _.debounce() Возвращает функцию, которая запустит входную функцию только выдержав паузу после своего последнего запуска.
+function validateEmail() {
+    // Validate email here and show error message if not valid
+}
+
+var emailInput = document.getElementById("email-field");
+emailInput.addEventListener("keyup", _.debounce(validateEmail, 500));
+```
+```js
+//_.times() Выполняет указанный callback n-раз, возвращая массив результатов
+function getRandomInteger() {
+    return Math.round(Math.random() * 100);
+}
+
+var result = _.times(5, getRandomNumber);
+// result => [64, 70, 29, 10, 23]
 ```
 
 ### Utils
