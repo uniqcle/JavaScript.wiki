@@ -5,6 +5,7 @@
 *  ***[Iterating](https://github.com/uniqcle/JavaScript/wiki/Lodash#iterating)***
 *  ***[Sorting, Grouping](https://github.com/uniqcle/JavaScript/wiki/Lodash#sorting-grouping)***
 *  ***[Number](https://github.com/uniqcle/JavaScript/wiki/Lodash#number)***
+*  ***[String](https://github.com/uniqcle/JavaScript/wiki/Lodash#string)***
 *  Object
 *  Function
 *  Utils
