@@ -196,6 +196,25 @@ _.cloneDeep()
   let user = new User();
   user.sayHiWithDelay(2000);
 ```
+```js
+//_.delay() Аналоги setTimeout только с параметром
+  function User() {
+    this.name = "new user"
+    _.bindAll(this, ['sayHi']) 
+  }
+
+  User.prototype = {
+    sayHi: function (str) {
+      console.log(this.name + ' says hello' + str)
+    },
+    sayHiWithDelay: function (delay) {
+      _.delay(this.sayHi, delay, 'Car');           //delay c параметром
+    }
+  }
+
+  let user = new User();
+  user.sayHiWithDelay(2000);
+```
 
 ### Utils
 
