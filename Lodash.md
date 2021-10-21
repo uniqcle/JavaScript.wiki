@@ -1,6 +1,6 @@
 *  ***[Install](https://github.com/uniqcle/JavaScript/wiki/Lodash#install)*** 
 *  ***[Search, Filter](https://github.com/uniqcle/JavaScript/wiki/Lodash#search-filter)***  ```_.findIndex()```, ```_.filter()```, ```_.reject()```, ```_.find()```
-*  ***[Change](https://github.com/uniqcle/JavaScript/wiki/Lodash#change)***
+*  ***[Change](https://github.com/uniqcle/JavaScript/wiki/Lodash#change)*** ```_.chunk()```, ```_.fill()```, ```_.pullAt()```, ```_.join()```, ```_.range()```
 *  Delete 
 *  Iterating
 *  Sorting, Grouping
