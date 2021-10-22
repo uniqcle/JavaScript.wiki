@@ -20,9 +20,12 @@ import { isArray } from 'lodash'
 ### Search, Filter
 
 ```js
-_.head(array)	                // Возвращаем 1 элемент массива
+_.head(array)	                 // Возвращаем 1 элемент массива
 _.last(array)                    // Получить последний элемент массива
 _.nth(array, n)                  // Получить n-й элемент, n может быть отрицательным
+_.keys()                         // Получение ключей. Аналог Object.keys(data)
+_.values()                       // Получение значений. Аналог Object.values(data)
+_.includes(array, elem)          // Наличие эл-та
 
 //_.findIndex()
 _.findIndex(myArrObj, item => {
@@ -62,11 +65,15 @@ _.join(myArr, '-')                            //соединяет эл-ты п�
 _.range(10)                                   // быстро создает массивы из 0-10 эл-в
 _.range(10, 25)                               // быстро создает массивы из 10-25 эл-в
 _.slice(array, [start], [end])	              // Массив обрезки не включает конец
+_.union(arrayA, arrayB)                       // Объединение массивов
+_.intersection(arrayA, arrayB)                // Пересечение массивов
 ```
 
 ### Delete 
 
 ```js
+_.tail(array)                                   // Удаляем первый элемент массива
+_.initial(array)                                // Удаляем последний элемент массива
  _.compact(myArray2);                          //массив, который не содержит (false, null, NaN, undefined, 0, '')
  _.drop(myArray, 3);                           //drop(arr, [size]) Удаляет c 1 по size элемент
  _.dropRight(myArray2, 2)                      //аналогично, только справа
