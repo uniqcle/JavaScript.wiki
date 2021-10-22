@@ -11,6 +11,9 @@
 *  ***[Utils](https://github.com/uniqcle/JavaScript/wiki/Lodash#utils)*** ```_.isString()```, ```_.isNumber()```, ```_.isObject()```, ```_.isNull()```, ```_.isUndefined()```, ```_.template()```
 
 ### Install
+```js
+npm install lodash
+```
 
 ```js
 import _ from 'lodash'
