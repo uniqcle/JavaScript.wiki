@@ -97,17 +97,6 @@
 
 </details> 
 
-## NodeJS
-
-<details> 
-<summary> Getting Started </summary> 
-
-  - [Intro](https://github.com/uniqcle/JavaScript/wiki/NodeJS-Intro)
-  - [NPM](https://github.com/uniqcle/JavaScript/wiki/NodeJS-NPM)
-  - [Apps](https://github.com/uniqcle/JavaScript/wiki/Apps)
-
-</details>
-
 ## jQuery
 
 <details> 
