@@ -20,9 +20,9 @@ import { isArray } from 'lodash'
 ### Search, Filter
 
 ```js
-head(array)	                // Возвращаем 1 элемент массива
-last(array)                    // Получить последний элемент массива
-nth(array, n)                  // Получить n-й элемент, n может быть отрицательным
+_.head(array)	                // Возвращаем 1 элемент массива
+_.last(array)                    // Получить последний элемент массива
+_.nth(array, n)                  // Получить n-й элемент, n может быть отрицательным
 
 //_.findIndex()
 _.findIndex(myArrObj, item => {
