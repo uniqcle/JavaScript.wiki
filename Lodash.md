@@ -20,6 +20,10 @@ import { isArray } from 'lodash'
 ### Search, Filter
 
 ```js
+head(array)	                // Возвращаем 1 элемент массива
+last(array)                    // Получить последний элемент массива
+nth(array, n)                  // Получить n-й элемент, n может быть отрицательным
+
 //_.findIndex()
 _.findIndex(myArrObj, item => {
         return item.id === 3  //Поиск индекса. 
@@ -57,6 +61,7 @@ _.pullAt(myArr, 5)                            //удаляет по индекс
 _.join(myArr, '-')                            //соединяет эл-ты по символу
 _.range(10)                                   // быстро создает массивы из 0-10 эл-в
 _.range(10, 25)                               // быстро создает массивы из 10-25 эл-в
+_.slice(array, [start], [end])	              // Массив обрезки не включает конец
 ```
 
 ### Delete 
