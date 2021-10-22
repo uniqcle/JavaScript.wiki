@@ -29,7 +29,8 @@ _.nth(array, n)                  // Получить n-й элемент, n мо
 _.keys()                         // Получение ключей. Аналог Object.keys(data)
 _.values()                       // Получение значений. Аналог Object.values(data)
 _.includes(array, elem)          // Наличие эл-та
-
+```
+```js
 //_.findIndex()
 _.findIndex(myArrObj, item => {
         return item.id === 3  //Поиск индекса. 
@@ -101,17 +102,22 @@ _.remove(arrLo, item => {                     // удаляет по услов�
 _.forEach( objLo, item => {      // .each() Пробегается по всем элементам коллекции, 
 ...                             // запуская функцию обратного вызова для каждого элемента
 })
-
+```
+```js
 //_.map()
+ _.map(objLo, obj => obj.name)    //short
+ _.map(objLo, 'name')
+
 _.map( objLo, item => {        // Создает массив элементов, 
-    return item.name + ' 3' // прогоняя каждый элемент коллекции через функцию обратного вызова
+    return item.name + ' 3'    // прогоняя каждый элемент коллекции через функцию обратного вызова
 })
 
 let resObjLo =  _.map( objLo, MultiByThree )
 function MultiByThree(obj){
     return obj.id * 3
 }
-
+```
+```js
 //_.every()
 _.every(objLo, item => {          //проверяет удовлетво-т ли все эл-ты массива условию
     return item.id > 2
@@ -121,7 +127,8 @@ _.every(objLo, item => {          //проверяет удовлетво-т л�
  _.some(objLo, item => {         //есть хотя бы 1 эл-т, удовлетворяющ. условию
     return item.id > 2
 })
-
+```
+```js
 //_.reduce()
 _.reduce(objLo, (memo, item) => {  //работает как аккумулятор, накапливая результат
     return memo + item.id
