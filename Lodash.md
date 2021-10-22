@@ -6,7 +6,7 @@
 *  ***[Sorting, Grouping](https://github.com/uniqcle/JavaScript/wiki/Lodash#sorting-grouping)*** ```_.sortBy()```, ```_.groupBy()```, ```_.sortedUniq()```
 *  ***[Number](https://github.com/uniqcle/JavaScript/wiki/Lodash#number)*** ```_.add()```, ```_.multiply()```, ```_.subtract()```, ```_.divide()```, ```_.max/maxBy()```, ```_.min/minBy()```, ```_.mean/meanBy()```, ```_.sum/sumBy()```, ```_.random()```, ```_.inRange()```
 *  ***[String](https://github.com/uniqcle/JavaScript/wiki/Lodash#string)*** ```_.words()```, ```_.repeat()```
-*  ***[Object](https://github.com/uniqcle/JavaScript/wiki/Lodash#object)*** ```_.clone()```, ```_.cloneDeep()```, ```_.assign()```, ```_.get()/_.set()```
+*  ***[Object](https://github.com/uniqcle/JavaScript/wiki/Lodash#object)*** ```_.clone()```, ```_.cloneDeep()```, ```_.omit()```, ```_.assign()```, ```_.get()/_.set()```
 *  ***[Function](https://github.com/uniqcle/JavaScript/wiki/Lodash#function)*** ```_.delay()```, ```_.bindAll()```, ```_.debounce()```, ```_.times```
 *  ***[Utils](https://github.com/uniqcle/JavaScript/wiki/Lodash#utils)*** ```_.isString()```, ```_.isNumber()```, ```_.isObject()```, ```_.isNull()```, ```_.isUndefined()```, ```_.template()```
 
