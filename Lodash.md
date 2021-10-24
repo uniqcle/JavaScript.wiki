@@ -13,6 +13,7 @@
 ### Install
 ```js
 npm install lodash
+npm i lodash@4.17.10
 ```
 
 ```js
