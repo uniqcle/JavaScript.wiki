@@ -1,5 +1,5 @@
 *  ***[Install](https://github.com/uniqcle/JavaScript/wiki/Lodash#install)*** 
-*  ***[Search, Filter](https://github.com/uniqcle/JavaScript/wiki/Lodash#search-filter)***  ```_.findIndex()```, ```_.filter()```, ```_.reject()```, ```_.find()```
+*  ***[Search, Filter](https://github.com/uniqcle/JavaScript/wiki/Lodash#search-filter)***  ```_.findIndex()```, ```_.filter()```, ```_.reject()```, ```_.find()```, ```_.take()```
 *  ***[Change](https://github.com/uniqcle/JavaScript/wiki/Lodash#change)*** ```_.chunk()```, ```_.fill()```, ```_.pullAt()```, ```_.join()```, ```_.range()```
 *  ***[Delete](https://github.com/uniqcle/JavaScript/wiki/Lodash#delete)*** ```_.compact```, ```_.drop()```, ```_.dropRigh()```, ```_.dropWhile()```, ```_.dropRightWhile()```, ```_.pull()```,```_.without()```, ```_.remove()```  
 *  ***[Iterating](https://github.com/uniqcle/JavaScript/wiki/Lodash#iterating)*** ```_.forEach()```, ```_.map()```, ```_.every()```, ```_.some()```, ```_.reduce()```
@@ -58,6 +58,9 @@ _.reject(objLo, item => {          // обратная ф-ии filter
 ```js
 //_.find()
 _.find( objLo, ['active', true] ) //Возвращает 1-й попавшийся эл-т
+```
+```js
+// _.take(array, [n=1]) Creates a slice of array with n elements taken from the beginning.
 ```
 
 ### Change
