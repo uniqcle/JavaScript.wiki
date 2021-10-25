@@ -20,6 +20,15 @@ npm i lodash@4.17.10
 import _ from 'lodash'
 import { isArray } from 'lodash'
 ```
+```js
+//chaining
+import _ from 'lodash'
+
+export function paginate(items, pageNumber, pageSize) {
+    const startIndex = (pageNumber - 1) * pageSize;
+    return _(items).slice(startIndex).take(pageSize).value()
+}
+```
 
 ### Search, Filter
 
