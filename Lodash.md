@@ -163,6 +163,13 @@ _.groupBy(objLo, item => {
 })
 //false: (2) [{…}, {…}]
 //true: (2) [{…}, {…}]
+
+//orderBy
+// Sort by `user` in ascending order and by `age` in descending order.
+_.orderBy(users, ['user', 'age'], ['asc', 'desc']);
+
+state={sortColumn: { column: 'title', order: 'asc' }}
+_.orderBy(filtered, [sortColumn.column], [sortColumn.order])
 ```
 ```js
 //_.sortedUniq()
