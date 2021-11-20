@@ -97,7 +97,8 @@
 
 </details> 
 
-## jQuery
+<details> 
+<summary> jQuery </summary> 
 
 <details> 
 <summary> Intro </summary> 
@@ -152,6 +153,8 @@
 
   - [$.ajax()](https://github.com/uniqcle/JavaScript/wiki/$.ajax())
   - [Shortcut Methods](https://github.com/uniqcle/JavaScript/wiki/Shortcut-AJAX-Methods)
+
+</details>
 
 </details>
 
