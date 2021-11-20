@@ -100,6 +100,7 @@
 <details> 
 <summary> jQuery </summary> 
 
+<details> 
 <summary> Intro </summary> 
 
   - [Resource jQuery](https://github.com/uniqcle/JavaScript/wiki/Resource-jQuery)
