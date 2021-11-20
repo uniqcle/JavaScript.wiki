@@ -100,6 +100,8 @@
 <details> 
 <summary> jQuery </summary> 
 
+``
+
 <details> 
 <summary> Intro </summary> 
 
@@ -155,6 +157,8 @@
   - [Shortcut Methods](https://github.com/uniqcle/JavaScript/wiki/Shortcut-AJAX-Methods)
 
 </details>
+
+``
 
 </details>
 
