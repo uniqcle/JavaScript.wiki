@@ -1,4 +1,10 @@
 ```js
+npm install npm -g  //Установка, обновление npm
+npm search hook.io  // Поиск пакета
+npm view hook.io    // Просмотр информации о пакете
+npm install http-server //Установка пакета
+```
+```js
 //To create a project, using npx, run:
 npx create-app-template my-project
 
