@@ -97,10 +97,15 @@
 
 </details> 
 
+## Libs
+
+[NPM](https://github.com/uniqcle/JavaScript/wiki/NPM)
+
 <details> 
 <summary> jQuery </summary> 
 
-``
+
+***
 
 <details> 
 <summary> Intro </summary> 
@@ -158,13 +163,11 @@
 
 </details>
 
-``
+ 
+***
+
 
 </details>
-
-## Libs
-
-[NPM](https://github.com/uniqcle/JavaScript/wiki/NPM)
 
 <details> 
 <summary> Lodash </summary>
