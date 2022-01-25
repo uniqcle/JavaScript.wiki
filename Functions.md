@@ -253,6 +253,46 @@ piped(input)
 
 > Currying 
 
+> Higher-order functions
+
+```js
+function sayHello() {
+    return "Hello, world"
+}
+
+function greet(fnMsg) {
+    console.log(fnMsg())
+}
+
+greet(sayHello)
+```
+
+> Function Composition
+
+```js
+import { compose, pipe } from 'lodash/fp'
+
+let input = " Javascript "
+let output = "<div>" + input.trim() + "</div>";
+
+
+const trim = str => str.trim();
+const wrapInDiv = str => `<div>${str}</div>`
+const toLowerCase = str => str.toLowerCase();
+
+//function composition
+const result = wrapInDiv(toLowerCase(trim(input)))
+
+//Composing and Piping
+const transform = compose(wrapInDiv, toLowerCase, trim)
+transform(input)
+
+const piped = pipe(trim, toLowerCase, wrapInDiv);
+piped(input)
+```
+
+> Currying 
+
 ```js
 function add(a) {
     return function (b) {
@@ -286,8 +326,6 @@ const wrap = type => str => `<${type}>${str}</${type}>`
 
 const piped = pipe(trim, toLowerCase, wrap("div"));
 console.log(piped(input))
-```
-st(10000, undefined , 5) 
 ```
 
 ## Array/Object Destructuring ```...spread```, ```...rest```
