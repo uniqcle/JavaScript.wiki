@@ -240,19 +240,6 @@ console.log( sum(2,2) );
 
 ## Currying 
 
-```js
-const result = wrapInDiv(toLowerCase(trim(input)))
-
-//Composing and Piping
-const transform = compose(wrapInDiv, toLowerCase, trim)
-transform(input)
-
-const piped = pipe(trim, toLowerCase, wrapInDiv);
-piped(input)
-```
-
-> Currying 
-
 > Higher-order functions
 
 ```js
@@ -274,7 +261,6 @@ import { compose, pipe } from 'lodash/fp'
 
 let input = " Javascript "
 let output = "<div>" + input.trim() + "</div>";
-
 
 const trim = str => str.trim();
 const wrapInDiv = str => `<div>${str}</div>`
