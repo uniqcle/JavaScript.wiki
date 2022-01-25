@@ -240,6 +240,7 @@ console.log( sum(2,2) );
 
 ## Currying 
 
+```js
 const result = wrapInDiv(toLowerCase(trim(input)))
 
 //Composing and Piping
