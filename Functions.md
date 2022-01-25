@@ -3,7 +3,7 @@
 - [Arrow Function](https://github.com/uniqcle/JavaScript/wiki/Functions#arrow-function) ```()=>{}```
 - [Closures](https://github.com/uniqcle/JavaScript/wiki/Functions#closures)
 - [Arguments](https://github.com/uniqcle/JavaScript/wiki/Functions#arguments)
-- [Default Parameters](https://github.com/uniqcle/JavaScript/wiki/Functions#default-parameters)
+- [Currying ](https://github.com/uniqcle/JavaScript/wiki/Functions#default-parameters)
 - [Getters/Setters Methods](https://github.com/uniqcle/JavaScript/wiki/Functions#getterssetters-methods)
 - [Try/Catch](https://github.com/uniqcle/JavaScript/wiki/Functions#trycatch) ```throw new Error() try{...} catch(e){...}```
 - [Array/Object Destructuring](https://github.com/uniqcle/JavaScript/wiki/Functions#arrayobject-destructuring-spread-rest) ```Spread```, ```Rest```
@@ -238,18 +238,55 @@ function sum(a, b){
 console.log( sum(2,2) ); 
 ```
 
-## Default Parameters
+## Currying 
+
+const result = wrapInDiv(toLowerCase(trim(input)))
+
+//Composing and Piping
+const transform = compose(wrapInDiv, toLowerCase, trim)
+transform(input)
+
+const piped = pipe(trim, toLowerCase, wrapInDiv);
+piped(input)
+```
+
+> Currying 
 
 ```js
-function interest(principal, rate = 3.5, year){
-
-    // rate = rate || 3.5; 
-    // year = year || 5; 
-
-    return principal * rate / 100 * year; 
+function add(a) {
+    return function (b) {
+        return a + b
+    }
 }
 
-interest(10000, undefined , 5) 
+const add1 = add(1);
+add1(2)
+
+add(1)(3)
+
+const add2 = a => b => a + b
+
+add2(2)(3)
+```
+
+```js
+import { compose, pipe } from 'lodash/fp'
+
+let input = " Javascript "
+let output = "<div>" + input.trim() + "</div>";
+
+const trim = str => str.trim();
+// const wrapInDiv = str => `<div>${str}</div>`
+const toLowerCase = str => str.toLowerCase();
+
+//currying
+//const wrap = (type, str) => `<${type}>${str}</${type}>`
+const wrap = type => str => `<${type}>${str}</${type}>`
+
+const piped = pipe(trim, toLowerCase, wrap("div"));
+console.log(piped(input))
+```
+st(10000, undefined , 5) 
 ```
 
 ## Array/Object Destructuring ```...spread```, ```...rest```
