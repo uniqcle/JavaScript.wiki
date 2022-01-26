@@ -77,13 +77,16 @@ export default function reducer(state = [], action) {
 > switch/case
 
 ```js
+//import { BUG_ADDED, BUG_REMOVED } from './actionTypes'
+import * as actions from './actionTypes'
+
 let lastId = 0;
 // [] array of bugs
 
 function reducer(state = [], action) {
 
     switch (action.type) {
-        case "bugAdded":
+        case actions.BUG_ADDED:
             return [
                 ...state,
                 {
@@ -93,7 +96,7 @@ function reducer(state = [], action) {
                 }
             ]
 
-        case "bugRemoved":
+        case actions.BUG_REMOVED:
             return state.filter(bug => bug.id !== action.payload.id)
 
         default:
@@ -103,6 +106,14 @@ function reducer(state = [], action) {
 
 export default reducer; 
 ```
+
+> action types
+
+```js
+export const BUG_ADDED = "bugAdded"
+export const BUG_REMOVED = "bugRemoved"
+```
+
 ### Creating the Store
 ```js
 import { createStore } from 'redux'
@@ -116,16 +127,23 @@ export default store;
 
 ```js
 import store from './store'
+import * as actions from './actionTypes'
+
+const unsubscribe = store.subscribe(() => {
+    console.log("Store changed! ", store.getState())
+});
 
 store.dispatch({
-    type: "bugAdded",
+    type: actions.BUG_ADDED,
     payload: {
         description: "Bug1"
     }
 })
 
+unsubscribe();
+
 store.dispatch({
-    type: "bugRemoved",
+    type: actions.BUG_REMOVED,
     payload: {
         id: 1
     }
