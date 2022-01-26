@@ -14,8 +14,10 @@ function reducer(store){
 }
 ```
 ```npm i redux@4.0```
+
+> Designing the store
+
 ```js
-//Designing the store
 [
     {
         id: 1, 
@@ -25,8 +27,11 @@ function reducer(store){
     {...},
     {...},
 ]
+```
 
-//Defining the Actions
+> Defining the Actions
+
+```js
 {
   type: "bugAdded", 
   payload: {
@@ -41,5 +46,6 @@ function reducer(store){
   }
 }
 ```
+> Creating a Reducer
 
  
