@@ -27,6 +27,19 @@ function reducer(store){
 ]
 
 //Defining the Actions
+{
+  type: "bugAdded", 
+  payload: {
+    description: "..."
+  }
+}
+
+{
+  type: "bugRemoved", 
+  payload: {
+    id: 1
+  }
+}
 ```
 
  
