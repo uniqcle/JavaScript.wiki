@@ -1,3 +1,5 @@
+### Redux Architecture
+
 ```js
 //store
 {
