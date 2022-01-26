@@ -99,3 +99,12 @@ export default function reducer(state = [], action) {
     }
 }
 ```
+### Creating the Store
+```js
+import { createStore } from 'redux'
+import reducer from './reducer'
+
+const store = createStore(reducer);
+
+export default store; 
+```
