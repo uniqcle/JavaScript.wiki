@@ -98,6 +98,14 @@
 
 </details> 
 
+<details> 
+
+<summary> Redux </summary> 
+
+  - [Redux-Fundamental](https://github.com/uniqcle/JavaScript/wiki/Redux-Fundamental)
+
+</details> 
+
 ## Libs
 
 [NPM](https://github.com/uniqcle/JavaScript/wiki/NPM)
