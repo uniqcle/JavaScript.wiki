@@ -102,11 +102,8 @@
 
 [NPM](https://github.com/uniqcle/JavaScript/wiki/NPM)
 
-<details> 
-<summary> jQuery </summary> 
+## jQuery 
 
-
-***
 
 <details> 
 <summary> Intro </summary> 
@@ -165,11 +162,6 @@
 </details>
 
  
-***
-
-
-</details>
-
 <details> 
 <summary> Lodash </summary>
 
