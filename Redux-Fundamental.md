@@ -72,7 +72,7 @@ function reducer(state = [], action) {
 }
 ```
 
-### switch/case
+> switch/case
 
 ```js
 let lastId = 0;
