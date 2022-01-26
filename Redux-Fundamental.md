@@ -1,8 +1,8 @@
 ```js
 //store
 {
-  categories: [], 
-  products: [], 
+  categories: [], //slice
+  products: [],   //slice
   cart: {}, 
   user: {}
 }
