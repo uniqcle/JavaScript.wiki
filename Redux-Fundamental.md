@@ -78,7 +78,7 @@ export default function reducer(state = [], action) {
 let lastId = 0;
 // [] array of bugs
 
-export default function reducer(state = [], action) {
+function reducer(state = [], action) {
 
     switch (action.type) {
         case "bugAdded":
@@ -98,6 +98,8 @@ export default function reducer(state = [], action) {
             return state;
     }
 }
+
+export default reducer; 
 ```
 ### Creating the Store
 ```js
