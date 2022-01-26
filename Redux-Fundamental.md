@@ -179,3 +179,44 @@ store.dispatch({
 
 console.log(store.getState())
 ```
+### Action Creators
+
+```js
+import * as actions from './actionTypes'
+
+export function bugAdded(description) {
+    return {
+        type: actions.BUG_ADDED,
+        payload: {
+            description
+        }
+    }
+}
+
+export function bugRemoved(id) {
+    return {
+        type: actions.BUG_REMOVED,
+        payload: {
+            id
+        }
+    }
+}
+```
+> Calling
+
+```js
+import store from './store'
+import { bugAdded, bugRemoved } from './actions';
+
+const unsubscribe = store.subscribe(() => {
+    console.log("Store changed! ", store.getState())
+});
+
+store.dispatch(bugAdded("Bug 1"))
+
+unsubscribe();
+
+store.dispatch(bugRemoved(1))
+
+console.log(store.getState())
+```
