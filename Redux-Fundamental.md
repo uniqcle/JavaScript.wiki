@@ -29,7 +29,7 @@ function reducer(store){
 ]
 ```
 
-> Defining the Actions
+### Defining the Actions
 
 ```js
 {
@@ -46,10 +46,11 @@ function reducer(store){
   }
 }
 ```
-> Creating a Reducer
+### Creating a Reducer
+
+> if/else
 
 ```js
-//if/else
 let lastId = 0;
 // [] array of bugs
 
@@ -70,8 +71,10 @@ function reducer(state = [], action) {
     return state;
 }
 ```
+
+### switch/case
+
 ```js
-//switch/case
 let lastId = 0;
 // [] array of bugs
 
