@@ -15,7 +15,7 @@ function reducer(store){
 ```
 ```npm i redux@4.0```
 
-> Designing the store
+### Designing the store
 
 ```js
 [
