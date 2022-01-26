@@ -54,7 +54,7 @@ function reducer(store){
 let lastId = 0;
 // [] array of bugs
 
-function reducer(state = [], action) {
+export function reducer(state = [], action) {
     if (action.type === 'bugAdded') {
         return [
             ...state,
@@ -78,7 +78,7 @@ function reducer(state = [], action) {
 let lastId = 0;
 // [] array of bugs
 
-function reducer(state = [], action) {
+export function reducer(state = [], action) {
 
     switch (action.type) {
         case "bugAdded":
