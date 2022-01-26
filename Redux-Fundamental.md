@@ -13,8 +13,20 @@ function reducer(store){
   const updated = {...store}
 }
 ```
+```npm i redux@4.0```
+```js
+//Designing the store
+[
+    {
+        id: 1, 
+        description: "...", 
+        resolved: false
+    }, 
+    {...},
+    {...},
+]
 
-
-![redux](https://drive.google.com/file/d/1IXfDIajyxTQFN4q2lYPO4xkCnYieTjhb/view?usp=sharing)
+//Defining the Actions
+```
 
  
