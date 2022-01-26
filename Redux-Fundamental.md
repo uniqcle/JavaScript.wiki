@@ -13,5 +13,6 @@ function reducer(store){
   const updated = {...store}
 }
 ```
+<img src="https://drive.google.com/file/d/1IXfDIajyxTQFN4q2lYPO4xkCnYieTjhb/view?usp=sharing" width="350" alt="accessibility text">
 
-[eee](https://drive.google.com/file/d/1IXfDIajyxTQFN4q2lYPO4xkCnYieTjhb/view?usp=sharing)
+[eee]()
