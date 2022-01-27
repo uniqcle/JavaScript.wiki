@@ -20,35 +20,6 @@ export default function () {
 
 ### Creating actions
 
-> redux toolkit заменяет стандартный actions redux
-
-```
-import { createAction } from '@reduxjs/toolkit'
-
-const bugUpdated = createAction("bugUpdated")
-console.log(bugUpdated({ id: 1 }))
-
-//Action types
-const BUG_ADDED = "bugAdded"
-const BUG_REMOVED = "bugRemoved"
-const BUG_RESOLVED = "bugResolved"
-
-//Action creators
-export const bugAdded = description => ({
-    type: BUG_ADDED,
-    payload: {
-        description
-    }
-})
-...
-/*
-{type: 'bugUpdated', payload: {…}}
-payload: {id: 1}
-type: "bugUpdated"
-[[Prototype]]: Object
-*/ 
-```
-
 > ```bugs.js```
 
 ```js
