@@ -61,7 +61,41 @@ function reducer(state = [], action) {
 
 export default reducer; 
 ```
+
+<details>
+<summary> redux toolkit заменяет стандартный actions redux </summary>
+
+```js
+import { createAction } from '@reduxjs/toolkit'
+
+const bugUpdated = createAction("bugUpdated")
+console.log(bugUpdated({ id: 1 }))
+
+//Action types
+const BUG_ADDED = "bugAdded"
+const BUG_REMOVED = "bugRemoved"
+const BUG_RESOLVED = "bugResolved"
+
+//Action creators
+export const bugAdded = description => ({
+    type: BUG_ADDED,
+    payload: {
+        description
+    }
+})
+...
+/*
+{type: 'bugUpdated', payload: {…}}
+payload: {id: 1}
+type: "bugUpdated"
+[[Prototype]]: Object
+*/ 
+```
+
+</details>
+
 > ```index.js```
+
 ```js
 import configureStore from './store/configureStore'
 import * as actions from './store/bugs'
