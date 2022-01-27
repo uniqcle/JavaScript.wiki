@@ -109,10 +109,6 @@
 
 </details> 
 
-## Libs
-
-[NPM](https://github.com/uniqcle/JavaScript/wiki/NPM)
-
 ## jQuery 
 
 
