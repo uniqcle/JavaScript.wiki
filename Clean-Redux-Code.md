@@ -18,3 +18,4 @@
        bugs.js
        project.js
 ```
+### Ducks Pattern
