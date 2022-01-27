@@ -16,7 +16,7 @@ export default function () {
 }
 ```
 
-> redux toolkit заменяет actions
+> redux toolkit заменяет стандартный actions redux
 
 ```js
 import { createAction } from '@reduxjs/toolkit'
@@ -37,4 +37,10 @@ export const bugAdded = description => ({
     }
 })
 ...
+/*
+{type: 'bugUpdated', payload: {…}}
+payload: {id: 1}
+type: "bugUpdated"
+[[Prototype]]: Object
+*/ 
 ```
