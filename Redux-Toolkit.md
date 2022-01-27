@@ -22,7 +22,7 @@ export default function () {
 > ```bugs.js```
 
 ```js
-import { createAction } from '@reduxjs/toolkit'
+import { createAction, createReducer } from '@reduxjs/toolkit'
 
 //Action creators
 export const bugAdded = createAction("bugAdded")
