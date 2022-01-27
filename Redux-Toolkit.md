@@ -14,7 +14,6 @@ export default function () {
     return configureStore({
         reducer
     });
-
 }
 ```
 
