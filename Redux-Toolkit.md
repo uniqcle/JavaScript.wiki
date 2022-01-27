@@ -22,7 +22,7 @@ export default function () {
 
 > redux toolkit заменяет стандартный actions redux
 
-```js
+```
 import { createAction } from '@reduxjs/toolkit'
 
 const bugUpdated = createAction("bugUpdated")
