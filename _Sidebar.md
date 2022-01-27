@@ -104,6 +104,7 @@
 
   - [Redux-Fundamental](https://github.com/uniqcle/JavaScript/wiki/Redux-Fundamental)
   - [Debugging Redux Applications](https://github.com/uniqcle/JavaScript/wiki/Debugging-Redux-Applications)
+  - [Clean Redux Code](https://github.com/uniqcle/JavaScript/wiki/Clean-Redux-Code)
 
 </details> 
 
