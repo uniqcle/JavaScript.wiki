@@ -108,3 +108,6 @@ store.dispatch(actions.bugResolved({ id: 1 }))
 
 console.log(store.getState())
 ```
+
+### Creating Reducers
+
