@@ -34,7 +34,7 @@ export const bugRemoved = createAction("bugRemoved")
 ```
 
 <details>
-<summary> redux toolkit заменяет стандартный actions redux </summary>
+<summary> createAction change redux action </summary>
 
 ```js
 import { createAction } from '@reduxjs/toolkit'
@@ -65,42 +65,13 @@ type: "bugUpdated"
 
 </details>
 
-> ```index.js```
-
-```js
-import configureStore from './store/configureStore'
-import * as actions from './store/bugs'
-
-const store = configureStore();
-
-store.subscribe(() => {
-    console.log('subscribe...')
-})
-
-store.dispatch(actions.bugAdded({ description: "bugging 1" }))
-store.dispatch(actions.bugAdded({ description: "bugging 2" }))
-store.dispatch(actions.bugAdded({ description: "bugging 3" }))
-store.dispatch(actions.bugResolved({ id: 1 }))
-
-console.log(store.getState())
-```
-
 ### Creating Reducers
 
 ```js
-import { createAction, createReducer } from '@reduxjs/toolkit'
-
-const bugUpdated = createAction("bugUpdated")
-console.log(bugUpdated({ id: 1 }))
-
-//Action creators
-export const bugAdded = createAction("bugAdded")
-export const bugResolved = createAction("bugResolved")
-export const bugRemoved = createAction("bugRemoved")
+...
 
 //Reducer
 let lastId = 0;
-
 
 export default createReducer([], {
     //key: value
@@ -122,9 +93,12 @@ export default createReducer([], {
         return bugs.filter(bug => bug.id !== action.payload.id)
     }
 })
+```
 
+<details>
+<summary>reducer switch/case </summary>
 
-/*
+```js
 function reducer(state = [], action) {
 
     switch (action.type) {
@@ -151,6 +125,28 @@ function reducer(state = [], action) {
     }
 }
 
-export default reducer; 
-*/ 
+export default reducer;
 ```
+
+</details>
+
+> ```index.js```
+
+```js
+import configureStore from './store/configureStore'
+import * as actions from './store/bugs'
+
+const store = configureStore();
+
+store.subscribe(() => {
+    console.log('subscribe...')
+})
+
+store.dispatch(actions.bugAdded({ description: "bugging 1" }))
+store.dispatch(actions.bugAdded({ description: "bugging 2" }))
+store.dispatch(actions.bugAdded({ description: "bugging 3" }))
+store.dispatch(actions.bugResolved({ id: 1 }))
+
+console.log(store.getState())
+```
+
