@@ -135,7 +135,7 @@ export default reducer;
 > ```bugs.js```
 
 ```js
-import { createAction, createReducer, createSlice } from '@reduxjs/toolkit'
+import { createSlice } from '@reduxjs/toolkit'
 
 let lastId = 0;
 
