@@ -9,6 +9,8 @@
            reducer.js
        auth/
        bugs/
+```
+```
 //ducks pattern 
  src/
     store/
