@@ -130,6 +130,10 @@ export default reducer;
 
 </details>
 
+### Creating Slices
+
+### Calling store
+
 > ```index.js```
 
 ```js
