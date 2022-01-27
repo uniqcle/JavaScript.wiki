@@ -54,9 +54,6 @@ type: "bugUpdated"
 ```js
 import { createAction } from '@reduxjs/toolkit'
 
-const bugUpdated = createAction("bugUpdated")
-console.log(bugUpdated({ id: 1 }))
-
 //Action creators
 export const bugAdded = createAction("bugAdded")
 export const bugResolved = createAction("bugResolved")
