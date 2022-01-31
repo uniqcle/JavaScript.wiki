@@ -1,3 +1,7 @@
+* [Structuring a Redux Store]()
+* [Combining Reducers]()
+* [Selectors]()
+
 ### Structuring a Redux Store
 
 ```js
@@ -161,3 +165,4 @@ const unresolvedProjects = getInHandProjects(store.getState())
 console.log(unresolvedProjects)
 ```
 
+### Selectors
