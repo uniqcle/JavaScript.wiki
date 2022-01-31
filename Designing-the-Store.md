@@ -166,3 +166,21 @@ console.log(unresolvedProjects)
 ```
 
 ### Selectors
+
+> ```bugs.js```
+
+```js
+...
+export const getUnresolvedBugs = state =>
+    state.entities.bugs.filter(bug => !bug.resolved)
+```
+
+> ```index.js```
+
+```js
+...
+const unresolvedBugs = store.getState().entities.bugs.filter(bug => !bug.resolved)
+...
+//new
+const unresolvedBugs = getUnresolvedBugs(store.getState())
+```
