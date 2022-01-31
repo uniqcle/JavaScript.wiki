@@ -1,5 +1,5 @@
 * [Structuring a Redux Store](https://github.com/uniqcle/JavaScript/wiki/Designing-the-Store#structuring-a-redux-store)
-* [Combining Reducers]()
+* [Combining Reducers](https://github.com/uniqcle/JavaScript/wiki/Designing-the-Store#combining-reducers)
 * [Selectors]()
 
 ### Structuring a Redux Store
