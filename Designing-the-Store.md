@@ -43,3 +43,104 @@ state[idx]
 
 }
 ```
+
+### Combining Reducers
+
+> ```configureStore.js```
+
+```js
+import { configureStore } from '@reduxjs/toolkit'
+import reducer from './reducer'
+
+export default function () {
+    return configureStore({
+        reducer
+    });
+
+}
+```
+
+> ```reducer.js```
+
+```js
+import { combineReducers } from 'redux'
+import entitiesRducer from './entities'
+
+export default combineReducers({
+    entities: entitiesRducer
+})
+```
+
+> ```entities.js```
+
+```js
+import { combineReducers } from 'redux'
+import bugsReducer from './bugs'
+import projectsReducer from '../store_projects/projects'
+
+export default combineReducers({
+    bugs: bugsReducer,
+    projects: projectsReducer
+})
+```
+
+> ```projects.js```
+
+```js
+import { createSlice } from '@reduxjs/toolkit'
+
+const slice = createSlice({
+    name: 'projects',
+    initialState: [],
+    reducers: {
+        projectAdded: (projects, action) => {
+            projects.push({
+                id: action.payload.id,
+                name: action.payload.name,
+                inHand: false
+            })
+        },
+
+        projectRemoved: (projects, action) => {
+            //projects.filter((pro) => pro.id == action.payload.id)
+            const index = projects.findIndex(p => p.id === action.payload.id);
+            if (index !== -1) {
+                projects.splice(index, 1);
+            }
+        },
+
+        projectInHand: (projects, action) => {
+            const index = projects.findIndex(p => p.id === action.payload.id)
+            projects[index].inHand = true;
+        }
+    }
+})
+
+export const { projectAdded, projectInHand, projectRemoved } = slice.actions;
+export default slice.reducer; 
+```
+
+> ```index.js```
+
+```js
+import configureStore from './store/configureStore'
+import * as actions from './store_projects/projects'
+
+const store = configureStore();
+
+const unsubscribe = store.subscribe(() => {
+    console.log("store is changing...")
+})
+
+store.dispatch(actions.projectAdded({ id: 3 }))
+store.dispatch(actions.projectAdded({ id: 4 }))
+store.dispatch(actions.projectAdded({ id: 5 }))
+store.dispatch(actions.projectAdded({ id: 6 }))
+store.dispatch(actions.projectAdded({ id: 7 }))
+
+store.dispatch(actions.projectInHand({ id: 3 }))
+store.dispatch(actions.projectRemoved({ id: 3 }))
+
+console.log(store.getState())
+```
+
