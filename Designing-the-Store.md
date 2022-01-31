@@ -246,3 +246,12 @@ export const getBugsByUser = userId => createSelector(
 export const { bugAdded, bugRemoved, bugResolved, bugAssignedToUser } = slice.actions;
 export default slice.reducer;
 ```
+> ```index.js```
+```js
+store.dispatch(bugAssignedToUser({ bugId: 1, userId: 1 }))
+
+const unresolvedBugs = getUnresolvedBugs(store.getState())
+const unresolvedProjects = getInHandProjects(store.getState())
+
+const bugs = getBugsByUser(1)(store.getState())
+```
