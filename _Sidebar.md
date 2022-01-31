@@ -140,6 +140,7 @@
   - [Clean Redux Code](https://github.com/uniqcle/JavaScript/wiki/Clean-Redux-Code)
   - [Redux Toolkit](https://github.com/uniqcle/JavaScript/wiki/Redux-Toolkit)
   - [Designing the Store](https://github.com/uniqcle/JavaScript/wiki/Designing-the-Store)
+  - [Middleware](https://github.com/uniqcle/JavaScript/wiki/redux-middleware)
 
 </details> 
 
