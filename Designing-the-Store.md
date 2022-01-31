@@ -1,6 +1,7 @@
 * [Structuring a Redux Store](https://github.com/uniqcle/JavaScript/wiki/Designing-the-Store#structuring-a-redux-store)
 * [Combining Reducers](https://github.com/uniqcle/JavaScript/wiki/Designing-the-Store#combining-reducers)
 * [Selectors](https://github.com/uniqcle/JavaScript/wiki/Designing-the-Store#selectors)
+* [Memoizing Selectors with Reselect]()
 
 ### Structuring a Redux Store
 
@@ -184,3 +185,5 @@ const unresolvedBugs = store.getState().entities.bugs.filter(bug => !bug.resolve
 //new
 const unresolvedBugs = getUnresolvedBugs(store.getState())
 ```
+
+### Memoizing Selectors with Reselect
