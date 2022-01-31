@@ -139,6 +139,7 @@
   - [Debugging Redux Applications](https://github.com/uniqcle/JavaScript/wiki/Debugging-Redux-Applications)
   - [Clean Redux Code](https://github.com/uniqcle/JavaScript/wiki/Clean-Redux-Code)
   - [Redux Toolkit](https://github.com/uniqcle/JavaScript/wiki/Redux-Toolkit)
+  - [Designing the Store](https://github.com/uniqcle/JavaScript/wiki/Designing-the-Store)
 
 </details> 
 
