@@ -15,6 +15,8 @@ Each of the functions has ```store```, ```next```, and ```action``` as argument.
 
 Executing the line of code below will execute the next middleware with dispatched action.
 
+### Dispatching functions
+
 > ```logger.js```
 
 ```js
@@ -23,7 +25,6 @@ const logger = param => store => next => action => {
     console.log("next", next)
     console.log("action", action)
     next(action)
-
 }
 
 export default logger; 
