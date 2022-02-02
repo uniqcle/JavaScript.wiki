@@ -1,3 +1,5 @@
+### API 
+
 ```js
 //pure reducer. No side affects
 function reducer(state, action){
@@ -34,4 +36,18 @@ const actionCreator = () = (dispatch, getState) => {
 	//Resolved: dispatch(success)
 	//Rejected: dispatch(error)
 }
+```
+
+### Naming conventions for naming actions
+
+```js
+//Present
+GET_BUGS_REQUEST
+GET_BUGS_SUCCESS
+GET_BUGS_FAIL
+
+//Past
+bugsRequested
+bugsReceived
+bugsRequestFailed
 ```
