@@ -16,7 +16,6 @@ function actionCreator(){
 	}
 }
 
-//thunk
 function actionCreator(){
 	return (dispatch, getState) => {
         ...
