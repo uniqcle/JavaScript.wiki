@@ -141,6 +141,7 @@
   - [Redux Toolkit](https://github.com/uniqcle/JavaScript/wiki/Redux-Toolkit)
   - [Designing the Store](https://github.com/uniqcle/JavaScript/wiki/Designing-the-Store)
   - [Middleware](https://github.com/uniqcle/JavaScript/wiki/redux-middleware)
+  - [Redux Consuming APIs](https://github.com/uniqcle/JavaScript/wiki/Redux-Consuming-APIs)
 
 </details> 
 
