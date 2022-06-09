@@ -41,6 +41,7 @@
   - [Asynchronous JS](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-JS)
   - [Regular Expressions](https://github.com/uniqcle/JavaScript/wiki/Regular-Expressions)
   - [Functional Programming](https://github.com/uniqcle/JavaScript/wiki/Functional-Programming)
+  - [Promises](https://github.com/uniqcle/JavaScript/wiki/Promises)
 
 </details>
  
