@@ -155,6 +155,17 @@ let timerID = setTimeout(function () {
 clearTimeout(timerID); 
 ```
 
+> setInterval(someFunction, ms)
+
+```js
+function setNewInterval() {
+    console.log('set new interval')
+}
+
+let timerId = setInterval(setNewInterval, 2000);
+
+//clearInterval(timerId)
+```
 
 ### Closures
 
