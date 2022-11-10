@@ -170,6 +170,42 @@ let timerId = setInterval(setNewInterval, 2000);
 ### Closures
 
 ```js
+function sayGoodbye() {
+    console.log('good bye')
+
+    function sayHello() {
+        console.log('hello')
+    }
+
+    return sayHello;
+}
+
+let saySomething = sayGoodbye(); //good bye
+saySomething(); //good bye
+                //hello
+```
+
+```js
+function stopWatch() {
+    let startTime = Date.now();
+
+    function delayTime() {
+        console.log(Date.now() - startTime);
+    }
+
+    return delayTime;
+}
+
+let timer = stopWatch(); //инициализация startTime
+
+for (let i = 0; i < 100000; i++) {
+    let foo = Math.random() * 1000;
+}
+
+timer(); 
+```
+
+```js
 // Замыкает n внутри себя
 function createCulc(n){
     return function(){
