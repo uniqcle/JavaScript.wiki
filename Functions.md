@@ -1,6 +1,7 @@
 - [Function Declaration](https://github.com/uniqcle/JavaScript/wiki/Functions#function-declaration)
 - [Function-expression](https://github.com/uniqcle/JavaScript/wiki/Functions#function-expression) ```Named```, ```Anonymous```, ```Immediately Called```
 - [Arrow Function](https://github.com/uniqcle/JavaScript/wiki/Functions#arrow-function) ```()=>{}```
+- [Timers]()
 - [Closures](https://github.com/uniqcle/JavaScript/wiki/Functions#closures)
 - [Arguments](https://github.com/uniqcle/JavaScript/wiki/Functions#arguments)
 - [Currying ](https://github.com/uniqcle/JavaScript/wiki/Functions#currying)
@@ -134,6 +135,26 @@ const courseValue = courses.find( course => course.name === 'a' )
 ```
 
 Захватывают this из окружающего контекста
+
+### Timers 
+
+> setTimeout(someFunction, delayInMs)
+
+```js
+function setNewTimer() {
+    console.log('console log')
+}
+
+let timerID = setTimeout(setNewTimer, 5000)
+```
+```js
+let timerID = setTimeout(function () {
+    console.log('console log')
+}, 5000)
+
+clearTimeout(timerID); 
+```
+
 
 ### Closures
 
