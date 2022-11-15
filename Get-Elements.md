@@ -140,6 +140,9 @@ var elementsList = document.querySelectorAll("#main p");
 for (var i=0; i<elementsList.length; i++) {
  //elementsList[i] - i узел в коллекции NodeList
 }
+let img = document.querySelectorAll("img[src='meh.png']"); 
+
+querySelector("div + img"); // img, внутри родителя div
 ```
 ### Выбор эл-в из коллекции NodeList
 
