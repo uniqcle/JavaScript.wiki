@@ -18,7 +18,9 @@ const employeeProto = {
 
 const and = createEmployee('Andrey', 100)
 const kir = createEmployee('Kirill', 200)
+```
 
+```js
 //Конструкторы
 // new Добавляет внутренний слот [[Prototype]].
 // В этот слот записывается объект Employee.prototype, прикрепленный к ф-ии конструктор
