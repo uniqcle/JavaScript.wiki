@@ -90,6 +90,72 @@ const c = new Circle({
 ```
 
 </details>
+### Class expressions
+
+```js
+//Class expressions
+//Вовзращает ф-ию конструктор
+
+const Employee = class {
+    constructor(name, salary) {
+        this.name = name;
+        this.salary = salary;
+    }
+
+    raise(addition) {
+        this.salary = this.salary + addition;
+    }
+}
+
+const manager = new Employee('alex', 100)
+
+//Можно написать метды, которые "подмешивают" некот. функиональность в класс. 
+
+const withToString = Base => {
+    return class extends Base {
+        toString() {
+            return `to string...`
+        }
+    }
+}
+
+//Вызовем, передав класс
+const PersonStringEmployee = withToString(Employee)//новый класс
+let person = new PersonStringEmployee('Andrey', 300)
+```
+
+```js
+// класс присвоили переменной Drink
+const Drink = class {
+  constructor(price, discount = 1) {
+    // округлим до двух знаков после запятой
+    this.price = Math.round(price * discount * 100) / 100;
+  }
+}
+// присвоим переменной juice созданный объект класса Drink
+const juice = new Drink(1.25);
+// функция, в которую будем передавать класс и скидку
+const drinkWithDiscount = (Base, discount) => {
+  // в качестве результата возвращаем новый класс, расширенный от Base с указанной скидкой
+  return class extends Base {
+    constructor(price) {
+      super(price, discount);
+    }
+  }
+}
+// переменной Tea присвоим класс, который будет возвращать функция drinkWithDiscount
+const Tea = drinkWithDiscount(Drink, 0.8);
+// создадим объекты, являющиеся экземплярами класса Tea
+const greenTea = new Tea(2);
+const blackTea = new Tea(1.5);
+```
+
+после ```extends``` допускается использовать выражение:
+
+```js
+class Point3D extends (() => Point2D)() {}
+```
+
 
 ### CommonJS Modules
 
