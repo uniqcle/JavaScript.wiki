@@ -90,10 +90,10 @@ const c = new Circle({
 ```
 
 </details>
+
 ### Class expressions
 
 ```js
-//Class expressions
 //Вовзращает ф-ию конструктор
 
 const Employee = class {
