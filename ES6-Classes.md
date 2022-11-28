@@ -95,7 +95,6 @@ const c = new Circle({
 
 ```js
 //Вовзращает ф-ию конструктор
-
 const Employee = class {
     constructor(name, salary) {
         this.name = name;
