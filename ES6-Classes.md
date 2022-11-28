@@ -1,5 +1,5 @@
 * [```class```](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes#class)
-* [CommonJS Modules](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes#commonjs-modules)
+* [```module.exports```](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes#commonjs-modules)
 * [ES6 Modules](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes#es6-modules)
 
 ### ```class```
