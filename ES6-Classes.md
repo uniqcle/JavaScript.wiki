@@ -149,6 +149,18 @@ const greenTea = new Tea(2);
 const blackTea = new Tea(1.5);
 ```
 
+### Extended 
+
+```js
+class ExtArray extends Array {
+  clear() {
+    return this.filter((el) => el);
+  }
+}
+const arr = new ExtArray(3, null, 7, undefined, '');
+console.log(arr.clear()); // [3, 7]
+```
+
 после ```extends``` допускается использовать выражение:
 
 ```js
