@@ -8,6 +8,8 @@
   - [functions](https://github.com/uniqcle/JavaScript/wiki/Functions)
   - [```if...else```, ```switch```](https://github.com/uniqcle/JavaScript/wiki/if...else,-switch())
   - [```for```, ```while```, ```do while```](https://github.com/uniqcle/JavaScript/wiki/for,-while,-do...while,-for...in)
+  - JS Objects ```[String](https://github.com/uniqcle/JavaScript/wiki/String-Object)```, ```[Number](https://github.com/uniqcle/JavaScript/wiki/Number-Object)```, 
+
 
 </details>
 
