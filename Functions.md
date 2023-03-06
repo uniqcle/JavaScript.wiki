@@ -170,6 +170,21 @@ let timerId = setInterval(setNewInterval, 2000);
 ### Closures
 
 ```js
+var collectContainer = function () {
+  var food = 'макароны';
+  var eatDinner = function () {
+    console.log('Поел ' + food);
+  };
+  return eatDinner;
+};
+
+var schoolkid = collectContainer(); 
+console.log(schoolkid); 
+
+schoolkid(); 
+```
+
+```js
 function sayGoodbye() {
     console.log('good bye')
 
