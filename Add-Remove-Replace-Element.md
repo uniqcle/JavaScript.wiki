@@ -189,3 +189,42 @@ newItemForm.addEventListener('submit', function (evt) {
 ```
 
 </details>
+
+<details>
+<summary>Chat</summary>
+
+```js
+var chatContent = document.querySelector('.chat-content'); 
+var messageTemplate = document.querySelector('#message-template').content; 
+var chatMessage = messageTemplate.querySelector('.chat-message'); 
+
+var chatForm = document.querySelector('.chat-form');
+var chatFormInput = chatForm.querySelector('.chat-form-input'); 
+var chatFormButton = chatForm.querySelector('.chat-form-button'); 
+
+console.log(chatFormButton);  
+ 
+var addCloseHandler = function(chatMessage){
+  var closeBtn = chatMessage.querySelector('.chat-message-button'); 
+  closeBtn.addEventListener('click', function(){
+    chatMessage.remove();   
+  }); 
+} 
+ 
+
+chatForm.addEventListener('submit', function(evt){
+  evt.preventDefault(); 
+ 
+  var newChatMessage = chatMessage.cloneNode(true)
+  
+  addCloseHandler(newChatMessage);
+  
+  var chatMessageText = newChatMessage.querySelector('.chat-message-text'); 
+  chatMessageText.textContent = chatFormInput.value; 
+  chatContent.appendChild(newChatMessage); 
+  chatFormInput.value = '';
+
+}); 
+```
+
+</details>
