@@ -10,6 +10,14 @@
   - [```for```, ```while```, ```do while```](https://github.com/uniqcle/JavaScript/wiki/for,-while,-do...while,-for...in)
   - JS Objects [```String```](https://github.com/uniqcle/JavaScript/wiki/String-Object), [```Number```](https://github.com/uniqcle/JavaScript/wiki/Number-Object), [```Math```](https://github.com/uniqcle/JavaScript/wiki/Math-Object), [```Date```](https://github.com/uniqcle/JavaScript/wiki/Date-Object), [```Forms```](https://github.com/uniqcle/JavaScript/wiki/Forms),  [```JSON```](https://github.com/uniqcle/JavaScript/wiki/JSON), [```Map/Set```](https://github.com/uniqcle/JavaScript/wiki/Map-Set)
 
+  - BOM Objects  [Window](https://github.com/uniqcle/JavaScript/wiki/Window-Object), 
+[Document](https://github.com/uniqcle/JavaScript/wiki/Document-Object),
+[History](https://github.com/uniqcle/JavaScript/wiki/History-Object),
+[Location](https://github.com/uniqcle/JavaScript/wiki/Location-Object),
+[Navigator](https://github.com/uniqcle/JavaScript/wiki/Navigator-Object),
+[Screen](https://github.com/uniqcle/JavaScript/wiki/Screen-Object)
+
+
 
 </details>
  
@@ -35,20 +43,10 @@
 
 </details>
  
-<details> 
-<summary> BOM Objects </summary> 
-
-  - [Window](https://github.com/uniqcle/JavaScript/wiki/Window-Object)
-  - [Document](https://github.com/uniqcle/JavaScript/wiki/Document-Object)
-  - [History](https://github.com/uniqcle/JavaScript/wiki/History-Object)
-  - [Location](https://github.com/uniqcle/JavaScript/wiki/Location-Object)
-  - [Navigator](https://github.com/uniqcle/JavaScript/wiki/Navigator-Object)
-  - [Screen](https://github.com/uniqcle/JavaScript/wiki/Screen-Object)
-
-</details>
+ 
 
 <details> 
-<summary> DOM Manipulating </summary> 
+<summary> API DOM </summary> 
 
   - [Nodes](https://github.com/uniqcle/JavaScript/wiki/DOM-Nodes)
   - [Get Elements](https://github.com/uniqcle/JavaScript/wiki/Get-Elements)
