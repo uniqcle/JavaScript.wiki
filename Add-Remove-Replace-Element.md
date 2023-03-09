@@ -101,13 +101,41 @@ myTech.replaceChild(elementLI,myTech.childNodes[0]);
 - ```false``` (по умолчанию) - клонирует только узел и его атрибуты.
 
 Пример, клонировать первый узел списка и вставить его в конец.
+```html
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <title>Клонирование элементов</title>
+    <link href="style.css" rel="stylesheet">
+  </head>
+  <body>
+    <div class="pool">
+
+    </div>
+
+    <template id="element-template">
+      <div class="el">
+        <span><!--Номер элемента--></span>
+      </div>
+    </template>
+    <script src="script.js"></script>
+  </body>
+</html>
+```
 ```js
-//получить элемент, имеющий id="myTech"
-var myTech = document.getElementById("myTech");
-//получить узел, который мы хотим клонировать
-var myPhone = myTech.firstChild;
-//клонировать узел
-var myClone = myPhone.cloneNode(true);
-//вставить узел в конец списка
-myTech.appendChild(myClone);
+// Контейнер для карточек
+var pool = document.querySelector('.pool');
+
+// Получаем шаблон карточки
+var template = document.querySelector('#element-template').content;
+var element = template.querySelector('div');
+
+// Клонируем и наполняем элементы в цикле
+
+for (var i = 1; i <= 10; i++) {
+  var clonedElement = element.cloneNode(true);
+  clonedElement.children[0].textContent = i;
+  pool.appendChild(clonedElement);
+}
 ```
