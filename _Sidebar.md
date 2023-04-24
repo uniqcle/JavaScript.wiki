@@ -1,6 +1,6 @@
 ## JavaScript
 
-<details> 
+<details open> 
 <summary> Basics </summary> 
 
   - [vars](https://github.com/uniqcle/JavaScript/wiki/Variables), [```[]```](https://github.com/uniqcle/JavaScript/wiki/Arrays), [functions](https://github.com/uniqcle/JavaScript/wiki/Functions)
@@ -15,7 +15,7 @@
 </details>
  
 
-<details> 
+<details open> 
 <summary> Object Oriented JS </summary> 
 
   - [Object](https://github.com/uniqcle/JavaScript/wiki/Object)
@@ -26,7 +26,7 @@
 
 </details>
 
-<details> 
+<details open> 
 <summary> Advanced </summary> 
 
   - [Asynchronous JS](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-JS)
@@ -38,7 +38,7 @@
  
  
 
-<details> 
+<details open> 
 <summary> API DOM </summary> 
 
   - [Nodes](https://github.com/uniqcle/JavaScript/wiki/DOM-Nodes)
@@ -49,7 +49,7 @@
 
 </details> 
 
-<details> 
+<details open> 
 <summary> Events </summary> 
 
   - [Event Types](https://github.com/uniqcle/JavaScript/wiki/Event-Types)
@@ -59,7 +59,7 @@
 
 </details> 
 
-<details> 
+<details open> 
 <summary> AJAX </summary> 
 
   - [Asynch requests](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-requests-AJAX)
@@ -71,7 +71,7 @@
 
 <details> 
 
-<summary> API Interfaces </summary> 
+<summary open> API Interfaces </summary> 
 
   - [Local Storage](https://github.com/uniqcle/JavaScript/wiki/Local-Storage)
   - [Geolocation](https://github.com/uniqcle/JavaScript/wiki/geolocation)
