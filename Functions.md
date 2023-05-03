@@ -4,7 +4,7 @@
 - [Advanced techniques](https://github.com/uniqcle/JavaScript/wiki/Functions#currying)
 
 
-## Function Declaration
+### Function Declaration
 ```javascript
 var msg = 'Подпишитесь на нашу рассылку и получите скидку 10%!';
 
@@ -39,7 +39,7 @@ console.log( sum(2,2) );
 </details>
 
 
-## Function-expression. 
+### Function-expression. 
 
 > Named.
 
