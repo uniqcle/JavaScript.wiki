@@ -1,8 +1,5 @@
 * [Keyword ```this```](https://github.com/uniqcle/JavaScript/wiki/Keyword-this-in-Object#keyword-this)
 * [Changing ```this```](https://github.com/uniqcle/JavaScript/wiki/Keyword-this-in-Object#changing-this)
-  - [```.call()```](https://github.com/uniqcle/JavaScript/wiki/Keyword-this-in-Object#call)
-  - [```.apply()```](https://github.com/uniqcle/JavaScript/wiki/Keyword-this-in-Object#apply)
-  - [```.bind()```](https://github.com/uniqcle/JavaScript/wiki/Keyword-this-in-Object#bind)
 
 
 ## Keyword ```this```
