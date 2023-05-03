@@ -6,7 +6,7 @@
 - [Arguments](https://github.com/uniqcle/JavaScript/wiki/Functions#arguments)
 - [Currying ](https://github.com/uniqcle/JavaScript/wiki/Functions#currying)
 - [Getters/Setters Methods](https://github.com/uniqcle/JavaScript/wiki/Functions#getterssetters-methods)
-- [Try/Catch](https://github.com/uniqcle/JavaScript/wiki/Functions#trycatch) ```throw new Error() try{...} catch(e){...}```
+
 
 ## Function Declaration
 ```javascript
@@ -396,36 +396,63 @@ const piped = pipe(trim, toLowerCase, wrap("div"));
 console.log(piped(input))
 ```
 
-
-## Try/Catch
+### Функции первого класса. Функции в качестве аргументов
 
 ```js
-const person = {
-    firstName: 'Andrey',
-    lastName: 'Anuchkin',
-    age: 36,
-    get info(){
-        return `${this.firstName} ${this.lastName} ${this.age}`
-    }, 
-    set info(string) {
-        if( typeof string !== 'string')
-            throw new Error('Value is not a string!')
-        
-        const arr = string.split(' ');
+const years = [1956, 1962, 1984, 1988, 2015];
 
-        if(arr.length !== 3)
-            throw new Error('Enter First, Last Name and Age'); 
+function calcArr(arr, fn) {
 
-        this.firstName = arr[0];
-        this.lastName = arr[1]
-        this.age = arr[2]
+    let newArr = [];
+
+    for (let i = 0; i < arr.length; i++) {
+        newArr.push(fn(arr[i]))
+    }
+    return newArr;
+}
+
+
+function calcAge(year) {
+    return new Date().getFullYear() - year;
+}
+
+function isFullAge(year) {
+    let age = calcAge(year)
+    return age > 18 ? true : false;
+}
+
+const ages = calcArr(years, calcAge);
+const fullAge = calcArr(years, isFullAge);
+
+console.log(ages)
+console.log(fullAge)
+``` 
+
+###  Функции которые возвращают функции
+
+```js
+function interViewQuestion(job) {
+
+    switch (job) {
+        case 'дизайнер':
+            return function (name) {
+                console.log(`Расскажи ${name}, что такое UX дизайн?`)
+            }
+            break;
+        case 'программист':
+            return function (name) {
+                console.log(`Расскажи ${name}, что такое ООП?`)
+            }
+            break;
+        default:
+            return function (name) {
+                console.log(`Расскажи ${name}, о своей профессии?`)
+            }
     }
 }
 
-
-try {
-    person.info = 'Andrey Anuchkin 27';
-} catch(e){
-    console.error( e );  
-}
+let designer = interViewQuestion('дизайнер')
+designer('Mark')
+// Каррирование
+interViewQuestion('программист')('Andrew')
 ```
