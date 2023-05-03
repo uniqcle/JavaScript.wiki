@@ -16,6 +16,29 @@ function updateMessage() {
 updateMessage();
 ```
 
+<details>
+<summary>Param Arguments </summary> 
+
+```arguments``` объект функции, в который входят параметры функции. 
+
+```js
+function sum(a, b){
+    
+    //console.log(arguments) 
+    
+    var total = 0; 
+    for(let argument of arguments)
+        total+=argument; 
+
+    return total; 
+}
+
+console.log( sum(2,2) ); 
+```
+
+</details>
+
+
 ## Function-expression. 
 
 > Named.
@@ -118,30 +141,6 @@ const resValue = courses.find(function(course){
 
 const courseValue = courses.find( course => course.name === 'a' )
 ```
-
-<details>
-<summary>Param Arguments </summary> 
-
-```arguments``` объект функции, в который входят параметры функции. 
-
-```js
-function sum(a, b){
-    
-    //console.log(arguments) 
-    
-    var total = 0; 
-    for(let argument of arguments)
-        total+=argument; 
-
-    return total; 
-}
-
-console.log( sum(2,2) ); 
-```
-
-</details>
-
-
 
 
 ### Advanced techniques
