@@ -131,6 +131,7 @@ x+y;
 
 <details>
 <summary> Несколько примеров </summary>
+
 ```js
 //1. 
 (data) => console.log(data)
