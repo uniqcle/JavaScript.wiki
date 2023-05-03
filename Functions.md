@@ -3,7 +3,6 @@
 - [Arrow Function](https://github.com/uniqcle/JavaScript/wiki/Functions#arrow-function) ```()=>{}```
 - [Timers](https://github.com/uniqcle/JavaScript/wiki/Functions#timers)
 - [Closures](https://github.com/uniqcle/JavaScript/wiki/Functions#closures)
-- [Arguments](https://github.com/uniqcle/JavaScript/wiki/Functions#arguments)
 - [Currying ](https://github.com/uniqcle/JavaScript/wiki/Functions#currying)
 - [Getters/Setters Methods](https://github.com/uniqcle/JavaScript/wiki/Functions#getterssetters-methods)
 
@@ -77,19 +76,6 @@ var area = (function(){
 	return width * height; 
 }() ); 
 ```
-Анонимные ф-ии применяются для работы с кодом, который должен выполниться в рамках задачи всего один раз, а не многократно вызываться в разных частях сценария. 
-
-Например,
-
-- В качестве аргумента при вызове ф-ии (для вычисления значения этой ф-ии)
-
-- Для присваивания объекту значения свойства
-
-- В обработчиках событий для выполнения задачи, связанной с произошедшим событием
-
-- Для исключения конфликтов между 2-мя сценариями, в которых могут использоваться одноименные переменные
-
-- Используются в качестве обертки вокруг определенного кода. Любые переменные, объявляемые внутри такой анонимной ф-ии, фактически оказываются защищены от переменных из других сценариев, которые могут иметь те же имена. 
 
 ### Arrow Function
 ```js
@@ -135,7 +121,31 @@ const courseValue = courses.find( course => course.name === 'a' )
 
 Захватывают this из окружающего контекста
 
-### Timers 
+<details>
+<summary>Param Arguments </summary> 
+
+```arguments``` объект функции, в который входят параметры функции. 
+
+```js
+function sum(a, b){
+    
+    //console.log(arguments) 
+    
+    var total = 0; 
+    for(let argument of arguments)
+        total+=argument; 
+
+    return total; 
+}
+
+console.log( sum(2,2) ); 
+```
+
+</details>
+
+
+<details>
+<summary> Timers </summary>
 
 > setTimeout(someFunction, delayInMs)
 
@@ -165,6 +175,8 @@ let timerId = setInterval(setNewInterval, 2000);
 
 //clearInterval(timerId)
 ```
+
+</details>
 
 ### Closures
 
@@ -301,25 +313,6 @@ bind(person2, logPerson)();
 
 </details>
 
-## Arguments
-
-```arguments``` объект функции, в который входят параметры функции. 
-
-```js
-function sum(a, b){
-    
-    //console.log(arguments) 
-    
-    var total = 0; 
-    for(let argument of arguments)
-        total+=argument; 
-
-    return total; 
-}
-
-console.log( sum(2,2) ); 
-```
-
 ## Currying 
 
 > Higher-order functions
@@ -455,4 +448,16 @@ let designer = interViewQuestion('дизайнер')
 designer('Mark')
 // Каррирование
 interViewQuestion('программист')('Andrew')
+```
+
+### IIFE - Анонимные самовызывающиеся функции
+
+```js
+// Данная конструкция используется для создания новой области видимости и
+// и скрыть ее от внешней области видимости. Безопасно располагать переменные и
+// они не будут видны во вне и сразу вызвать код на выполнение. 
+(function (param) {
+    let score = Math.random() * 10;
+    console.log(score, param)
+})("new param")
 ```
