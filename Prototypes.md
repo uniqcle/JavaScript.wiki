@@ -29,7 +29,8 @@ const john = Object.create(protoPerson, {
 ```
 
 
-
+<details>
+<summary> Некоторые примеры </summary>
 
 ```js
 //объект прототипа
@@ -52,3 +53,4 @@ const and = createEmployee('Andrey', 100)
 const kir = createEmployee('Kirill', 200)
 ```
 
+</details>
