@@ -70,7 +70,57 @@ shape.getWidth = showWidth;
 shape.getWidth(); 
 ```
 
-### ```.call()```
+### ```call```, ```apply```, ```bind``` - привязка/переопределение контекста
+
+```js
+// this всегда ссылается на тот объект, который вызвал этот метод
+const john = {
+    name: 'Андрей',
+    age: 39,
+    job: 'программист',
+    sayHello: function (style, timeOfDay) {
+
+        if (style === 'formal') {
+            console.log(`Добрый ${timeOfDay}, дамы и господа! Меня зовут ${this.name}. Мне ${this.age}. Я работаю ${this.job}`)
+        }
+        if (style === 'friendly') {
+            console.log(`Здарова, ребята! Отличный ${timeOfDay}! Я ${this.name}. Мне ${this.age}. Я ${this.job}`)
+        }
+    }
+}
+
+john.sayHello('formal', 'утро');
+john.sayHello('friendly', 'день');
+
+mary = {
+    name: 'Мария',
+    age: 37,
+    job: 'дизайнер'
+}
+
+// метод call() 
+// в первый аргумент call передается новый контекст для this, 
+// остальные аргументы передаются "как есть"
+john.sayHello.call(mary, 'formal', 'вечер')
+
+//метод apply()
+// аналогичен методу call(), но все аргументы передаются массивом
+john.sayHello.apply(mary, ['friendly', 'утро'])
+
+// метод bind
+// создает копию ф-ии, с привязкой к контексту и устанавливает значения для аргументов
+const johnFriendly = john.sayHello.bind(john, 'friendly') // по-умолч. аргументы
+johnFriendly('утро')
+
+const maryFormal = john.sayHello.bind(mary)
+maryFormal('formal', 'вечер')
+
+john.sayHello.bind(mary)('friendly', 'день')
+```
+
+
+<details> 
+<summary> call() </summary>
 
 ```js
 const person = {
@@ -93,7 +143,10 @@ function call(fn, context, ...args){
 call(logInfo, person, '234234', 'uniqcle@yandex.ru'); 
 ```
 
-### ```.apply()```
+</details>
+
+<details>
+<summary> apply() </summary>
 
 ```js
 const person = {
@@ -116,7 +169,8 @@ function apply(fn, context, args){
 apply(logInfo, person, ['234234', 'uniqcle@yandex.ru']); 
 ```
 
-### ```.bind()```
+</details>
+
 
 <details>
 <summary> Варианты реализации bind </summary>
