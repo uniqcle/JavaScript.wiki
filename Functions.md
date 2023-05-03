@@ -1,10 +1,7 @@
 - [Function Declaration](https://github.com/uniqcle/JavaScript/wiki/Functions#function-declaration)
 - [Function-expression](https://github.com/uniqcle/JavaScript/wiki/Functions#function-expression) ```Named```, ```Anonymous```, ```Immediately Called```
 - [Arrow Function](https://github.com/uniqcle/JavaScript/wiki/Functions#arrow-function) ```()=>{}```
-- [Timers](https://github.com/uniqcle/JavaScript/wiki/Functions#timers)
-- [Closures](https://github.com/uniqcle/JavaScript/wiki/Functions#closures)
-- [Currying ](https://github.com/uniqcle/JavaScript/wiki/Functions#currying)
-- [Getters/Setters Methods](https://github.com/uniqcle/JavaScript/wiki/Functions#getterssetters-methods)
+- [Advanced techniques](https://github.com/uniqcle/JavaScript/wiki/Functions#currying)
 
 
 ## Function Declaration
@@ -78,6 +75,9 @@ var area = (function(){
 ```
 
 ### Arrow Function
+
+Захватывают this из окружающего контекста
+
 ```js
 function (x) { return x*x; }
 
@@ -118,8 +118,6 @@ const resValue = courses.find(function(course){
 
 const courseValue = courses.find( course => course.name === 'a' )
 ```
-
-Захватывают this из окружающего контекста
 
 <details>
 <summary>Param Arguments </summary> 
@@ -178,7 +176,7 @@ let timerId = setInterval(setNewInterval, 2000);
 
 </details>
 
-### Closures
+### Advanced techniques
 
 ```js
 var collectContainer = function () {
