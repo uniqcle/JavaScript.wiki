@@ -229,17 +229,7 @@ for (let i = 0; i < 100000; i++) {
 timer(); 
 ```
 
-```js
-// Замыкает n внутри себя
-function createCulc(n){
-    return function(){
-        console.log(1000*n) 
-    }
-}
-
-const calc = createCulc(2); 
-calc(); 
-```
+ 
 
 <details>
 <summary> Пример складывание чисел </summary>
@@ -279,37 +269,7 @@ console.log(ruUrl('yandex'));
 
 </details>
 
-<details>
-<summary>Подвязка контекста</summary>
 
-```js
-function logPerson(){
-    console.log(`Person: ${this.name}, ${this.age}, ${this.job}`); 
-}
-
-const person1 = {
-    name: 'Miha', 
-    age: 22, 
-    job: 'Frontend'
-}
-
-const person2 = {
-    name: 'Elena', 
-    age: 19, 
-    job: 'SMM'
-}
-
-function bind(context, fn){
-    return function(...args){
-        fn.apply(context, args); 
-    }
-}
-
-bind(person1, logPerson)(); 
-bind(person2, logPerson)(); 
-```
-
-</details>
 
 ## Currying 
 
