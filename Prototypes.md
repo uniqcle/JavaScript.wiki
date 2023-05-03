@@ -1,13 +1,37 @@
-```js
+> фабричная ф-ия
 
-// Прототипы
-//фабричная ф-я
-function createEmployee(name, salary) {
-    const res = { name, salary }
-    //привязка объекта к прототипу
-    Object.setPrototypeOf(res, employeeProto);
-    return res;
+```js
+let Person = function (name, age, job) {
+    this.name = name;
+    this.age = age;
+    this.job = job;
 }
+
+Person.prototype.calculateAge = function () {
+    console.log(2022 - this.age)
+}
+
+let john = new Person('John', 22, 'programmer')
+```
+
+> через ```Object.create()```
+
+```js
+const protoPerson = {
+    calculateAge: function () {
+        console.log(2022 - this.age)
+    }
+}
+
+const john = Object.create(protoPerson, {
+    age: { value: 22 }
+});
+```
+
+
+
+
+```js
 //объект прототипа
 const employeeProto = {
     strah: true,
@@ -16,22 +40,15 @@ const employeeProto = {
     }
 }
 
+function createEmployee(name, salary) {
+    const res = { name, salary }
+    //привязка объекта к прототипу
+    Object.setPrototypeOf(res, employeeProto);
+    return res;
+}
+
+
 const and = createEmployee('Andrey', 100)
 const kir = createEmployee('Kirill', 200)
 ```
 
-```js
-//Конструкторы
-// new Добавляет внутренний слот [[Prototype]].
-// В этот слот записывается объект Employee.prototype, прикрепленный к ф-ии конструктор
-function Employee(name, salary){
-    this.name=name; 
-    this.salary=salary; 
-}
-
-new Employee('Alex', 38)
-
-Employee.prototype.raise=function(add){
-    this.salary += add; 
-}
-```
