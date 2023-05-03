@@ -145,6 +145,34 @@ const courseValue = courses.find( course => course.name === 'a' )
 
 ### Advanced techniques
 
+### Closure Замыкания
+
+```js
+// Внутрення ф-ия всегда имеет доступ к перменным и параметрам внешней ф-ии. 
+// Даже когда внешняя ф-ия выполнена и вернула значение. 
+// Т.е те переменные, к кот. она имеет доступ определяется где она была определена, 
+// а не вызвана 
+
+// Сколько осталось до пенсии
+function retirement(retirementAge) {
+    let str = ' лет осталось до пенсии.'
+
+    return function (yearOfBirth) {
+        let currentAge = new Date().getFullYear() - yearOfBirth;
+        return `${retirementAge - currentAge}` + str;
+    }
+}
+
+let retirementRussia = retirement(65);
+let retirementChina = retirement(60);
+
+console.log(retirementRussia(1984))
+console.log(retirementChina(1984))
+```
+
+<details>
+<summary> Несколько примеров </summary>
+
 ```js
 var collectContainer = function () {
   var food = 'макароны';
@@ -196,11 +224,6 @@ for (let i = 0; i < 100000; i++) {
 timer(); 
 ```
 
- 
-
-<details>
-<summary> Пример складывание чисел </summary>
-
 ```js
 function incrementor(n){
     return function(num){
@@ -215,12 +238,9 @@ console.log(addOne(1));
 console.log(addTwo(2)); 
 ```
 
-</details>
-
-<details>
-<summary>Пример генерация url</summary>
 
 ```js
+// Пример генерация url
 function generateUrl(domain){
     return function(url){
         console.log(`http://${url}.${domain}`); 
