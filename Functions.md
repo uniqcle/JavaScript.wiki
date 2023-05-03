@@ -142,39 +142,7 @@ console.log( sum(2,2) );
 </details>
 
 
-<details>
-<summary> Timers </summary>
 
-> setTimeout(someFunction, delayInMs)
-
-```js
-function setNewTimer() {
-    console.log('console log')
-}
-
-let timerID = setTimeout(setNewTimer, 5000)
-```
-```js
-let timerID = setTimeout(function () {
-    console.log('console log')
-}, 5000)
-
-clearTimeout(timerID); 
-```
-
-> setInterval(someFunction, ms)
-
-```js
-function setNewInterval() {
-    console.log('set new interval')
-}
-
-let timerId = setInterval(setNewInterval, 2000);
-
-//clearInterval(timerId)
-```
-
-</details>
 
 ### Advanced techniques
 
@@ -378,6 +346,40 @@ const fullAge = calcArr(years, isFullAge);
 console.log(ages)
 console.log(fullAge)
 ``` 
+
+<details>
+<summary> Timers </summary>
+
+> setTimeout(someFunction, delayInMs)
+
+```js
+function setNewTimer() {
+    console.log('console log')
+}
+
+let timerID = setTimeout(setNewTimer, 5000)
+```
+```js
+let timerID = setTimeout(function () {
+    console.log('console log')
+}, 5000)
+
+clearTimeout(timerID); 
+```
+
+> setInterval(someFunction, ms)
+
+```js
+function setNewInterval() {
+    console.log('set new interval')
+}
+
+let timerId = setInterval(setNewInterval, 2000);
+
+//clearInterval(timerId)
+```
+
+</details>
 
 ###  Функции которые возвращают функции
 
