@@ -23,6 +23,7 @@
   - [Prototypes](https://github.com/uniqcle/JavaScript/wiki/Prototypes)
   - [Ineheritance](https://github.com/uniqcle/JavaScript/wiki/Inheritance)
   - [ES6 Classes](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes)
+  - [```...spread```, ```...rest```](https://github.com/uniqcle/JavaScript/wiki/spread,-rest)
 
 </details>
 
