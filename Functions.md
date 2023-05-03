@@ -129,6 +129,8 @@ x+y;
 }); 
 ```
 
+<details>
+<summary> Несколько примеров </summary>
 ```js
 //1. 
 (data) => console.log(data)
@@ -142,6 +144,65 @@ const resValue = courses.find(function(course){
 const courseValue = courses.find( course => course.name === 'a' )
 ```
 
+```js
+// function Composition
+import { compose, pipe } from 'lodash/fp'
+
+let input = " Javascript "
+let output = "<div>" + input.trim() + "</div>";
+
+const trim = str => str.trim();
+const wrapInDiv = str => `<div>${str}</div>`
+const toLowerCase = str => str.toLowerCase();
+
+//function composition
+const result = wrapInDiv(toLowerCase(trim(input)))
+
+//Composing and Piping
+const transform = compose(wrapInDiv, toLowerCase, trim)
+transform(input)
+
+const piped = pipe(trim, toLowerCase, wrapInDiv);
+piped(input)
+```
+
+```js
+// Currying 
+function add(a) {
+    return function (b) {
+        return a + b
+    }
+}
+
+const add1 = add(1);
+add1(2)
+
+add(1)(3)
+
+const add2 = a => b => a + b
+
+add2(2)(3)
+```
+
+```js
+import { compose, pipe } from 'lodash/fp'
+
+let input = " Javascript "
+let output = "<div>" + input.trim() + "</div>";
+
+const trim = str => str.trim();
+// const wrapInDiv = str => `<div>${str}</div>`
+const toLowerCase = str => str.toLowerCase();
+
+//currying
+//const wrap = (type, str) => `<${type}>${str}</${type}>`
+const wrap = type => str => `<${type}>${str}</${type}>`
+
+const piped = pipe(trim, toLowerCase, wrap("div"));
+console.log(piped(input))
+```
+
+</details>
 
 ### Advanced techniques
 
@@ -195,8 +256,7 @@ function sayGoodbye() {
     function sayHello() {
         console.log('hello')
     }
-
-    return sayHello;
+   return sayHello;
 }
 
 let saySomething = sayGoodbye(); //good bye
@@ -256,80 +316,6 @@ console.log(ruUrl('yandex'));
 
 </details>
 
-
-```js
-// Higher-order functions
-function sayHello() {
-    return "Hello, world"
-}
-
-function greet(fnMsg) {
-    console.log(fnMsg())
-}
-
-greet(sayHello)
-```
-
-> Function Composition
-
-```js
-import { compose, pipe } from 'lodash/fp'
-
-let input = " Javascript "
-let output = "<div>" + input.trim() + "</div>";
-
-const trim = str => str.trim();
-const wrapInDiv = str => `<div>${str}</div>`
-const toLowerCase = str => str.toLowerCase();
-
-//function composition
-const result = wrapInDiv(toLowerCase(trim(input)))
-
-//Composing and Piping
-const transform = compose(wrapInDiv, toLowerCase, trim)
-transform(input)
-
-const piped = pipe(trim, toLowerCase, wrapInDiv);
-piped(input)
-```
-
-> Currying 
-
-```js
-function add(a) {
-    return function (b) {
-        return a + b
-    }
-}
-
-const add1 = add(1);
-add1(2)
-
-add(1)(3)
-
-const add2 = a => b => a + b
-
-add2(2)(3)
-```
-
-```js
-import { compose, pipe } from 'lodash/fp'
-
-let input = " Javascript "
-let output = "<div>" + input.trim() + "</div>";
-
-const trim = str => str.trim();
-// const wrapInDiv = str => `<div>${str}</div>`
-const toLowerCase = str => str.toLowerCase();
-
-//currying
-//const wrap = (type, str) => `<${type}>${str}</${type}>`
-const wrap = type => str => `<${type}>${str}</${type}>`
-
-const piped = pipe(trim, toLowerCase, wrap("div"));
-console.log(piped(input))
-```
-
 ### Функции первого класса. Функции в качестве аргументов
 
 ```js
@@ -363,11 +349,23 @@ console.log(fullAge)
 ``` 
 
 <details>
-<summary> Timers </summary>
-
-> setTimeout(someFunction, delayInMs)
+<summary> Несколько примеров </summary>
 
 ```js
+// Higher-order functions
+function sayHello() {
+    return "Hello, world"
+}
+
+function greet(fnMsg) {
+    console.log(fnMsg())
+}
+
+greet(sayHello)
+```
+
+```js
+// setTimeout(someFunction, delayInMs)
 function setNewTimer() {
     console.log('console log')
 }
