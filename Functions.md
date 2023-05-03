@@ -257,12 +257,8 @@ console.log(ruUrl('yandex'));
 </details>
 
 
-
-## Currying 
-
-> Higher-order functions
-
 ```js
+// Higher-order functions
 function sayHello() {
     return "Hello, world"
 }
