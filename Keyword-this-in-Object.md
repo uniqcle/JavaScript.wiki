@@ -242,25 +242,6 @@ fnLenaLog;
 
 </details>
 
-<details>
-<summary>function Circle(radius) </summary>
-
-```js
-function Circle(radius){
-    this.radius = radius; 
-    this.draw = function(){
-        console.log('drawing')
-    }
-}
-
-Circle.call({}, 1);  // new Circle(1); 
-Circle.apply({}, [1, 2, 3, 4])
-
-const another = new Circle(2); 
-```
-
-</details>
-
 
 <details>
 <summary> example call, apply, bind </summary>
