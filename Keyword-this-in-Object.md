@@ -81,7 +81,8 @@ const john = {
     sayHello: function (style, timeOfDay) {
 
         if (style === 'formal') {
-            console.log(`Добрый ${timeOfDay}, дамы и господа! Меня зовут ${this.name}. Мне ${this.age}. Я работаю ${this.job}`)
+            console.log(`Добрый ${timeOfDay}, дамы и господа! Меня зовут ${this.name}. Мне ${this.age}. 
+                         Я работаю ${this.job}`)
         }
         if (style === 'friendly') {
             console.log(`Здарова, ребята! Отличный ${timeOfDay}! Я ${this.name}. Мне ${this.age}. Я ${this.job}`)
