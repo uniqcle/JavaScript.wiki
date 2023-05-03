@@ -19,7 +19,7 @@
 <summary> Object Oriented JS </summary> 
 
   - [```{}```](https://github.com/uniqcle/JavaScript/wiki/Object), [```this```, ```call```, ```apply```, ```bind```](https://github.com/uniqcle/JavaScript/wiki/Keyword-this-in-Object)
-  - [```prototypes```](https://github.com/uniqcle/JavaScript/wiki/Prototypes)
+  - [```prototype```](https://github.com/uniqcle/JavaScript/wiki/Prototypes)
   - [Ineheritance](https://github.com/uniqcle/JavaScript/wiki/Inheritance)
   - [ES6 Classes](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes)
   - [```...spread```, ```...rest```](https://github.com/uniqcle/JavaScript/wiki/spread,-rest)
