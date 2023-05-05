@@ -53,7 +53,7 @@ counter.getCounter(); // 12
 console.log(counter.getCounter())
 ```
 
-</detail>
+</details>
 
 
 <details>
