@@ -54,3 +54,73 @@ console.log(counter.getCounter())
 ```
 
 </detail>
+
+
+<details>
+<summary> pattern MVC </summary>
+
+```html
+<script src="./model.js" type="module"></script>
+<script src="./view.js" type="module"></script>
+<script src="./controller.js" type="module"></script>
+```
+
+> ```model.js```
+
+```js
+export default {
+    counter: 0,
+    increase: function () {
+        this.counter += 1;
+    },
+    decrease: function () {
+        this.counter -= 1;
+    },
+    reset: function () {
+        this.counter = 0;
+    }
+}
+```
+
+> ```view.js```
+
+```js
+export default {
+    input: document.querySelector('#input'),
+
+    update: function (counter) {
+        this.input.value = counter
+    }
+}
+```
+
+> ```controller.js```
+
+```js
+import model from './model.js'
+import view from './view.js'
+
+const btnMinus = document.querySelector('#btnMinus');
+const btnReset = document.querySelector('#btnReset');
+const btnPlus = document.querySelector('#btnPlus');
+
+view.update(model.counter);
+
+btnPlus.addEventListener('click', function () {
+    model.increase();
+    view.update(model.counter)
+})
+
+btnMinus.addEventListener('click', function () {
+    model.decrease();
+    view.update(model.counter)
+})
+
+btnReset.addEventListener('click', function () {
+    model.reset();
+    view.update(model.counter)
+})
+```
+
+</details>
+
