@@ -1,4 +1,5 @@
-### module
+<details>
+<summary> pattern module </summary>
 
 ```js
 let counter = (function () {
@@ -51,3 +52,5 @@ counter.getCounter(); // 12
 
 console.log(counter.getCounter())
 ```
+
+</detail>
