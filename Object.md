@@ -418,6 +418,7 @@ person.fullNameSample = 'John Doe'; // set
 console.log (person.fullNameSample );  // get
 ```
 
+
 <details>
 <summary>Stopwatch</summary>
 
