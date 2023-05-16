@@ -20,7 +20,7 @@
 
   - [```{}```](https://github.com/uniqcle/JavaScript/wiki/Object), [```this```](https://github.com/uniqcle/JavaScript/wiki/Keyword-this-in-Object), [```prototype```](https://github.com/uniqcle/JavaScript/wiki/Prototypes)
   - [ES6 Classes](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes)
-  - [```desctructing```](https://github.com/uniqcle/JavaScript/wiki/destructuring,-spread,-rest#destructuring), [```...spread```](), [```...rest```]()
+  - [```desctructing```](https://github.com/uniqcle/JavaScript/wiki/destructuring,-spread,-rest#destructuring), [```...spread```](https://github.com/uniqcle/JavaScript/wiki/destructuring,-spread,-rest#spread), [```...rest```]()
   - [Patterns](https://github.com/uniqcle/JavaScript/wiki/Patterns)
 
 </details>
