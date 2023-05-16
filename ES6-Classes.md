@@ -1,4 +1,6 @@
-* [```class```](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes#class)
+* [объявление класса](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes#%D0%BE%D0%B1%D1%8A%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B0)
+* [наследование]()
+* [class expressions "подмешиваем" функциональность в класс]()
 * [```module.exports```](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes#commonjs-modules)
 * [ES6 Modules](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes#es6-modules)
 
@@ -257,7 +259,7 @@ console.log(arr.clear()); // [3, 7]
 class Point3D extends (() => Point2D)() {}
 ```
 
-### Class expressions
+### class expressions
 
 > "подмешиваем" функциональность в класс
 
