@@ -67,37 +67,6 @@ console.log(height); //170
 console.log(grade); //[ 'adf', 'zzz', 123 ]
 ```
 
-<details>
-<summary>rest example</summary>
-
-```js
-const alphabet = ['A', 'B', 'C', 'D', 'E', 'F']; 
-const numbers = ['1', '2', '3', '4', '5', '6']; 
-
-//deprecated old
-// const a = alphabet[0]; 
-// const b = alphabet[1]; 
-
-//new
-const [a, b, c, ...rest] = alphabet; 
-
-console.log(a, b, c, rest); //A B C [ 'D', 'E', 'F' ]
-```
-
-</details>
-
-
-<details>
-<summary>Combine arrays</summary>
-
-```js
-//const newArr = alphabet.concat(numbers);  //deprecated
-const newArr = [...alphabet, ...numbers];
-
-console.log(newArr); //['A', 'B', 'C', 'D', 'E', 'F', '1', '2', '3', '4', '5', '6' ]
-```
-
-</details>
 
 <details>
 <summary>Destructuring in functions</summary>
@@ -155,36 +124,6 @@ console.log(secondName, city) //Sally Somewhere else
 
 </details>
 
-<details>
-<summary>Combining objects</summary>
-
-```js
-const personOne = {
-    name: 'Kyle', 
-}
-
-const personTwo = {
-    name: 'Sally', 
-    age: 32, 
-    favoriteFood: 'lemon', 
-    address: {
-        city: 'Somewhere else', 
-        state: 'Another one of them'
-    }
-}
-
-
-const personThree = {...personOne, ...personTwo}
-
-// {
-//     name: 'Sally',
-//     age: 32,
-//     favoriteFood: 'lemon',
-//     address: { city: 'Somewhere else', state: 'Another one of them' }
-//   }
-```
-
-</details>
 
 <details>
 <summary>Desctructing objects in functions </summary>
@@ -214,6 +153,84 @@ function printUser({name, age, favoriteFood}){
 }
     
 printUser(personTwo); //Name is : Sally. Age is 32. Food is lemon
+```
+
+</details>
+
+
+### Оператор spread
+
+```js
+// Преобразует массив с значениями в аргументы, в вызове функции.
+// ----------------------------- ES5 -----------------------------
+
+// Есть массив с числами, надо посчитать сумму всех элементов массива
+var numbers = [18, 30, 12, 21];
+
+// Есть функция которая принимает 4 значения и возвращает их сумму
+function calcSum(a, b, c, d) {
+    return a + b + c + d;
+}
+
+// Как запустить функцию calcSum() для массива numbers
+// ES5
+var sumES5 = calcSum.apply(null, numbers);
+console.log(sumES5); // 81
+
+// ----------------------------- ES6 -----------------------------
+
+var numbers = [18, 30, 12, 21];
+function calcSum(a, b, c, d) {
+    return a + b + c + d;
+}
+
+const sumES6 = calcSum(...numbers);
+console.log(sumES6); // 81
+
+
+// ---------------- Spread - объединение массивов ----------------
+
+const familySmith = ["John", "Jane", "Mark"];
+const familyMiller = ["Mary", "Bob", "Ann"];
+const bigFamily = [...familySmith, "Emily", ...familyMiller];
+console.log(bigFamily);
+
+
+// ----------------------- Пример с нодами -----------------------
+
+const header = document.querySelector("h1");
+const boxes = document.querySelectorAll(".box");
+const allElements = [header, ...boxes];
+console.log(allElements);
+```
+
+<details>
+<summary>Combining objects</summary>
+
+```js
+const personOne = {
+    name: 'Kyle', 
+}
+
+const personTwo = {
+    name: 'Sally', 
+    age: 32, 
+    favoriteFood: 'lemon', 
+    address: {
+        city: 'Somewhere else', 
+        state: 'Another one of them'
+    }
+}
+
+
+const personThree = {...personOne, ...personTwo}
+
+// {
+//     name: 'Sally',
+//     age: 32,
+//     favoriteFood: 'lemon',
+//     address: { city: 'Somewhere else', state: 'Another one of them' }
+//   }
 ```
 
 </details>
