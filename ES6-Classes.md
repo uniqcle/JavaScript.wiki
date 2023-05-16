@@ -147,6 +147,113 @@ const c = new Circle({
 
 </details>
 
+
+### Наследование
+
+<details>
+<summary> ES5 </summary>
+
+```js
+// Сделаем наследование.
+// Создаем класс Person.
+// Далее создаем класс Athlete и наследуем его от класса Person.
+// Создаем объект с помощью класса Athelete.
+
+// ------------------------- ES5 --------------------------
+function PersonES5 (name, yearOfBirth, job) {
+    this.name = name;
+    this.yearOfBirth = yearOfBirth;
+    this.job = job;
+}
+
+PersonES5.prototype.calculateAge = function () {
+    var age = new Date().getFullYear() - this.yearOfBirth;
+    console.log(age);
+}
+
+function AthleteES5(name, yearOfBirth, job, olympicGames, medals){
+    // Вызываем конструктор родительского класса
+    // чтобы он сработал для нового объекта класса Athlete,
+    // а не для класса Person
+    PersonES5.call(this, name, yearOfBirth, job);
+
+    this.olympicGames = olympicGames;
+    this.medals = medals;
+}
+
+// Чтобы создать корректную цепочку прототипирования,
+// необходимо использовать Object.create()
+// Object.create позволяет нам вручную задать протип
+// для создаваемого объекта
+// И нам нужно в прототипе у класса AthleteES5
+// установить прототип класса PersonES5. Чтобы они были соединены.
+AthleteES5.prototype = Object.create(PersonES5.prototype);
+
+AthleteES5.prototype.wonMedal = function(){
+    this.medals++;
+    console.log(this.medals);
+}
+
+var johnAthleteES5 = new AthleteES5("John", 1992, "athlete", "swimming", 10);
+console.log(johnAthleteES5);
+
+johnAthleteES5.calculateAge();
+johnAthleteES5.wonMedal();
+```
+
+</details>
+
+```js
+// ------------------------- ES6 --------------------------
+
+class PersonES6 {
+    constructor(name, yearOfBirth, job) {
+        this.name = name;
+        this.yearOfBirth = yearOfBirth;
+        this.job = job;
+    }
+    calculateAge() {
+        const age = new Date().getFullYear() - this.yearOfBirth;
+        console.log(age);
+    }
+}
+
+class AthleteES6 extends PersonES6 {
+    constructor(name, yearOfBirth, job, olympicGames, medals){
+        super(name, yearOfBirth, job);
+        this.olympicGames = olympicGames;
+        this.medals = medals;
+    }
+    wonMedal() {
+        this.medals++;
+        console.log(this.medals);
+    }
+}
+
+const johnAthleteES6 = new AthleteES6("John", 1992, "athlete", "swimming", 10);
+console.log(johnAthleteES6);
+
+johnAthleteES6.calculateAge();
+johnAthleteES6.wonMedal();
+```
+
+
+```js
+class ExtArray extends Array {
+  clear() {
+    return this.filter((el) => el);
+  }
+}
+const arr = new ExtArray(3, null, 7, undefined, '');
+console.log(arr.clear()); // [3, 7]
+```
+
+после ```extends``` допускается использовать выражение:
+
+```js
+class Point3D extends (() => Point2D)() {}
+```
+
 ### Class expressions
 
 > "подмешиваем" функциональность в класс
@@ -210,24 +317,6 @@ const blackTea = new Tea(1.5);
 ```
 
 </details>
-
-### Extended 
-
-```js
-class ExtArray extends Array {
-  clear() {
-    return this.filter((el) => el);
-  }
-}
-const arr = new ExtArray(3, null, 7, undefined, '');
-console.log(arr.clear()); // [3, 7]
-```
-
-после ```extends``` допускается использовать выражение:
-
-```js
-class Point3D extends (() => Point2D)() {}
-```
 
 
 ### CommonJS Modules
