@@ -39,6 +39,42 @@ el.textContent = colors[0];
 > ```Array.from(arrayLike[, mapFn[, thisArg]])``` создаёт новый экземпляр Array из массивоподобного или итерируемого объекта.
 
 ```js
+// ----------------- 1 вариант с ES5-----------------
+ 
+const boxes = document.querySelectorAll(".box");
+console.log(boxes);
+
+// ES5
+var boxesES5 = Array.prototype.slice.call(boxes);
+console.log(boxesES5);
+
+boxesES5.forEach(function(item){
+    item.style.backgroundColor = "#00cec9";
+})
+ 
+
+// ----------------- 2 вариант с ES6 -----------------
+ 
+const boxes = document.querySelectorAll(".box");
+console.log(boxes);
+
+const boxesES6 = Array.from(boxes);
+console.log(boxesES6);
+
+Array.from(boxes).forEach(item => item.style.backgroundColor = "#00cec9")
+ 
+
+// ----------------------- String example -----------------------
+ 
+var string = "Hello";
+const arrayFromString = Array.from(string);
+console.log(arrayFromString);
+
+// Документация по методу Array.from()
+// https://developer.mozilla.org/ru/docs/Web/JavaScript/Reference/Global_Objects/Array/from
+```
+
+```js
 const arr = [1,23,4,5,5,6,7,8];
 
 const newArr = Array.from(arr, item => item * 2); // 2, 46,  8, 10, 10, 12, 14, 16
