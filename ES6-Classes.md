@@ -80,7 +80,6 @@ const animal = new Animal({
     age: 2, 
     hasTail: true
 }); 
-
 ```
 
 </details>
@@ -210,7 +209,7 @@ const greenTea = new Tea(2);
 const blackTea = new Tea(1.5);
 ```
 
-<details>
+</details>
 
 ### Extended 
 
