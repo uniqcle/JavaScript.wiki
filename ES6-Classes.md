@@ -204,7 +204,7 @@ johnAthleteES5.wonMedal();
 </details>
 
 ```js
-// ------------------------- ES6 --------------------------
+// ES6
 
 class PersonES6 {
     constructor(name, yearOfBirth, job) {
@@ -237,6 +237,8 @@ johnAthleteES6.calculateAge();
 johnAthleteES6.wonMedal();
 ```
 
+<details>
+<summary> расширение стандартных классов Array </summary>
 
 ```js
 class ExtArray extends Array {
@@ -247,6 +249,8 @@ class ExtArray extends Array {
 const arr = new ExtArray(3, null, 7, undefined, '');
 console.log(arr.clear()); // [3, 7]
 ```
+
+</details>
 
 после ```extends``` допускается использовать выражение:
 
