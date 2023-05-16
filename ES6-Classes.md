@@ -1,6 +1,6 @@
 * [объявление класса](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes#%D0%BE%D0%B1%D1%8A%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B0)
 * [наследование](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes#%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)
-* [class expressions]()
+* [class expressions](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes#class-expressions)
 * [```module.exports```](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes#commonjs-modules)
 * [ES6 Modules](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes#es6-modules)
 
