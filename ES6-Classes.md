@@ -150,6 +150,8 @@ const c = new Circle({
 
 ### Class expressions
 
+> "подмешиваем" функциональность в класс
+
 ```js
 //Вовзращает ф-ию конструктор
 const Employee = class {
@@ -165,8 +167,7 @@ const Employee = class {
 
 const manager = new Employee('alex', 100)
 
-//Можно написать метды, которые "подмешивают" некот. функиональность в класс. 
-
+//Можно написать методы, которые "подмешивают" некот. функциональность в класс. 
 const withToString = Base => {
     return class extends Base {
         toString() {
@@ -179,6 +180,9 @@ const withToString = Base => {
 const PersonStringEmployee = withToString(Employee)//новый класс
 let person = new PersonStringEmployee('Andrey', 300)
 ```
+
+<details>
+<summary> возвращаем новый класс, расширенный от Base с указанной скидкой </summary>
 
 ```js
 // класс присвоили переменной Drink
@@ -205,6 +209,8 @@ const Tea = drinkWithDiscount(Drink, 0.8);
 const greenTea = new Tea(2);
 const blackTea = new Tea(1.5);
 ```
+
+<details>
 
 ### Extended 
 
