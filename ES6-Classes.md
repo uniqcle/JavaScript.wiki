@@ -2,10 +2,12 @@
 * [```module.exports```](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes#commonjs-modules)
 * [ES6 Modules](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes#es6-modules)
 
-### ```class```
+### Объявление класса
+
+<details>
+<summary>ES5</summary>
 
 ```js
-//ES5
 function PersonES5(name, yearOfBirth, job){
     this.name = name;
     this.yearOfBirth = yearOfBirth;
@@ -20,7 +22,11 @@ PersonES5.prototype.calculateAge = function(){
 var johnES5 = new PersonES5("John", 1992, "Designer");
 console.log(johnES5);
 johnES5.calculateAge();
+```
 
+</details>
+
+```js
 //ES6
 class PersonES6 {
     constructor(name, yearOfBirth, job){
@@ -50,6 +56,9 @@ johnES6.calculateAge();
 // Классы могут содержать только методы, но не свойства
 ```
 
+<details>
+<summary> передача в конструктор объекта </summary>
+
 ```js
 class Animal{
     static legs = 'ANIMAL'; 
@@ -73,6 +82,8 @@ const animal = new Animal({
 }); 
 
 ```
+
+</details>
 
 <details>
 <summary> Class Component </summary>
