@@ -205,7 +205,6 @@ johnAthleteES5.wonMedal();
 
 ```js
 // ES6
-
 class PersonES6 {
     constructor(name, yearOfBirth, job) {
         this.name = name;
