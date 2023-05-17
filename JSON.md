@@ -1,8 +1,3 @@
-- [JSON Structure](https://github.com/uniqcle/JavaScript/wiki/JSON#json-structure)
-- [JSON Methods](https://github.com/uniqcle/JavaScript/wiki/JSON#json-methods) ```JSON.parse()```, ```JSON.stringify()``` 
-- JSONP
- 
-
 ## JSON Structure
 
 ```JSON Placeholder```   ```https://jsonplaceholder.typicode.com/```
@@ -120,3 +115,23 @@ JSON может принимать форму любого типа данных
 В отличие от кода JavaScript, в котором свойства объекта могут не оборачиваться в двойные кавычки, 
 в JSON в качестве свойств могут использоваться только строки обернутые в двойные кавычки.
 ``` 
+
+```js
+// ----------------------------------------------
+// 5.Ограничения. JSON не кодирует функции и методы в объектах.
+// Они будут пропущены.
+// ----------------------------------------------
+ 
+const personWithMethod = {
+    name: "John",
+    age: 26,
+    isMarried: true,
+    sayHello: function () {
+        console.log("Hello!");
+    }
+}
+
+const jsonFromObj = JSON.stringify(personWithMethod);
+// Метод sayHello был пропущен и не попал в JSON строку
+console.log(jsonFromObj);
+```
