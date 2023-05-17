@@ -135,3 +135,40 @@ const jsonFromObj = JSON.stringify(personWithMethod);
 // Метод sayHello был пропущен и не попал в JSON строку
 console.log(jsonFromObj);
 ```
+
+<details>
+<summary> Скопируем объект с вложенными объектами и массивами через JSON </summary>
+
+```js
+const personNested = {
+    name: "John",
+    age: 26,
+    profesion: "Programmer",
+    isMarried: true,
+    skills: ["JavaScript", "PHP", "HTML", "CSS"],
+    projects: [
+        {
+            projectName: "Online Cinema",
+            year: 2020,
+            company: "Yandex"
+        },
+        {
+            projectName: "Pizza Shop",
+            year: 2020,
+            company: "Dodo pizza"
+        }
+    ]
+}
+
+const personNested2 = JSON.parse(JSON.stringify(personNested))
+
+console.log(personNested);
+console.log(personNested2);
+
+
+console.log(personNested === personNested2);
+console.log(personNested.skills === personNested2.skills); // Массивы не равны
+console.log(personNested.projects[0] === personNested2.projects[0]); // Объекты в массиве в объекте - не равны
+```
+
+</details>
