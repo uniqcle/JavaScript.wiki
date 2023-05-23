@@ -34,3 +34,9 @@ console.log(url.origin);    // https://developer.mozilla.org
 ```
 
 ```URLSearchParams``` — это класс, предоставляющий удобное API для формирования строки поисковых параметров, которую потом можно использовать для формирования полного адреса.
+
+```js
+// Получаем id из адресной строки
+const paramsFromUrl = new URLSearchParams(location.search)
+const id = parseInt(paramsFromUrl.get('id'));
+```
