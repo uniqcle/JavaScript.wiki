@@ -341,7 +341,6 @@ loadImage(url1)
 <summary>пример кода на промисах</summary>
 
 ```js
-```js
 // Через переменную окружения передать строку, записать в файл
 // прочитать файл, посчитать кол-во слов в файле и записатьих в новый файл
 // count.txt, затем удалить первый файл. 
@@ -375,7 +374,6 @@ writeFileAsync(pathFile, text)
     .then(count => writeFileAsync(path.resolve(__dirname, 'fs_count.txt'), `Кол-во слов ${count}`))
     .then(() => deleteFileAsync(pathFile))
     .then(data => console.log(data))
-```
 ```
 
 </details> 
