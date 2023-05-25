@@ -3,9 +3,162 @@
 - [```fetch```](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-JS#fetch)
 - [```async```/```await```](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-JS#asyncawait)
 
+### Синхронный и Асинхронный код в JavaScript
+
 > ```Асинхронная задача``` - это задача, которая не понятно когда будет выполнена. Через 1сек, через 1час или же вообще не выполнена. 
 
-## ```promise```
+<details>
+<summary>Обозначение проблемы</summary>
+
+```js
+// Есть три функции. Каждая из которых выполняет определенные действия.
+// Выводит информацию в консоль.
+
+function functionFirst() {
+    console.log("functionFirst");
+}
+
+function functionSecond() {
+    console.log("functionSecond");
+}
+
+function functionThird() {
+    console.log("functionThird");
+}
+
+// Запустим все три функции по очереди
+
+functionFirst();
+functionSecond();
+functionThird();
+
+// В консоли увидим поочередный вывод
+// functionFirst
+// functionSecond
+// functionThird
+```
+
+</details>
+
+
+<details>
+<summary>Добавим задержку</summary>
+
+```js
+function functionFirst() {
+    console.log("functionFirst");
+}
+
+function functionSecond(){
+    setTimeout(function(){
+        console.log("functionSecond");
+    }, 1000);
+}
+
+function functionThird() {
+    console.log("functionThird");
+}
+
+functionFirst();
+functionSecond();
+functionThird();
+
+// В консоли увидим поочередный вывод
+// functionFirst
+// functionThird
+// functionSecond
+```
+
+</details>
+
+
+<details>
+<summary>Ко всем функциям</summary>
+
+```js
+function functionFirst() {
+    setTimeout(function () {
+        console.log("functionFirst");
+    }, 1500);
+}
+
+function functionSecond() {
+    setTimeout(function () {
+        console.log("functionSecond");
+    }, 1000);
+}
+
+function functionThird() {
+    setTimeout(function () {
+        console.log("functionThird");
+    }, 500);
+}
+
+functionFirst();
+functionSecond();
+functionThird();
+
+// В консоли увидим поочередный вывод
+// functionThird
+// functionSecond
+// functionFirst
+```
+
+</details>
+
+
+<details>
+<summary>Решение задачи на callback функциях</summary>
+
+```js
+function functionFirst(callback){
+    setTimeout(function(){
+        console.log("functionFirst");
+        callback();
+    }, 1500);
+}
+
+function functionSecond(callback) {
+    setTimeout(function () {
+        console.log("functionSecond");
+        callback();
+    }, 1000);
+}
+
+function functionThird(callback) {
+    setTimeout(function () {
+        console.log("functionThird");
+        callback();
+    }, 500);
+}
+
+console.log("Start!");
+
+functionFirst(function(){
+    console.log("Text from callback function");
+
+    functionSecond(function(){
+        console.log("Text from second callback");
+        
+        functionThird(function(){
+            console.log("Callback in Third function");
+        });
+    });
+});
+
+console.log("Final");
+
+// В консоли увидим корректный требуемый  вывод
+// functionFirst
+// functionSecond
+// functionThird
+```
+
+</details>
+
+
+
+### ```promise```
 
 > Объект ```Promise``` используется для отложенных и асинхронных вычислений. ```const promise = new Promise((res, rej) => {...});```
 
