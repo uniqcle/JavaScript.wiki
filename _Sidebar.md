@@ -22,7 +22,7 @@
   - [ES6 Classes](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes)
   - [```desctructing```](https://github.com/uniqcle/JavaScript/wiki/destructuring,-spread,-rest#destructuring), [```...spread```](https://github.com/uniqcle/JavaScript/wiki/destructuring,-spread,-rest#spread), [```...rest```](https://github.com/uniqcle/JavaScript/wiki/destructuring,-spread,-rest#rest)
   - [Patterns](https://github.com/uniqcle/JavaScript/wiki/Patterns)
-  - [Asynchronous JS](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-JS)
+  - [promise, ```async/await```](https://github.com/uniqcle/JavaScript/wiki/promise,-async-await)
   - [Regular Expressions](https://github.com/uniqcle/JavaScript/wiki/Regular-Expressions)
 
 </details>
