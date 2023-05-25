@@ -21,8 +21,8 @@
   - [```{}```](https://github.com/uniqcle/JavaScript/wiki/Object), [```this```](https://github.com/uniqcle/JavaScript/wiki/Keyword-this-in-Object), [```prototype```](https://github.com/uniqcle/JavaScript/wiki/Prototypes)
   - [ES6 Classes](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes)
   - [```desctructing```](https://github.com/uniqcle/JavaScript/wiki/destructuring,-spread,-rest#destructuring), [```...spread```](https://github.com/uniqcle/JavaScript/wiki/destructuring,-spread,-rest#spread), [```...rest```](https://github.com/uniqcle/JavaScript/wiki/destructuring,-spread,-rest#rest)
-  - [promise, ```async/await```](https://github.com/uniqcle/JavaScript/wiki/promise,-async-await)
-  - [Regular Expressions](https://github.com/uniqcle/JavaScript/wiki/Regular-Expressions)
+  - [```new Promise()```, ```async/await```](https://github.com/uniqcle/JavaScript/wiki/promise,-async-await)
+  - [```new RegExp()```](https://github.com/uniqcle/JavaScript/wiki/Regular-Expressions)
   - [Patterns](https://github.com/uniqcle/JavaScript/wiki/Patterns)
 
 </details>
