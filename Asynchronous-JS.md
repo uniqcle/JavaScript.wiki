@@ -175,15 +175,18 @@ const functionFirstObject = new Promise(function (resolve, reject) {
 }).catch(function (error) {
     console.log('Error function' + error) // Error function404
 });
+```
 
+```js
 // Пример 2. Функция которая возвращает промис 
 // (на примере ф-ии)
 function functionFirst() {
 
     return new Promise(function (resolve, reject) {
-
+        console.log('functionFirst')
+        
         setTimeout(function () {
-            console.log('functionFirst')
+            
             const result = true;
             if (result) {
                 resolve(888);
