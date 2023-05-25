@@ -111,47 +111,44 @@ functionThird();
 <summary>Решение задачи на callback функциях</summary>
 
 ```js
-function functionFirst(callback){
-    setTimeout(function(){
-        console.log("functionFirst");
+function functionFirst(callback) {
+    setTimeout(function () {
+        console.log('functionFirst')
         callback();
-    }, 1500);
+    }, 1500)
 }
 
 function functionSecond(callback) {
     setTimeout(function () {
-        console.log("functionSecond");
-        callback();
-    }, 1000);
+        console.log('functionSecond')
+        callback()
+    }, 1000)
 }
 
 function functionThird(callback) {
     setTimeout(function () {
-        console.log("functionThird");
-        callback();
-    }, 500);
+        console.log('functionThird')
+        callback()
+    }, 500)
 }
 
-console.log("Start!");
+functionFirst(function () {
+    console.log('callback from functionFirst')
 
-functionFirst(function(){
-    console.log("Text from callback function");
+    functionSecond(function () {
+        console.log('callback from functionSecond')
 
-    functionSecond(function(){
-        console.log("Text from second callback");
-        
-        functionThird(function(){
-            console.log("Callback in Third function");
-        });
-    });
-});
-
-console.log("Final");
-
-// В консоли увидим корректный требуемый  вывод
+        functionThird(function () {
+            console.log('callback from functionThird')
+        })
+    })
+})
 // functionFirst
+// callback from functionFirst
 // functionSecond
+// callback from functionSecond
 // functionThird
+// callback from functionThird
 ```
 
 </details>
