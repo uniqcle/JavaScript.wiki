@@ -157,110 +157,50 @@ functionFirst(function () {
 
 ### ```promise```
 
-> Объект ```Promise``` используется для отложенных и асинхронных вычислений. ```const promise = new Promise((res, rej) => {...});```
-
 ```js
-const promise = new Promise((res, rej) => {
-    console.log('setTimeout started'); 
-    setTimeout(()=> {
-        console.log('setTimeout ended'); 
-        if(true){
-            res({
-                status1: 'result 1'
-            });
+// Пример 1. Создаем объект с промисом (на примере объекта)
+const functionFirstObject = new Promise(function (resolve, reject) {
+    setTimeout(function () {
+        console.log('functionFirstObject')
+        const result = false;
+
+        if (result) {
+            resolve(777); // вычисленные данные
         } else {
-            rej(new Error("время вышло!"));
-            //rej('promise failed'); 
+            reject(404); // данные об ошибке
         }
-         
-    }, 2000); 
-}); 
+    }, 1500);
+}).then(function (data) {
+    console.log('Success! Second step' + data) // Success! Second step777
+}).catch(function (error) {
+    console.log('Error function' + error) // Error function404
+});
 
-promise.
-        then( 
-            (data) => { 
-                return new Promise((res, rej) => {
-                    res({ status2: data['status1'] + ' result 2'}); 
-            })}
-         )
-        .then( data => console.log(data) )    
-        .catch( 
-            //(error) => console.log(error) 
-            // error => console.log(error)
-            function(error){
-                console.log(error)
+// Пример 2. Функция которая возвращает промис 
+// (на примере ф-ии)
+function functionFirst() {
+
+    return new Promise(function (resolve, reject) {
+
+        setTimeout(function () {
+            console.log('functionFirst')
+            const result = true;
+            if (result) {
+                resolve(888);
+            } else {
+                reject(405);
             }
-            )
-        .finally( () => console.log('Независимо от того что что выпало then/catch'));    
-```
-
-<details>
-<summary>setTimeout()</summary>
-
-```js
-console.log('Request data...'); 
-
-// setTimeout(() => {
-//     console.log('Preparing data...');
-//     var backData = {
-//         server: "aws", 
-//         port: 234
-//     }
-    
-//     setTimeout( ()=> {
-//         backData.modified = 'test'; 
-//         console.log('Recieved data...', backData); 
-//     }, 2000); 
-// }, 2000); 
-
-const p = new Promise( (res, rej) => {
-    setTimeout(()=>{
-        console.log('Preparing data...')
-        data = {
-            server: "aws", 
-            port: 3000
-        }
-        res(data); 
-    }, 2000); 
-}); 
-
-p
-    .then( (data) => {
-        console.log(data)
-        return data; 
-    } )
-    .then((clientData) => {
-      return new Promise((res, rej) => {
-          setTimeout(() => {
-              console.log('Modified data...')
-              clientData.modified = true; 
-              res(clientData)
-          }, 2000); 
-      }); 
-    })
-    .then((clientData) => console.log(clientData))
-    .catch( err => console.error('Error: ', err) );
-```
- 
-</details>
-
-<details>
-<summary> sleep </summary>
-
-```js
-const sleep = (ms) => {
-    return new Promise(resolve => {
-        setTimeout(() => {
-            resolve(); 
-        }, ms); 
+        }, 1000)
     })
 }
 
-sleep(2000).then( () => console.log('After 2 sec') );
-sleep(3000).then( () => console.log( 'After 3 sec') );  
+functionFirst().then(function (data) {
+    console.log('next function' + data)
+}).catch(function (data) {
+    console.log('next error' + data)
+})
 ```
-
-</details>
+ 
 
 <details>
 <summary>Загрузка картинок по очереди</summary>
