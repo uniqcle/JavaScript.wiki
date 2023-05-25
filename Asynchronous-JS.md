@@ -1,7 +1,3 @@
-- [```promise```](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-JS#promise)
-- [```Promise.all()``` / ```Promise.race()```](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-JS#promiseall--promiserace)
-- [```fetch```](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-JS#fetch)
-- [```async```/```await```](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-JS#asyncawait)
 
 ### Синхронный и Асинхронный код в JavaScript
 
@@ -155,7 +151,7 @@ functionFirst(function () {
 
 
 
-### ```promise```
+### Промисы ```new Promise()```
 
 ```
 Промис это объект, обертка для функции с асинхронным кодом. Данный объект выполняет переданный в него код,
@@ -344,7 +340,7 @@ loadImage(url1)
  
 
 
-## ```async```/```await```
+### Асинхронные функции ```async```/```await```
 
 ```js
 console.log('start')
