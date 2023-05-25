@@ -210,6 +210,67 @@ functionFirst().then(function (data) {
 })
 ```
  
+<details>
+<summary>Решение задачи на промисах</summary>
+
+```js
+function functionFirst() {
+    return new Promise(function (resolve, reject) {
+        setTimeout(function () {
+            console.log('functionFirst')
+
+            const result = true;
+            if (result) {
+                resolve();
+            } else {
+                reject('first');
+            }
+        }, 1500)
+    })
+}
+
+function functionSecond() {
+    return new Promise(function (resolve, reject) {
+        setTimeout(function () {
+            console.log('functionSecond' + arguments.callee.name)
+
+            const result = false;
+            if (result) {
+                resolve();
+            } else {
+                reject('second');
+            }
+        }, 1000)
+    })
+}
+
+function functionThird() {
+    return new Promise(function (resolve, reject) {
+        setTimeout(() => {
+            console.log('functionThird')
+
+            const result = true;
+            if (result) {
+                resolve();
+            } else {
+                reject('third');
+            }
+        }, 500)
+    })
+}
+
+functionFirst().then(() => {
+    return functionSecond();
+}).then(() => {
+    return functionThird();
+}).then(() => {
+    console.log('next code...')
+}).catch((nameFunction) => {
+    console.log('Error in ' + nameFunction)
+})
+```
+
+</details>
 
 <details>
 <summary>Загрузка картинок по очереди</summary>
@@ -281,70 +342,63 @@ loadImage(url1)
 </details>
 
  
-### ```Promise.all()``` / ```Promise.race()```
 
-```js
-const delay = (ms) => {
-    return new Promise((res, rej) => {
-        setTimeout(() => {
-            res('Выполнилось за ' + ms); 
-        }, ms); 
-    }); 
-}
 
-// delay(2000).then((data) => console.log(data));  
-// delay(4000).then((data) => console.log(data)); 
-
-// Выполняется когда все промисы выполнятся
-Promise.all([delay(2000), delay(4000) ])
-    // .then( (data) => console.log(data) ); 
-    .then(() => console.log('Выполнилось за 2 промиса') );
-
-// Выполняется тогда, когда выполняется самый первый промис
-Promise.race([delay(2000), delay(4000)])
-    .then(data => console.log(data) );  
-```
-
-<details>
-<summary>.all .allSettled .race .resolve .reject </summary>
+## ```async```/```await```
 
 ```js
 console.log('start')
 
-const promise1 = new Promise((res, rej) => {
-    setTimeout(() => {
-        res( '1' )
-        //rej(new Error('my error'))
-    }, 1000); 
-}); 
+async function asyncFunc(){
 
-const promise2 = new Promise((res, rej) => {
-    setTimeout(() => {
-        //res( '2' )
-        rej(new Error('my error'))
-    }, 2000);
-}); 
+  const promise = new Promise((res, rej) => {
+      setTimeout(() => {
+          res( '1' )
+          //rej(new Error('my error'))
+          //throw new Error('Ошибка')
+      }, 1000);
+  });
 
-const promise3 = new Promise((res, rej) => {
-    setTimeout(() => {
-        res( '3' )
-    }, 3000);
-}); 
+  try{
+      // await ожидает выполнение промиса, аналогия с then
+      const result = await promise;
+      console.log(result + 2)
+      return result;
+  } catch (error){
+      console.error(error);
+  }
 
-Promise
-    //.all([promise1, promise2, promise3]) // должно быть завершение всех промисов
-    //.allSettled([promise1, promise2, promise3]) // даже если в к-л промисе ошибка
-    //.race([promise1, promise2, promise3]) // ждем самый бытсрый промис
-    //.resolve(10) // завершить промис успешно с переданным значением
-    .reject(new Error('Ошибка')) // Завершить с ошибкой и передать ошибку
-    .then( data => console.log (data))
-    .catch(error => console.error(error)); 
+}
 
+asyncFunc()
+    .then( data => console.log(data))
 
 console.log('end')
 ```
 
-</details> 
+<details>
+<summary>async fetch</summary>
+
+```js
+async function asyncFetch(){
+    // fetch('https://jsonplaceholder.typicode.com/todos/1')
+    //   .then(response => response.json())
+    //   .then(json => console.log(json))
+   try{
+     const response = await fetch('https://jsonplaceholder.typicode.com/todos/')
+     const json = await response.json();
+     console.log(json)
+   } catch(error){
+      console.error(error)
+   }
+}
+
+asyncFetch();
+```
+
+</details>
+
+
 
 ### ```fetch```
 
@@ -407,60 +461,6 @@ async function fetchAsyncTodo(){
 }
 
 fetchAsyncTodo(); 
-```
-
-</details>
-
-## ```async```/```await```
-
-```js
-console.log('start')
-
-async function asyncFunc(){
-
-  const promise = new Promise((res, rej) => {
-      setTimeout(() => {
-          res( '1' )
-          //rej(new Error('my error'))
-          //throw new Error('Ошибка')
-      }, 1000);
-  });
-
-  try{
-      // await ожидает выполнение промиса, аналогия с then
-      const result = await promise;
-      console.log(result + 2)
-      return result;
-  } catch (error){
-      console.error(error);
-  }
-
-}
-
-asyncFunc()
-    .then( data => console.log(data))
-
-console.log('end')
-```
-
-<details>
-<summary>async fetch</summary>
-
-```js
-async function asyncFetch(){
-    // fetch('https://jsonplaceholder.typicode.com/todos/1')
-    //   .then(response => response.json())
-    //   .then(json => console.log(json))
-   try{
-     const response = await fetch('https://jsonplaceholder.typicode.com/todos/')
-     const json = await response.json();
-     console.log(json)
-   } catch(error){
-      console.error(error)
-   }
-}
-
-asyncFetch();
 ```
 
 </details>
