@@ -16,22 +16,14 @@
  
 
 <details open> 
-<summary> Object Oriented JS </summary> 
+<summary> Object Oriented JS, async JS </summary> 
 
   - [```{}```](https://github.com/uniqcle/JavaScript/wiki/Object), [```this```](https://github.com/uniqcle/JavaScript/wiki/Keyword-this-in-Object), [```prototype```](https://github.com/uniqcle/JavaScript/wiki/Prototypes)
   - [ES6 Classes](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes)
   - [```desctructing```](https://github.com/uniqcle/JavaScript/wiki/destructuring,-spread,-rest#destructuring), [```...spread```](https://github.com/uniqcle/JavaScript/wiki/destructuring,-spread,-rest#spread), [```...rest```](https://github.com/uniqcle/JavaScript/wiki/destructuring,-spread,-rest#rest)
   - [Patterns](https://github.com/uniqcle/JavaScript/wiki/Patterns)
-
-</details>
-
-<details open> 
-<summary> Advanced </summary> 
-
   - [Asynchronous JS](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-JS)
   - [Regular Expressions](https://github.com/uniqcle/JavaScript/wiki/Regular-Expressions)
-  - [Functional Programming](https://github.com/uniqcle/JavaScript/wiki/Functional-Programming)
-  - [Promises](https://github.com/uniqcle/JavaScript/wiki/Promises)
 
 </details>
  
