@@ -1,7 +1,7 @@
 - [Function Declaration](https://github.com/uniqcle/JavaScript/wiki/Functions#function-declaration)
 - [Function-expression](https://github.com/uniqcle/JavaScript/wiki/Functions#function-expression) ```Named```, ```Anonymous```, ```Immediately Called```
 - [Arrow Function](https://github.com/uniqcle/JavaScript/wiki/Functions#arrow-function) ```()=>{}```
-- [Advanced techniques](https://github.com/uniqcle/JavaScript/wiki/Functions#currying)
+- [Function Programming]()
 
 
 ### Function Declaration
@@ -205,7 +205,7 @@ console.log(piped(input))
 
 </details>
 
-### Advanced techniques
+### Function Programming
 
 ### Closure Замыкания
 
