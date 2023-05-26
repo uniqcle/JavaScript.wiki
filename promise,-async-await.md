@@ -547,3 +547,77 @@ codeRun().then((result) => {
 ```
 
 </details>
+
+<details>
+<summary>Обработка ошибок внутри async функции</summary>
+
+```js
+// Обработка ошибок внутри async функции
+function functionFirst() {
+    return new Promise(function (resolve, reject) {
+        setTimeout(function () {
+            console.log('functionFirst')
+
+            const result = true;
+            if (result) {
+                resolve();
+            } else {
+                reject('error from first function');
+            }
+        }, 1500)
+    })
+}
+
+function functionSecond(value) {
+    return new Promise(function (resolve, reject) {
+        setTimeout(function () {
+            console.log('functionSecond')
+
+            const result = false
+            if (result) {
+                resolve();
+            } else {
+                reject('error from second function');
+            }
+        }, 1000)
+    })
+}
+
+function functionThird(value) {
+    return new Promise(function (resolve, reject) {
+        setTimeout(() => {
+            console.log('functionThird')
+
+            const result = true
+            if (result) {
+                resolve();
+            } else {
+                reject('error from third function');
+            }
+        }, 500)
+    })
+}
+
+// аналог запуска через then
+async function codeRun() {
+
+    try {
+        await functionFirst();
+        await functionSecond();
+        await functionThird();
+    } catch (err) {
+        console.log('error from ' + err)
+    }
+}
+
+codeRun().then(() => {
+    console.log('next code after async ')
+});
+
+// functionFirst
+// functionSecond
+// error from error from second function
+// next code after async ok
+```
+
+</details>
