@@ -1,34 +1,18 @@
-<details>
-<summary>async fetch</summary>
-
 ```js
-async function asyncFetch(){
-    // fetch('https://jsonplaceholder.typicode.com/todos/1')
-    //   .then(response => response.json())
-    //   .then(json => console.log(json))
-   try{
-     const response = await fetch('https://jsonplaceholder.typicode.com/todos/')
-     const json = await response.json();
-     console.log(json)
-   } catch(error){
-      console.error(error)
-   }
-}
+// Ajax запросы через Fetch
+// Сайт с курсами валют: https://www.cbr-xml-daily.ru/
 
-asyncFetch();
-```
-
-</details>
-
-
-
-### ```fetch```
-
-```js
-fetch('https://jsonplaceholder.typicode.com/posts/')
-    .then( res => res.json() )         // Получаем ответ от нашего сервиса и применяем метод json
-    .then( data => console.log(data) ) // Получен. данные выводим в консаоль
-    .catch( () => console.log('some error') ); // Если сервис вернет ошибку - отловим в catch
+fetch('https://www.cbr-xml-daily.ru/daily_json.js') // возвращает промис
+    .then((result) => {
+        return result.json() // распарсиваем в json. Возвращает промис
+    })
+    .then((jsonData) => {
+        console.log(jsonData) //js объект с данными из json
+        console.log(`Текущий курс ${jsonData.Valute.USD.Value}`)
+    })
+    .catch(function(err){
+        console.log('ошибка ' + err)
+    })
 ```
 
 <details>
