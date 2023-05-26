@@ -465,3 +465,85 @@ codeRun().then((someValue) => {
 });
 ```
 
+<details>
+<summary>Передача результата внутри async функции</summary>
+
+```js
+// результаты передаем в resolve()
+function functionFirst() {
+    return new Promise(function (resolve, reject) {
+        setTimeout(function () {
+            console.log('functionFirst')
+
+            const result = 100;
+            if (result) {
+                resolve(100);
+            } else {
+                reject('first');
+            }
+        }, 1500)
+    })
+}
+
+function functionSecond(value) {
+    return new Promise(function (resolve, reject) {
+        setTimeout(function () {
+            console.log('functionSecond' + arguments.callee.name)
+
+            const result = value + 100;
+            if (result) {
+                resolve(result);
+            } else {
+                reject('second');
+            }
+        }, 1000)
+    })
+}
+
+function functionThird(value) {
+    return new Promise(function (resolve, reject) {
+        setTimeout(() => {
+            console.log('functionThird')
+
+            const result = value + 100;
+            if (result) {
+                resolve(result);
+            } else {
+                reject('third');
+            }
+        }, 500)
+    })
+}
+
+/*
+functionFirst().then(() => {
+    return functionSecond();
+}).then(() => {
+    return functionThird();
+}).then(() => {
+    console.log('next code...')
+}).catch((nameFunction) => {
+    console.log('Error in ' + nameFunction)
+})
+*/
+
+// аналог запуска через then
+async function codeRun() {
+    const res100 = await functionFirst(); // запускаем промисы. Дождаться последовательно
+    const res200 = await functionSecond(res100);
+    const res300 = await functionThird(res200);
+
+    // если нужно что-то вернуть
+    return res300
+}
+
+codeRun()
+
+//asyc ф-ия возвращает промис
+// с передачей параметров
+codeRun().then((result) => {
+    console.log('next code after async ' + result) // 300
+});
+```
+
+</details>
