@@ -389,120 +389,79 @@ writeFileAsync(pathFile, text)
 ### Асинхронные функции ```async```/```await```
 
 ```js
-console.log('start')
+function functionFirst() {
+    return new Promise(function (resolve, reject) {
+        setTimeout(function () {
+            console.log('functionFirst')
 
-async function asyncFunc(){
-
-  const promise = new Promise((res, rej) => {
-      setTimeout(() => {
-          res( '1' )
-          //rej(new Error('my error'))
-          //throw new Error('Ошибка')
-      }, 1000);
-  });
-
-  try{
-      // await ожидает выполнение промиса, аналогия с then
-      const result = await promise;
-      console.log(result + 2)
-      return result;
-  } catch (error){
-      console.error(error);
-  }
-
+            const result = true;
+            if (result) {
+                resolve();
+            } else {
+                reject('first');
+            }
+        }, 1500)
+    })
 }
 
-asyncFunc()
-    .then( data => console.log(data))
+function functionSecond() {
+    return new Promise(function (resolve, reject) {
+        setTimeout(function () {
+            console.log('functionSecond' + arguments.callee.name)
 
-console.log('end')
+            const result = true;
+            if (result) {
+                resolve();
+            } else {
+                reject('second');
+            }
+        }, 1000)
+    })
+}
+
+function functionThird() {
+    return new Promise(function (resolve, reject) {
+        setTimeout(() => {
+            console.log('functionThird')
+
+            const result = true;
+            if (result) {
+                resolve();
+            } else {
+                reject('third');
+            }
+        }, 500)
+    })
+}
+
+/*
+functionFirst().then(() => {
+    return functionSecond();
+}).then(() => {
+    return functionThird();
+}).then(() => {
+    console.log('next code...')
+}).catch((nameFunction) => {
+    console.log('Error in ' + nameFunction)
+})
+*/
+
+// аналог запуска через then
+async function codeRun() {
+    await functionFirst(); // запускаем промисы. Дождаться последовательно
+    await functionSecond();
+    await functionThird();
+
+    // если нужно что-то вернуть
+    return 'some value'
+}
+
+codeRun()
+
+//asyc ф-ия возвращает промис
+// с передачей параметров
+codeRun().then((someValue) => {
+    console.log('next code after async ' + someValue)
+});
 ```
 
-<details>
-<summary>async fetch</summary>
-
-```js
-async function asyncFetch(){
-    // fetch('https://jsonplaceholder.typicode.com/todos/1')
-    //   .then(response => response.json())
-    //   .then(json => console.log(json))
-   try{
-     const response = await fetch('https://jsonplaceholder.typicode.com/todos/')
-     const json = await response.json();
-     console.log(json)
-   } catch(error){
-      console.error(error)
-   }
-}
-
-asyncFetch();
-```
-
-</details>
-
-
-
-### ```fetch```
-
-```js
-fetch('https://jsonplaceholder.typicode.com/posts/')
-    .then( res => res.json() )         // Получаем ответ от нашего сервиса и применяем метод json
-    .then( data => console.log(data) ) // Получен. данные выводим в консаоль
-    .catch( () => console.log('some error') ); // Если сервис вернет ошибку - отловим в catch
-```
-
-<details>
-<summary> fetch with promise </summary>
-
-```js
-const delay = ms => {
-    return new Promise( r => setTimeout( () => r(), ms)); 
-}
-
-const url = 'https://jsonplaceholder.typicode.com/todos/'; 
-
-function fetchTodo(){
-    console.log('Fetch todo started...')
-   return delay(2000)
-        .then( () => {
-           return fetch(url)
-         })
-        .then(response => response.json()) 
-}
-
-fetchTodo()
-    .then( data => { console.log('Data: ',  data )} )
-    .catch( e => console.error(e) ); 
-```
-
-</details>
-
-<details>
-<summary> fetch with async/await </summary>
-
-```js
-const delay = (ms) => {
-    return new Promise((res) => setTimeout(() => {
-        data = 'data'; 
-        res(data); 
-    }, ms) ); 
-}
-
-const url = 'https://jsonplaceholder.typicode.com/todos/'; 
-
-async function fetchAsyncTodo(){
-    console.log('Fetch started...')
-    try {
-        await delay(2000);
-        const response = await fetch(url);
-        const data = await response.json(); 
-        console.log('Data: ', data)
-    } catch(error) {
-        console.error(error)
-    }
-}
-
-fetchAsyncTodo(); 
-```
-
-</details>
