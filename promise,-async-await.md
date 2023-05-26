@@ -177,6 +177,13 @@ const functionFirstObject = new Promise(function (resolve, reject) {
 }).catch(function (error) {
     console.log('Error function' + error) // Error function404
 });
+
+// или так 
+functionFirstObject.then(function (data) {
+    console.log('Success! Second step' + data) // Success! Second step777
+}).catch(function (error) {
+    console.log('Error function' + error) // Error function404
+});
 ```
 
 ```js
