@@ -3,16 +3,16 @@
 // Сайт с курсами валют: https://www.cbr-xml-daily.ru/
 
 fetch('https://www.cbr-xml-daily.ru/daily_json.js') // возвращает промис
-    .then((result) => {
-        return result.json() // распарсиваем в json. Возвращает промис
-    })
-    .then((jsonData) => {
-        console.log(jsonData) //js объект с данными из json
-        console.log(`Текущий курс ${jsonData.Valute.USD.Value}`)
-    })
-    .catch(function(err){
-        console.log('ошибка ' + err)
-    })
+.then((result) => {
+    return result.json() // распарсиваем в json. Возвращает промис
+})
+.then((jsonData) => {
+    console.log(jsonData) //js объект с данными из json
+    console.log(`Текущий курс ${jsonData.Valute.USD.Value}`)
+})
+.catch(function(err){
+    console.log('ошибка ' + err)
+})
 ```
 
 <details>
