@@ -16,7 +16,7 @@ fetch('https://www.cbr-xml-daily.ru/daily_json.js') // возвращает пр
 ```
 
 <details>
-<summary>Ajax запросы через Fetch. Обернем это в функцию</summary>
+<summary>fetch через then</summary>
 
 ```js
 // Ajax запросы через Fetch. Обернем это в функцию
@@ -51,7 +51,41 @@ getCurrencyValue('EUR', 'евро')
 
 </details>
 
+<details>
+<summary>fetch через async await</summary>
 
+```js
+async function getCurrencyValue(code, name) {
+    let promiseResult, jsonObject
+
+    try {
+        promiseResult = await fetch('https://www.cbr-xml-daily.ru/daily_json.js')
+        jsonObject = await promiseResult.json();
+
+    } catch (e) {
+        console.log('ошибка получения данных')
+    }
+
+    const today = jsonObject.Valute[code].Value
+    const yesterday = jsonObject.Valute[code].Previous;
+
+    console.log(`Текущий курс ${name} к рублю ${today}`)
+
+    if (today > yesterday) {
+        console.log('Наблюдается повышение')
+    } else if (today < yesterday) {
+        console.log('Наблюдается понижение')
+    } else {
+        console.log('Стабильность')
+    }
+
+}
+
+getCurrencyValue('USD', 'доллар')
+getCurrencyValue('EUR', 'евро')
+```
+
+</details>
 
 <details>
 <summary> fetch with promise </summary>
