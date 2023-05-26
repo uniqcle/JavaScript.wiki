@@ -24,7 +24,7 @@ function getCurrencyValue(code, name) {
 
     fetch('https://www.cbr-xml-daily.ru/daily_json.js') // возвращает промис
     .then((result) => {
-        return result.json()
+        return result.json() // возвращает промис
     })
     .then((jsonData) => {
         const today = jsonData.Valute[code].Value
