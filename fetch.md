@@ -145,12 +145,12 @@ fetchAsyncTodo();
 
 ### Fetch - запрос данных и обработка ошибок
 
+> через then. смотрим result.ok
+
 ```js
-// обработка ошибок
 fetch('https://jsonplaceholder.typicode.com/posts')
 .then((result) => {
     if (result.ok) {
-        //console.log(result)
         return result.json();
     } else {
         return 'error fetch'
@@ -159,8 +159,11 @@ fetch('https://jsonplaceholder.typicode.com/posts')
 })
 .then(data => console.log(data))
 .catch(error => console.log(error))
+```
 
-//2-й вариант обработки ошибки
+> через then. 
+
+```js
 fetch('https://jsonplaceholder.typicode.com/posts')
 .then(result => {
     if (!result.ok) {
@@ -172,4 +175,23 @@ fetch('https://jsonplaceholder.typicode.com/posts')
     console.log(data)
 })
 .catch(error => console.log(error))
+```
+
+> через async await
+
+```js
+async function getData() {
+    try {
+        const result = await fetch('https://jsonplaceholder.typicode.com/posts')
+        if (!result.ok) {
+            throw new Error('Ошибка получения данных async await...')
+        }
+        const data = await result.json();
+        console.log('обработка ', data)
+    } catch (e) {
+        console.log(e)
+    }
+}
+
+getData()
 ```
