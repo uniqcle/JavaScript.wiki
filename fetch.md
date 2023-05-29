@@ -195,3 +195,23 @@ async function getData() {
 
 getData()
 ```
+
+### Fetch отправка POST запроса
+
+```js
+const data = {
+    title: 'new title',
+    body: 'Lorem ipsum dolor sit amet.',
+    userId: 1
+}
+
+fetch('https://jsonplaceholder.typicode.com/posts', {
+    method: 'POST',
+    headers: {
+        'Content-type': 'application/json; charset=UTF-8'
+    },
+    body: JSON.stringify(data)
+})
+.then(response => response.json())
+.then(json => console.log(json))
+```
