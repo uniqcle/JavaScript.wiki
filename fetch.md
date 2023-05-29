@@ -142,3 +142,34 @@ fetchAsyncTodo();
 ```
 
 </details>
+
+### Fetch - запрос данных и обработка ошибок
+
+```js
+// обработка ошибок
+fetch('https://jsonplaceholder.typicode.com/posts')
+.then((result) => {
+    if (result.ok) {
+        //console.log(result)
+        return result.json();
+    } else {
+        return 'error fetch'
+    }
+
+})
+.then(data => console.log(data))
+.catch(error => console.log(error))
+
+//2-й вариант обработки ошибки
+fetch('https://jsonplaceholder.typicode.com/posts')
+.then(result => {
+    if (!result.ok) {
+        throw new Error('Ответ сети был не ок')
+    }
+    return result.json();
+})
+.then(data => {
+    console.log(data)
+})
+.catch(error => console.log(error))
+```
