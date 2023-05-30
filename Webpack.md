@@ -80,3 +80,40 @@ module.exports = {
 далее 
 
 ```npm run start```
+
+### Установка ```html-webpack-plugin```
+
+```npm i html-webpack-plugin --save-dev```
+
+> правим конфигурационный файл ```webpack.config.js```
+
+```js
+const path = require('path')
+const HtmlWebpackPlugin = require('html-webpack-plugin')
+
+module.exports = {
+    entry: './src/js/main.js',
+    output: {
+        path: path.resolve(__dirname, 'dist'),
+        filename: 'js/bundle.js'
+    },
+    //mode: 'development'
+
+    devServer: {
+        static: {
+            directory: path.join(__dirname, "./dist"),
+        },
+    },
+
+    plugins: [
+        new HtmlWebpackPlugin({
+            filename: 'index.html',
+            template: './src/index.html',
+            title: 'New title',
+            hash: true,
+        })
+    ]
+}
+```
+
+```npm run start``` или ```npm run dev```
