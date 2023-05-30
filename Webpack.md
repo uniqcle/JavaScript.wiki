@@ -5,9 +5,9 @@ https://www.youtube.com/watch?v=eSaF8NXeNsA
 ```
 npm init                               // npm init --yes инициализируем проект
 npm i webpack webpack-cli --save-dev   // устанавливаем зависимости
-
-webpack.config.js                      // создаем конф. файл
 ```
+
+> ```webpack.config.js```  создаем конф. файл 
 
 ```js
 const path = require('path')
