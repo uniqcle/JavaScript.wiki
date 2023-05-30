@@ -8,7 +8,7 @@
 ...
 ```
 
-> ```user.js```
+> ```user.js``` экспортируем
 
 ```js
 // экспорт каждого метода
@@ -32,7 +32,7 @@ export default User;
 export {printName, printAge}
 ```
 
-> ```main.js```
+> ```main.js``` импортируем
 
 > 1й вариант, с переименованием
 
