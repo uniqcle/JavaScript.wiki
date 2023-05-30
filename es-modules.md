@@ -56,8 +56,9 @@ justPrintName(user);
 printAge(user)
 ```
 
-```js
 > 3й вариант. Если одни ф-ии, например
+
+```js
 import * as functions from './user.js';
 
 const user = {
