@@ -67,7 +67,15 @@
 
 </details> 
 
-## Libs
+## packs
+
+<details open> 
+<summary> Webpack, Babel </summary>
+
+  - [Webpack](https://github.com/uniqcle/JavaScript/wiki/Webpack), [Babel](https://github.com/uniqcle/JavaScript/wiki/Babel)
+
+</details> 
+
  
 <details> 
 <summary> Lodash </summary>
@@ -83,21 +91,6 @@
   - [Object](https://github.com/uniqcle/JavaScript/wiki/Lodash#object) 
   - [Function](https://github.com/uniqcle/JavaScript/wiki/Lodash#function) 
   - [Utils](https://github.com/uniqcle/JavaScript/wiki/Lodash#utils) 
-
-</details> 
-
-
-<details> 
-<summary> Babel</summary>
-
-- [Babel](https://github.com/uniqcle/JavaScript/wiki/Babel)
-
-</details> 
-
-<details> 
-<summary> Webpack </summary>
-
-  - [Webpack](https://github.com/uniqcle/JavaScript/wiki/Webpack)
 
 </details> 
 
