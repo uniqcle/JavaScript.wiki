@@ -45,11 +45,10 @@
   - [Event Types](https://github.com/uniqcle/JavaScript/wiki/Event-Types)
   - [addEventListener](https://github.com/uniqcle/JavaScript/wiki/on%5Bevent%5D-or-addEventListener())
   - [Event Object](https://github.com/uniqcle/JavaScript/wiki/Event-Object)
-  - [Event Loop](https://github.com/uniqcle/JavaScript/wiki/Event-Loop)
 
 </details> 
 
-<details open> 
+<details> 
 <summary> AJAX </summary> 
 
   - [Asynch requests](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-requests-AJAX)
