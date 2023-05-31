@@ -128,3 +128,91 @@ module.exports = {
 ```npm run start``` или ```npm run dev```
 
 </details>
+
+<details>
+<summary> Настройка babel. Babel polyfill </summary>
+
+```
+npm i babel-loader @babel/core @babel/preset-env -D // --save-dev
+```
+
+> правки ```webpack.config.js```
+
+```js
+module: {
+        rules: [
+            {
+                test: /\.(?:js|mjs|cjs)$/,
+                exclude: /node_modules/,
+                use: {
+                    loader: 'babel-loader',
+                    options: {
+                        presets: [
+                            ['@babel/preset-env']
+                        ],
+                    }
+                }
+            }
+        ]
+    }
+```
+
+> создаем файл с настройками ```.babelrc```
+
+```js
+{
+    "presets" : [
+       [
+        "@babel/env", 
+        {
+            "useBuiltIns": "usage", 
+            "corejs" : "3", 
+            "targets" : {
+                "browsers" : [
+                    "last 5 versions", 
+                    "ie >= 8"
+                ]
+            }
+        }
+       ]
+    ]
+}
+```
+
+> далее ```npm run dev```
+
+Далее добавляем поддержку полифилом
+
+Устанавливаем ```npm i @babel/polyfill -S```
+
+Подсключаем в главный файл ```main.js```, в самом верху, 
+с которого начинаем сборку нашего проекта
+
+```js
+require("@babel/polyfill");
+...
+```
+
+для того чтобы полифилл загружался по умолчанию во всех файлах в ```webpack.config.js```
+
+```js
+module.exports = {
+    //entry: './src/js/main.js',
+    entry: {
+        babelpolyfill: '@babel/polyfill',
+        index: './src/js/main.js'
+    },
+
+    output: {
+        path: path.resolve(__dirname, 'dist'),
+        filename: 'js/[name].bundle.js'
+    },
+```
+
+```html
+...
+<script defer="defer" src="js/babelpolyfill.bundle.js?60a9735c2a512b69f8dc"></script>
+<script defer="defer" src="js/index.bundle.js?60a9735c2a512b69f8dc"></script>
+```
+
+</details>
