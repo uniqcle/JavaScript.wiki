@@ -39,7 +39,7 @@
 
 </details> 
 
-<details open> 
+<details> 
 <summary> Events </summary> 
 
   - [Event Types](https://github.com/uniqcle/JavaScript/wiki/Event-Types)
