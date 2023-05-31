@@ -1,6 +1,5 @@
-https://www.youtube.com/watch?v=eSaF8NXeNsA
-
-### init webpack
+<details>
+<summary> init webpack </summary>
 
 ```
 npm init                               // npm init --yes инициализируем проект
@@ -35,8 +34,13 @@ module.exports = {
 
 > ```npm run dev``` / ```npm run build```
 
+</details>
 
-### Установка ```webpack-dev-server```
+
+<details>
+<summary> Установка webpack-dev-server </summary>
+
+```webpack-dev-server```
 
 Режим разработки с реальным обновлением страницы
 
@@ -81,7 +85,12 @@ module.exports = {
 
 ```npm run start```
 
-### Установка ```html-webpack-plugin```
+</details>
+
+<details>
+<summary> Установка html-webpack-plugin </summary>
+
+```html-webpack-plugin```
 
 ```npm i html-webpack-plugin --save-dev```
 
@@ -117,3 +126,5 @@ module.exports = {
 ```
 
 ```npm run start``` или ```npm run dev```
+
+</details>
