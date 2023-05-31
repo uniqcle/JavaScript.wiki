@@ -69,12 +69,7 @@
 
 ## packs
 
-<details open> 
-<summary> Webpack, Babel </summary>
-
   - [Webpack](https://github.com/uniqcle/JavaScript/wiki/Webpack), [Babel](https://github.com/uniqcle/JavaScript/wiki/Babel)
-
-</details> 
 
  
 <details> 
