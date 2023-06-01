@@ -22,6 +22,7 @@
   - [ES6 Classes](https://github.com/uniqcle/JavaScript/wiki/ES6-Classes), [es modules](https://github.com/uniqcle/JavaScript/wiki/es-modules)
   - [```desctructing```](https://github.com/uniqcle/JavaScript/wiki/destructuring,-spread,-rest#destructuring), [```...spread```](https://github.com/uniqcle/JavaScript/wiki/destructuring,-spread,-rest#spread), [```...rest```](https://github.com/uniqcle/JavaScript/wiki/destructuring,-spread,-rest#rest)
   - [```new Promise()```](https://github.com/uniqcle/JavaScript/wiki/promise,-async-await#%D0%BF%D1%80%D0%BE%D0%BC%D0%B8%D1%81%D1%8B-new-promise), [```async/await```](https://github.com/uniqcle/JavaScript/wiki/promise,-async-await#%D0%B0%D1%81%D0%B8%D0%BD%D1%85%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5-%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B8-asyncawait), [```fetch```](https://github.com/uniqcle/JavaScript/wiki/promise,-async-await#fetch)
+  - [asynch Ajax](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-requests-AJAX), [synch requests](https://github.com/uniqcle/JavaScript/wiki/Synchronous-requests-AJAX)
   - [```new RegExp()```](https://github.com/uniqcle/JavaScript/wiki/Regular-Expressions)
   - [Patterns](https://github.com/uniqcle/JavaScript/wiki/Patterns)
 
@@ -40,14 +41,6 @@
 
 </details> 
 
-<details> 
-<summary> AJAX </summary> 
-
-  - [Asynch requests](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-requests-AJAX)
-  - [Response Props](https://github.com/uniqcle/JavaScript/wiki/Response-Properties-AJAX)
-  - [Synch requests](https://github.com/uniqcle/JavaScript/wiki/Synchronous-requests-AJAX)
-
-</details> 
 
 <details> 
 
