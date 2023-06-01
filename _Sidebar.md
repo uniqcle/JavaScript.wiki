@@ -8,7 +8,7 @@
   - [```for```](https://github.com/uniqcle/JavaScript/wiki/for,-while,-do...while,-for...in#for), [```while```](https://github.com/uniqcle/JavaScript/wiki/for,-while,-do...while,-for...in#while), [```do while```](https://github.com/uniqcle/JavaScript/wiki/for,-while,-do...while,-for...in#dowhile)
   - JS Objects [```String```](https://github.com/uniqcle/JavaScript/wiki/String-Object), [```Number```](https://github.com/uniqcle/JavaScript/wiki/Number-Object), [```Math```](https://github.com/uniqcle/JavaScript/wiki/Math-Object), [```Date```](https://github.com/uniqcle/JavaScript/wiki/Date-Object), [```Forms```](https://github.com/uniqcle/JavaScript/wiki/Forms),  [```FormData```](https://github.com/uniqcle/JavaScript/wiki/FormData), [```JSON```](https://github.com/uniqcle/JavaScript/wiki/JSON), [```Map/Set```](https://github.com/uniqcle/JavaScript/wiki/Map-Set)
   - BOM [```Window```](https://github.com/uniqcle/JavaScript/wiki/Window-Object), [```Document```](https://github.com/uniqcle/JavaScript/wiki/Document-Object), [```History```](https://github.com/uniqcle/JavaScript/wiki/History-Object),
-[```Location```](https://github.com/uniqcle/JavaScript/wiki/Location-Object), [```Navigator```](https://github.com/uniqcle/JavaScript/wiki/Navigator-Object), [```Screen```](https://github.com/uniqcle/JavaScript/wiki/Screen-Object)
+[```Location```](https://github.com/uniqcle/JavaScript/wiki/Location-Object), [```Navigator```](https://github.com/uniqcle/JavaScript/wiki/Navigator-Object), [```Screen```](https://github.com/uniqcle/JavaScript/wiki/Screen-Object), [```localStorage```](https://github.com/uniqcle/JavaScript/wiki/Local-Storage)
 
 
 
@@ -38,17 +38,6 @@
   - [Content](https://github.com/uniqcle/JavaScript/wiki/Get-Set-Content-of-Node)
   - [Props/Attributes](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes)
   - [Event Types](https://github.com/uniqcle/JavaScript/wiki/Event-Types), [listeners](https://github.com/uniqcle/JavaScript/wiki/on%5Bevent%5D-or-addEventListener()), [e object](https://github.com/uniqcle/JavaScript/wiki/Event-Object)
-
-</details> 
-
-
-<details> 
-
-<summary open> API Interfaces </summary> 
-
-  - [Local Storage](https://github.com/uniqcle/JavaScript/wiki/Local-Storage)
-  - [Geolocation](https://github.com/uniqcle/JavaScript/wiki/geolocation)
-  - Google Maps API
 
 </details> 
 
