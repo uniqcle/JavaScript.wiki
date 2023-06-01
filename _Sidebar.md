@@ -36,15 +36,7 @@
   - [Add/Remove Element](https://github.com/uniqcle/JavaScript/wiki/Add-Remove-Replace-Element)
   - [Content](https://github.com/uniqcle/JavaScript/wiki/Get-Set-Content-of-Node)
   - [Props/Attributes](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes)
-
-</details> 
-
-<details> 
-<summary> Events </summary> 
-
-  - [Event Types](https://github.com/uniqcle/JavaScript/wiki/Event-Types)
-  - [addEventListener](https://github.com/uniqcle/JavaScript/wiki/on%5Bevent%5D-or-addEventListener())
-  - [Event Object](https://github.com/uniqcle/JavaScript/wiki/Event-Object)
+  - [Event Types](https://github.com/uniqcle/JavaScript/wiki/Event-Types), [listeners](https://github.com/uniqcle/JavaScript/wiki/on%5Bevent%5D-or-addEventListener()), [e object](https://github.com/uniqcle/JavaScript/wiki/Event-Object)
 
 </details> 
 
