@@ -39,7 +39,7 @@
   - [Props/Attributes](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes)
   - [event types](https://github.com/uniqcle/JavaScript/wiki/Event-Types), [listeners](https://github.com/uniqcle/JavaScript/wiki/on%5Bevent%5D-or-addEventListener()), [event object](https://github.com/uniqcle/JavaScript/wiki/Event-Object)
   - [SPA router](https://github.com/uniqcle/JavaScript/wiki/SPA-router)
-  - [``EventEmitter```](https://github.com/uniqcle/JavaScript/wiki/EventEmitter)
+  - [```EventEmitter```](https://github.com/uniqcle/JavaScript/wiki/EventEmitter)
 
 </details> 
 
