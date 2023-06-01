@@ -37,7 +37,7 @@
   - [Add/Remove Element](https://github.com/uniqcle/JavaScript/wiki/Add-Remove-Replace-Element)
   - [Content](https://github.com/uniqcle/JavaScript/wiki/Get-Set-Content-of-Node)
   - [Props/Attributes](https://github.com/uniqcle/JavaScript/wiki/DOM-Props-&-Attributes)
-  - [```e``` types](https://github.com/uniqcle/JavaScript/wiki/Event-Types), [listeners](https://github.com/uniqcle/JavaScript/wiki/on%5Bevent%5D-or-addEventListener()), [```e``` object](https://github.com/uniqcle/JavaScript/wiki/Event-Object)
+  - [event types](https://github.com/uniqcle/JavaScript/wiki/Event-Types), [listeners](https://github.com/uniqcle/JavaScript/wiki/on%5Bevent%5D-or-addEventListener()), [event object](https://github.com/uniqcle/JavaScript/wiki/Event-Object)
   - [SPA router](https://github.com/uniqcle/JavaScript/wiki/SPA-router)
 
 </details> 
