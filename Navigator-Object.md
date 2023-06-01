@@ -16,3 +16,17 @@ navigator – информационный объект с помощью кот
 | cookieEnabled | Проверяет включена или нет поддержка cookie у пользователя. |
 | platform | Позволяет узнать платформу, под которую скомпилирован браузер пользователя (т.е. фактически узнать ОС, которую использует пользователь). |
 | userAgent | Возвращает полную информацию о браузере пользователя (возвращает заголовок, который посылает браузер во время запроса страницы). |
+
+
+### geolocation
+
+```js
+//Проверяет поддерживает ли браузер геолокацию
+if( navigator.geolocation){
+    console.log( 'test passed ')
+}
+```
+
+https://developers.google.com/web/fundamentals/native-hardware/user-location?hl=ru
+
+https://professorweb.ru/my/html/html5/level8/8_1.php
