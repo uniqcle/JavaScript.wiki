@@ -1,6 +1,7 @@
 * [Sequence of actions](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-requests-AJAX#sequence-of-actions)
 * [Method ```GET```](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-requests-AJAX#method-get)
 * [Method ```POST```](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-requests-AJAX#method-post)
+* [Response Properties]()
 * [Examples](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-requests-AJAX#examples)
  
 Ajax - способ загрузки данных в определенную часть страницы без ее полного обновления. 
