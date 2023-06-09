@@ -33,6 +33,8 @@ console.log(url.hash);      // #search-results-close-container
 console.log(url.origin);    // https://developer.mozilla.org
 ```
 
+### ```URLSearchParams```
+
 ```URLSearchParams``` — это класс, предоставляющий удобное API для формирования строки поисковых параметров, которую потом можно использовать для формирования полного адреса.
 
 ```js
