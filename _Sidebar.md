@@ -46,7 +46,9 @@
 ## React
 
 <details open> 
-<summary> Basics </summary> 
+<summary> состояние в React компонентах </summary> 
+
+  - [обработка клика](https://github.com/uniqcle/JavaScript/wiki/%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0-%D0%BA%D0%BB%D0%B8%D0%BA%D0%B0)
 
 </details>
 
