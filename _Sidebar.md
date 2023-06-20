@@ -43,6 +43,13 @@
 
 </details> 
 
+## React
+
+<details open> 
+<summary> Basics </summary> 
+
+</details>
+
 ## packs
 
   - [Webpack](https://github.com/uniqcle/JavaScript/wiki/Webpack), [Babel](https://github.com/uniqcle/JavaScript/wiki/Babel)
