@@ -17,7 +17,8 @@ onToggleImportant = (id) => {
 		const oldItem = state.todoData[index];
 		const newItem = { ...oldItem, important: !oldItem.important }
 
-		//3. Формируем новый массив todos внедряя в него новый {} с задачей на тоже место, где был предшествующий
+		//3. Формируем новый массив todos внедряя в него новый {} с задачей на тоже место, 
+                // где был предшествующий
 		const part1 = state.todoData.slice(0, index)
 		const part2 = state.todoData.slice(index +1 )
 		const newTodoData = [...part1, newItem, ...part2]; 
