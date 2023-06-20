@@ -1,6 +1,6 @@
 ## JavaScript
 
-<details open> 
+<details> 
 <summary> Basics </summary> 
 
   - [vars](https://github.com/uniqcle/JavaScript/wiki/Variables), [```[]```](https://github.com/uniqcle/JavaScript/wiki/Arrays), [functions](https://github.com/uniqcle/JavaScript/wiki/Functions)
@@ -29,7 +29,7 @@
 </details>
  
 
-<details open> 
+<details> 
 <summary> API DOM </summary> 
 
   - [Nodes](https://github.com/uniqcle/JavaScript/wiki/DOM-Nodes)
@@ -50,14 +50,7 @@
 
 </details>
 
-## packs
-
-  - [Webpack](https://github.com/uniqcle/JavaScript/wiki/Webpack), [Babel](https://github.com/uniqcle/JavaScript/wiki/Babel)
-  - [Lodash](https://github.com/uniqcle/JavaScript/wiki/Lodash)
- 
-
 <details> 
-
 <summary> Redux </summary> 
 
   - [Redux-Fundamental](https://github.com/uniqcle/JavaScript/wiki/Redux-Fundamental)
@@ -71,8 +64,31 @@
 
 </details> 
 
-## jQuery 
 
+## Tools, API's, Tutorials
+
+<details> 
+<summary> Packs, Tools, API's </summary> 
+ 
+  - [API](https://github.com/uniqcle/JavaScript/wiki/API)
+  - [Debug](https://github.com/uniqcle/JavaScript/wiki/Debug)
+  - [Webpack](https://github.com/uniqcle/JavaScript/wiki/Webpack), [Babel](https://github.com/uniqcle/JavaScript/wiki/Babel)
+  - [Lodash](https://github.com/uniqcle/JavaScript/wiki/Lodash)
+
+</details>
+
+<details> 
+<summary> Tutorials </summary>  
+
+  - [Учебник JS](https://itchief.ru/javascript/)
+  - [Mine](https://github.com/uniqcle/JavaScript/wiki/How-To:-Mine)
+  - [JS Examples](https://www.tutorialrepublic.com/javascript-examples.php)
+  - [HowTo](https://www.w3schools.com/howto/default.asp)
+
+</details>
+
+
+## jQuery 
 
 <details> 
 <summary> Intro </summary> 
@@ -127,26 +143,5 @@
 
   - [$.ajax()](https://github.com/uniqcle/JavaScript/wiki/$.ajax())
   - [Shortcut Methods](https://github.com/uniqcle/JavaScript/wiki/Shortcut-AJAX-Methods)
-
-</details>
-
-
-### Tools, API's, Tutorials
-
-<details> 
-<summary> Tools, API's </summary> 
- 
-  - [API](https://github.com/uniqcle/JavaScript/wiki/API)
-  - [Debug](https://github.com/uniqcle/JavaScript/wiki/Debug)
-
-</details>
-
-<details> 
-<summary> Tutorials </summary>  
-
-  - [Учебник JS](https://itchief.ru/javascript/)
-  - [Mine](https://github.com/uniqcle/JavaScript/wiki/How-To:-Mine)
-  - [JS Examples](https://www.tutorialrepublic.com/javascript-examples.php)
-  - [HowTo](https://www.w3schools.com/howto/default.asp)
 
 </details>
