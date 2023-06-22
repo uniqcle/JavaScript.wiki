@@ -18,7 +18,6 @@ function App() {
 		setCounter(value => {
 			return value + 1
 		})
-
 	}
 
 	return (
