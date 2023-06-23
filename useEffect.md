@@ -1,4 +1,25 @@
 ```js
+// при каждом рендере компонента. 
+// 1й запуск + изменении стейта.
+useEffect(() => {
+        console.log('useEffect')
+    })
+```
+```js
+// только при 1м рендере компонента.
+useEffect(() => {
+        console.log('useEffect')
+    }, [])
+```
+```js
+// при изменении только стейта posts
+useEffect(() => {
+        console.log('useEffect')
+    }, [posts])
+```
+
+
+```js
 const Main = () => {
 
     const [posts, setPosts] = useState([
@@ -12,8 +33,7 @@ const Main = () => {
     ]);
 
     // useEffect выполняется при рендере. Передаются с зависимостями
-    // [] (пустой массив) 1 раз при первом рендере компонента
-    // [posts] (стейтом) при 1-м разе и при изменении posts.
+    // [], [posts]
     useEffect(() => {
         console.log('useEffect')
     }, [posts])
