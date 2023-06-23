@@ -45,6 +45,13 @@
 
 ## React
 
+<details>
+<summary>basics</summary>
+
+   - [json server](https://github.com/uniqcle/JavaScript/wiki/json-server)
+
+</details>
+
 <details open> 
 <summary> состояние в компонентах </summary> 
 
