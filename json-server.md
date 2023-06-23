@@ -25,10 +25,16 @@ npm i -g json-server                                  // Установка json
             "author": "Tom Soyer",
             "id": 3
         }
-    ]
+    ], 
+    "users" : []
 }
 ```
 
 ```js
 npx json-server --watch data/data.json --port 8000   // Запуск json-server
+```
+
+```js
+ http://localhost:8000/posts    // доступная ссылка
+ http://localhost:8000/users
 ```
