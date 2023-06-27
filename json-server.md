@@ -31,7 +31,7 @@ npm i -g json-server                                  // Установка json
 ```
 
 ```js
-npx json-server --watch data/data.json --port 8000   // Запуск json-server
+npx json-server --watch src/data.json --port 8000   // Запуск json-server
 ```
 
 ```js
