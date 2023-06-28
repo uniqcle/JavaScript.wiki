@@ -38,3 +38,19 @@ npx json-server --watch src/data.json --port 8000   // Запуск json-server
  http://localhost:8000/posts    // доступная ссылка
  http://localhost:8000/users
 ```
+
+> ```glitch.com```
+
+```
+// server.js
+const jsonServer = require('json-server');
+const server = jsonServer.create();
+const router = jsonServer.router('db.json');
+const middlewares = jsonServer.defaults();
+const port = 8000;
+
+server.use(middlewares);
+server.use(router);
+
+server.listen(port);
+```
