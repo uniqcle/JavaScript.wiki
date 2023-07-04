@@ -1,33 +1,78 @@
 ```js
-import { useState } from 'react';
-import Counter from './Counter'
-import Controls from './Controls'
+import { useState } from "react";
+
+const getRandomValue = () => {
+    console.log('random value')
+    return Math.floor(Math.random() * 50)
+}
 
 
-function App() {
+const UseState = () => {
+    // ф-ия обертка в этом случае
+    // getRandomValue() выполнится только 1 раз при старте
+    const [count, setCount] = useState(() => { return getRandomValue() });
+    const [post, setPost] = useState({
+        title: '',
+        desc: ''
+    })
 
-	const [counter, setCounter] = useState(0)
+    const resetCount = () => {
+        setCount(0)
+    }
 
-	const reset = () => {
-		// если основывается на текущем состоянии, передаем ф-ию
+    const increaseCount = () => {
+        // если основывается на текущем состоянии, передаем ф-ию
 		// в качестве параметра текущее значение и отталкиваясь от него
 		// раcсчитываем новое
-		setCounter(0)
-	}
+        setCount(prev => {
+            return prev + 1
+        })
+    }
 
-	const increase = () => {
-		// если основывается на текущем состоянии
-		setCounter(value => {
-			return value + 1
-		})
-	}
+    const decreaseCount = () => {
+        setCount(prev => {
+            return prev - 1
+        })
+    }
 
-	return (
-		<div className="App">
-			<h1>Counter</h1>
-			<Counter counter={counter} />
-			<Controls reset={reset} increase={increase} />
-		</div>
-	);
+    const changeTitle = (e) => {
+        setPost(prev => {
+            return {
+                ...prev,
+                title: e.target.value
+            }
+        })
+    }
+
+    const changeDesc = e => {
+        setPost(prev => {
+            return {
+                ...prev,
+                desc: e.target.value
+            }
+        })
+    }
+
+    return (<>
+
+        <div className="container">
+            <h2>useState</h2>
+            <hr />
+            <h2> Counter: {count} </h2>
+            <button onClick={increaseCount} className="btn btn-primary">Increase + </button>
+            <button onClick={decreaseCount} className="btn btn-danger">Decrease - </button>
+            <button onClick={resetCount} className="btn btn-light">Reset</button>
+
+            <hr />
+            <h2>{post.title}</h2>
+            <p>{post.desc}</p>
+
+            <input onChange={(e) => { changeTitle(e) }} value={post.title} type="text" className="form-control" />
+            <textarea onChange={e => { changeDesc(e) }} value={post.desc} className="form-control"></textarea>
+        </div>
+
+    </>);
 }
+
+export default UseState;
 ```
