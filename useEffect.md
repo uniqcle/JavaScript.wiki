@@ -1,3 +1,5 @@
+### useEffect основы и зависимости
+
 ```js
 // при каждом рендере компонента. 
 // 1й запуск + изменении стейта.
@@ -51,6 +53,62 @@ const Main = () => {
     return (
     ...
 ```
+
+### Очистка side эффектов запущенных в useEffect
+
+```js
+// useEffect сработает при первом рендере компонента
+useEffect(() => {
+    window.addEventListener('resize', changeWidth);
+
+    // возвращает ф-ию, когда компонент будет размонтирован
+    // т.е в момент удаления компонента со страницы, она будет запущена
+    return () => {
+        window.removeEventListener('resize', changeWidth)
+    }
+}, []);
+```
+
+<details>
+<summary>Очистка side эффектов</summary>
+
+```js
+import { useState, useEffect } from 'react'
+
+const UseEffect = () => {
+
+    const [windowWidth, setWindowWidth] = useState(0);
+
+    const changeWidth = () => {
+        setWindowWidth(window.innerWidth)
+    }
+
+useEffect(() => {
+    window.addEventListener('resize', changeWidth);
+
+    // возвращает ф-ию, когда компонент будет размонтирован
+    // т.е в момент удаления компонента со страницы, она будет запущена
+    return () => {
+        console.log('remove resize listener')
+        window.removeEventListener('resize', changeWidth)
+    }
+}, []);
+
+    return (<>
+
+        <div className="container">
+            <h2>useEffect</h2>
+            <p>{windowWidth}</p>
+        </div>
+
+
+    </>);
+}
+
+export default UseEffect;
+```
+
+</details>
 
 <details>
 <summary>Пример кода</summary>
