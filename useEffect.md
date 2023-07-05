@@ -110,6 +110,22 @@ export default UseEffect;
 
 </details>
 
+### fetch запросы внутри useEffect
+
+```js
+const [todoTitle, setTodoTitle] = useState('')
+
+useEffect(() => {
+    fetch('https://jsonplaceholder.typicode.com/todos/2')
+        .then((response) => {
+            return response.json()
+        })
+        .then((data) => {
+            setTodoTitle(data.title)
+        })
+}, []);
+```
+
 <details>
 <summary>Пример кода</summary>
 
