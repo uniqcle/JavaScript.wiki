@@ -20,3 +20,24 @@ const Component = () => {
 
 export default Component;
 ```
+
+>  Когда меняем значение useRef ререндер не происходит. Например, нужно посчитать кол-во rerender'ов
+
+```js
+const [name, setName] = useState('');
+const renderCount = useRef(1);
+
+const changeName = e => {
+    setName(e.target.value)
+}
+
+useEffect(() => {
+    renderCount.current = renderCount.current + 1
+})
+
+return (<>
+    {name}
+    <input onChange={e => { changeName(e) }} />
+    <p>{renderCount.current}</p>
+</>);
+```
