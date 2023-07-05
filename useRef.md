@@ -41,3 +41,16 @@ return (<>
     <p>{renderCount.current}</p>
 </>);
 ```
+
+> Также можно хранить предыдущее значение. ```useRef``` не перерисовывает компонент при привязке значений. 
+
+```js
+...
+const prevName = useRef('')
+
+const changeName = e => {
+    prevName.current = name; 
+    setName(e.target.value)
+}
+...
+```
