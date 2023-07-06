@@ -69,8 +69,7 @@ const UseRef = () => {
     const buttonRef = useRef(null)
 
     useEffect(() => {
-        //firstInput.current.focus();
-
+        firstInput.current.focus();
     }, [])
 
 
