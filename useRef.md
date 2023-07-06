@@ -54,3 +54,84 @@ const changeName = e => {
 }
 ...
 ```
+
+### ```forwardRef```
+
+```js
+import { useEffect, useRef } from 'react'
+import Input from '../Input'
+
+
+const UseRef = () => {
+
+    const firstInput = useRef(null)
+    const secondInput = useRef(null)
+    const buttonRef = useRef(null)
+
+    useEffect(() => {
+        //firstInput.current.focus();
+
+    }, [])
+
+
+    const firstKeyDown = e => {
+        if (e.key === 'Enter') secondInput.current.focus();
+    }
+
+    const secondKeyDown = e => {
+        if (e.key === 'Enter') buttonRef.current.focus();
+    }
+
+
+    return (<>
+
+        <Input ref={firstInput} onKeyDown={firstKeyDown} placeholder="first input..." />
+        <Input ref={secondInput} onKeyDown={secondKeyDown} placeholder="second input..." />
+
+        <button ref={buttonRef} className="btn btn-primary">Submit</button>
+    </>);
+}
+
+export default UseRef;
+```
+
+> ```Input```
+
+```js
+import React from 'react';
+
+// оборачиваем в React.forwardRef и 2м аргументом передаем ref
+const Input = React.forwardRef(({ onKeyDown, placeholder }, ref) => {
+    return (<>
+        <input
+            ref={ref}
+            onKeyDown={onKeyDown}
+            type="text"
+            placeholder={placeholder} />
+    </>);
+})
+
+export default Input;
+```
+
+> или короткий вариант
+
+```js
+import { forwardRef } from 'react'
+
+
+const Input = ({ onKeyDown, placeholder }, ref) => {
+    return (<>
+        <input
+            ref={ref}
+            onKeyDown={onKeyDown}
+            type="text"
+            placeholder={placeholder} />
+    </>);
+}
+
+
+const forwardedRef = forwardRef(Input)
+
+export default forwardedRef;
+```
