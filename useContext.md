@@ -332,3 +332,91 @@ export default ButtonDelete;
 ```
 
 </details>
+
+<details>
+<summary>еще пример</summary>
+
+> ```index.jsx```
+
+```js
+import { useState, createContext } from 'react'
+
+import Header from "./Header";
+import Main from "./Main";
+import Footer from './Footer';
+
+export const AppContext = createContext(null)
+
+
+const UseContext = () => {
+    const [counter, setCounter] = useState(0)
+
+    const increase = () => setCounter(prev => prev + 1)
+    const decrease = () => setCounter(prev => prev - 1)
+    const reset = () => setCounter(0)
+
+    return (<>
+        <div className="container">
+
+            <AppContext.Provider value={{ counter, increase, decrease, reset }}>
+                <Header />
+                <Main />
+                <Footer />
+            </AppContext.Provider>
+
+        </div>
+
+
+    </>);
+}
+
+export default UseContext;
+```
+
+> ```Main.jsx```
+
+```js
+import { useContext } from 'react'
+import { AppContext } from '.';
+
+const Main = () => {
+    const { counter, increase, decrease, reset } = useContext(AppContext)
+
+    return (<>
+        <div>
+            Counter: {counter}
+
+            <div>
+                <button onClick={increase} className="btn btn-primary">increase</button>
+                <button onClick={decrease} className="btn btn-primary">decrease</button>
+                <button onClick={reset} className="btn btn-warning">reset</button>
+            </div>
+        </div>
+    </>);
+}
+
+export default Main;
+```
+
+> ```Header.jsx```
+
+```js
+import { useContext } from 'react';
+import { AppContext } from '.';
+
+const Header = () => {
+    const { counter } = useContext(AppContext)
+
+    return (<>
+        <div>
+            Header...
+            {counter}
+        </div>
+    </>);
+}
+
+export default Header;
+```
+
+</details>
+
