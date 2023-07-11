@@ -10,7 +10,7 @@ const [counter2, setCounter2] = useState(10);
 const increase1 = () => setCounter1(prev => prev + 1);
 const increase2 = () => setCounter2(prev => prev + 1);
 
-// ф-ия выполняется и записывается в константу
+// ф-ия выполняется при каждом рендере и записывается в константу
 const increaseOn100 = () => {
     return counter2 + 100
 }
