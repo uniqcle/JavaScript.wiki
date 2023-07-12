@@ -25,7 +25,7 @@ const counter2x2 = useMemo(() => {
 // 1й раз при рендере, а также при изминении зависимости
 const counter2x2 = useMemo(() => {
     return multiply(counter2);
-}, [counter2]); // срабатывает при изменении только counter2
+}, [counter2]); // Используй useMemo, но при 1м рендере и при изменении только counter2, возвращай результат ф-ии
 ```
 
 ```js
