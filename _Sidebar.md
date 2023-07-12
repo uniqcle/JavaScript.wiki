@@ -81,7 +81,7 @@
 </details>
 
 <details> 
-<summary> Redux </summary> 
+<summary> redux by Mosh </summary> 
 
   - [Redux-Fundamental](https://github.com/uniqcle/JavaScript/wiki/Redux-Fundamental)
   - [Redux Simple App](https://github.com/uniqcle/JavaScript/wiki/Redux-Simple-App)
