@@ -60,3 +60,63 @@ export const store = createStore(rootReducer)
 ```
 
 </details>
+
+<details>
+<summary> src/index.js </summary>
+
+```js
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import App from './App';
+import { createStore } from 'redux'
+import { Provider } from 'react-redux'
+import { store } from './store'
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(
+
+    <Provider store={store}>
+        <App />
+    </Provider>
+);
+```
+
+</details>
+
+<details>
+<summary> src/App.js </summary>
+
+```js
+import { useState } from 'react';
+import './App.css';
+import { useDispatch, useSelector } from 'react-redux'
+
+function App() {
+  // Достаем из состояние приложеня state.counter
+  const counter = useSelector(state => {
+    console.log(state)
+    return state.count.counter
+  })
+  const dispatch = useDispatch();
+
+  const increase = (value) => {
+    dispatch({ type: 'INCREASE', payload: value })
+  };
+
+  const decrease = (value) => {
+    dispatch({ type: 'DECREASE', payload: value })
+  };
+
+  return (
+    <div className='App'>
+      <h1>{counter}</h1>
+      <button onClick={() => decrease(Number(prompt()))}>Уменьшить</button>
+      <button onClick={() => increase(Number(prompt()))}>Увеличить</button>
+    </div>
+  );
+}
+
+export default App;
+```
+
+</details>
