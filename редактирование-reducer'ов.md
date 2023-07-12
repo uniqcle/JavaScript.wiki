@@ -190,3 +190,36 @@ export const store = createStore(rootReducer, composeWithDevTools())
 ```
 
 </details>
+
+### Добавление
+
+> ```App.js```
+
+```js
+const addUser = (name) => {
+    const user = {
+      name: name,
+      id: Date.now()
+    }
+    dispatch({ type: 'ADD_USER', payload: user })
+  }
+...
+<button onClick={() => { addUser(prompt()) }}>Добавить пользователя</button>
+```
+
+> ```usersReducer.js```
+
+```js
+export const usersReducer = (state = defaultState, action) => {
+    switch (action.type) {
+    ...
+        case 'ADD_USER':
+            return {
+                ...state,
+                users: [...state.users, action.payload]
+            }
+        default:
+            return state;
+    }
+}
+```
