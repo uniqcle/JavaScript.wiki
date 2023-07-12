@@ -1,5 +1,3 @@
-> ```src/store/counterReducer.js```
-
 <details>
 <summary> src/store/counterReducer.js </summary>
 
@@ -26,3 +24,22 @@ export const counterReducer = (state = defaultState, action) => {
 ```
 
 </details>
+
+<details>
+<summary> src/store/usersReducer.js </summary>
+
+```js
+const defaultState = {
+    users: []
+}
+
+export const usersReducer = (state = defaultState, action) => {
+    switch (action.type) {
+        default:
+            return state;
+    }
+}
+```
+
+</details>
+
