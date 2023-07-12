@@ -43,3 +43,20 @@ export const usersReducer = (state = defaultState, action) => {
 
 </details>
 
+<details>
+<summary> src/store/index.js </summary>
+
+```js
+import { combineReducers, createStore } from 'redux'
+import { counterReducer } from './counterReducer'
+import { usersReducer } from './usersReducer'
+
+const rootReducer = combineReducers({
+    count: counterReducer,
+    users: usersReducer
+})
+
+export const store = createStore(rootReducer)
+```
+
+</details>
