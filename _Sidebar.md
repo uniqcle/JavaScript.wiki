@@ -84,7 +84,7 @@
 <summary>Redux</summary>
 
    - [состояние в redux](https://github.com/uniqcle/JavaScript/wiki/%D0%A1%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%B8%D0%B5-%D0%B2-redux)
-   - [Объединение reducer-ов](https://github.com/uniqcle/JavaScript/wiki/%D0%9E%D0%B1%D1%8A%D0%B5%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-reducer%E2%80%90%D0%BE%D0%B2)
+   - [объединение reducer-ов](https://github.com/uniqcle/JavaScript/wiki/%D0%9E%D0%B1%D1%8A%D0%B5%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-reducer%E2%80%90%D0%BE%D0%B2)
 
 <details> 
 <summary> redux by Mosh </summary> 
