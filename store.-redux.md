@@ -3,6 +3,7 @@
   - [Объединение reducer‐ов](https://github.com/uniqcle/JavaScript/wiki/store.-redux#%D0%BE%D0%B1%D1%8A%D0%B5%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-reducer%D0%BE%D0%B2)
   - [редактирование reducer'ов](https://github.com/uniqcle/JavaScript/wiki/store.-redux#%D1%80%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-reducer%D0%BE%D0%B2)
   - [отдельные ф‐ии action](https://github.com/uniqcle/JavaScript/wiki/store.-redux#%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%84%D0%B8%D0%B8-action)
+  - [Асинх. Redux‐thunk, applyMiddlwere]()
 
 ### Состояние в redux. Базовое понимание
 
@@ -1114,3 +1115,55 @@ export const store = createStore(rootReducer, composeWithDevTools())
 
 </details>
 
+### Асинх. Redux‐thunk, applyMiddlwere
+
+```Redux-thunk``` необходим для того чтобы выполнять ассинхр. ф-ии. 
+
+> ```App.jsx```
+
+```js
+import { ..., addManyUsersAction } from './store/usersReducer';
+
+{/*должна вернуть ф-ию с асснхронным кодом
+и внутри нее будет вызван dispatch, кот. добавит данные в стейт.*/ }
+const fetchUsers = () => {
+  return function (dispatch) {
+    fetch('https://jsonplaceholder.typicode.com/users')
+      .then(res => {
+        return res.json()
+      })
+      .then(data => dispatch(addManyUsersAction(data)))
+  }
+}
+
+{/* диспатч ф-ии, кот. возвращает ф-ию, в кот. запущен диспатч в стейт */}
+<button onClick={() => { dispatch(fetchUsers()) }}>Добавить пользователей из БД</button>
+```
+
+> ```usersReducer.js```
+
+```js
+const ADD_MANY_USERS = 'ADD_MANY_USERS'
+...
+case ADD_MANY_USERS:
+    return {
+        ...state, users: [...state.users, ...action.payload]
+}
+...
+export const addManyUsersAction = (payload) => {
+    return {
+        type: ADD_MANY_USERS, payload
+    }
+}
+```
+
+> ```store/index.js```
+
+```npm i redux-thunk```
+
+```js
+import { applyMiddleware, ...} from 'redux'
+import thunk from 'redux-thunk'
+...
+export const store = createStore(rootReducer, composeWithDevTools(applyMiddleware(thunk)))
+```
