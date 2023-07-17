@@ -84,8 +84,8 @@
 <summary>Redux</summary>
 
    - [store](https://github.com/uniqcle/JavaScript/wiki/store.-redux)
-   - [{```createReducer```, ```createAction```} from ```@reduxjs/toolkit```](https://github.com/uniqcle/JavaScript/wiki/reduxjs-toolkit)
-   - [{```createSlice```} from ```'@reduxjs/toolkit```']()
+   - [toolkitRedux](https://github.com/uniqcle/JavaScript/wiki/reduxjs-toolkit)
+   - [toolkitRedux Slice]()
 
 <details> 
 <summary> redux by Mosh </summary> 
