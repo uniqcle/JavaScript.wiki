@@ -840,3 +840,277 @@ export const store = createStore(rootReducer, composeWithDevTools())
 </details>
 
 ### отдельные ф‐ии action
+
+> ```usersReducer.js```
+
+```js
+const defaultState = {
+    users: [
+        { name: 'John', id: 1 },
+        { name: 'Bob', id: 2 },
+        { name: 'Peter', id: 3 }
+    ]
+}
+
+// переписываем в константы
+const ADD_USER = 'ADD_USER';
+const DELETE_USER = 'DELETE_USER';
+
+export const usersReducer = (state = defaultState, action) => {
+    switch (action.type) {
+        case DELETE_USER:
+            return {
+                ...state,
+                users: [...state.users.filter(user => {
+                    return user.id !== action.payload
+                })]
+            }
+
+        case ADD_USER:
+            return {
+                ...state,
+                users: [...state.users, action.payload]
+            }
+        default:
+            return state;
+    }
+}
+
+// отдельные ф-ии для action'ов,
+// кот. будут возвращать объект сразу с объектом нужного action
+// для того чтобы не вызывать dispatch({ type: 'DELETE_USER', payload: id })
+export const addUserAction = (payload) => {
+    return {
+        type: ADD_USER, payload
+    }
+}
+
+export const deleteUserAction = (payload) => {
+    return {
+        type: DELETE_USER, payload
+    }
+}
+```
+
+> ```App.js```
+
+```js
+import { addUserAction, deleteUserAction } from './store/usersReducer';
+...
+const addUser = (name) => {
+  const user = {
+    name: name,
+    id: Date.now()
+  }
+  // dispatch({ type: 'ADD_USER', payload: user })
+  dispatch(addUserAction(user))
+}
+	
+const deleteUser = (id) => {
+  // dispatch({ type: 'DELETE_USER', payload: id })
+  dispatch(deleteUserAction(id))
+}
+```
+
+<details>
+<summary> пробный код </summary>
+
+> ```index.js```
+
+```js
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import App from './App';
+import { createStore } from 'redux'
+import { Provider } from 'react-redux'
+import { store } from './store'
+
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(
+
+    <Provider store={store}>
+        <App />
+    </Provider>
+);
+```
+
+> ```App.js```
+
+```js
+import { useState } from 'react';
+import './App.css';
+import { useDispatch, useSelector } from 'react-redux'
+
+import { counterIncreaseAction, counterDecreaseAction } from './store/counterReducer';
+import { addUserAction, deleteUserAction } from './store/usersReducer';
+
+function App() {
+  // Достаем из состояние приложеня state.counter
+  const counter = useSelector(state => {
+    return state.count.counter
+  })
+  const users = useSelector(state => state.users.users)
+
+  const dispatch = useDispatch();
+
+  const increase = (value) => {
+    //dispatch({ type: 'INCREASE', payload: value })
+    dispatch(counterIncreaseAction(value))
+  };
+
+  const decrease = (value) => {
+    //dispatch({ type: 'DECREASE', payload: value })
+    dispatch(counterDecreaseAction(value))
+  };
+
+
+  /* users */
+
+  const deleteUser = (id) => {
+    dispatch(deleteUserAction(id))
+  }
+
+  const showUsers = () => {
+    return users.map(user => {
+      return (
+        <div key={user.id} onClick={() => { deleteUser(user.id) }}>{user.name}</div>
+      )
+    })
+  }
+
+  const addUser = (name) => {
+    const user = {
+      name: name,
+      id: Date.now()
+    }
+    dispatch(addUserAction(user))
+  }
+
+  return (
+    <div className='App'>
+      <h1>{counter}</h1>
+      <button onClick={() => decrease(Number(prompt()))}>Уменьшить</button>
+      <button onClick={() => increase(Number(prompt()))}>Увеличить</button>
+
+      <hr />
+
+      <button onClick={() => { addUser(prompt()) }}>Добавить пользователя</button>
+
+      {users.length > 0 ? showUsers() : <h3>Нет пользователей</h3>}
+
+    </div>
+  );
+}
+
+export default App;
+```
+
+> ```counterReducer.js```
+
+```js
+//1. Default state
+const defaultState = {
+    counter: 1
+}
+
+const INCREASE = 'INCREASE';
+const DECREASE = 'DECREASE'
+
+//2. Ф-ия reducer. Ф-ия, кот. меняет объект состояния. 
+// state - состояние
+// action = {type: 'название действия', payload: 'к-л данные'} то действие, кот. хотим совершить
+export const counterReducer = (state = defaultState, action) => {
+
+    switch (action.type) {
+        case INCREASE:
+            return { ...state, counter: state.counter + action.payload }
+        case DECREASE:
+            return { ...state, counter: state.counter - action.payload }
+        default:
+            return state
+    }
+}
+
+export const counterIncreaseAction = (value) => {
+    return {
+        type: INCREASE, payload: value
+    }
+}
+
+export const counterDecreaseAction = (value) => {
+    return {
+        type: DECREASE, payload: value
+    }
+}
+```
+
+> ```usersReducer.js```
+
+```js
+const defaultState = {
+    users: [
+        { name: 'John', id: 1 },
+        { name: 'Bob', id: 2 },
+        { name: 'Peter', id: 3 }
+    ]
+}
+
+// переписываем в константы
+const ADD_USER = 'ADD_USER';
+const DELETE_USER = 'DELETE_USER';
+
+export const usersReducer = (state = defaultState, action) => {
+    switch (action.type) {
+        case DELETE_USER:
+            return {
+                ...state,
+                users: [...state.users.filter(user => {
+                    return user.id !== action.payload
+                })]
+            }
+
+        case ADD_USER:
+            return {
+                ...state,
+                users: [...state.users, action.payload]
+            }
+        default:
+            return state;
+    }
+}
+
+// отдельные ф-ии для action'ов,
+// кот. будут возвращать объект сразу с объектом нужного action
+// для того чтобы не вызывать dispatch({ type: 'DELETE_USER', payload: id })
+export const addUserAction = (payload) => {
+    return {
+        type: ADD_USER, payload
+    }
+}
+
+export const deleteUserAction = (payload) => {
+    return {
+        type: DELETE_USER, payload
+    }
+}
+```
+
+> ```store/index.js```
+
+```js
+import { combineReducers, createStore } from 'redux'
+import { counterReducer } from './counterReducer'
+import { usersReducer } from './usersReducer'
+import { composeWithDevTools } from 'redux-devtools-extension'
+
+const rootReducer = combineReducers({
+    count: counterReducer,
+    users: usersReducer
+})
+
+export const store = createStore(rootReducer, composeWithDevTools())
+```
+
+</details>
+
