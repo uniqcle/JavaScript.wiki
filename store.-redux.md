@@ -319,3 +319,5 @@ export const store = createStore(rootReducer, composeWithDevTools(applyMiddlewar
 ```
 
 </details>
+
+### Объединение reducer‐ов
