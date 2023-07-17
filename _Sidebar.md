@@ -85,7 +85,7 @@
 
    - [store](https://github.com/uniqcle/JavaScript/wiki/store.-redux)
    - [toolkitRedux](https://github.com/uniqcle/JavaScript/wiki/reduxjs-toolkit)
-   - [toolkitRedux Slice]()
+   - [toolkitRedux Slice](https://github.com/uniqcle/JavaScript/wiki/toolkit-redux.-Slice)
 
 <details> 
 <summary> redux by Mosh </summary> 
