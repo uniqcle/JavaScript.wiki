@@ -1,1 +1,1 @@
-toolkit redux. Slice
+```npm i @reduxjs/toolkit```
