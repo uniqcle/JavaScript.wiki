@@ -215,4 +215,80 @@ const Table = ({ tableName, users, deleteUser }) => {
 ...
 ```
 
+<details>
+<summary> полный код </summary> 
 
+> ```index.js```
+
+```js
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+
+import { Provider } from 'react-redux';
+import { store } from './reduxToolkitSlice'
+
+import App from './App';
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(
+
+  <Provider store={store}>
+    <App />
+  </Provider>
+
+);
+```
+
+> ```reduxToolkitSlice/tableNameReducer.js```
+
+```js
+import { createSlice } from '@reduxjs/toolkit'
+
+const tableNameSlice = createSlice({
+    name: 'tableName',
+    initialState: {
+        tableName: ''
+    },
+    reducers: {
+        setTableNameAction(state, action) {
+            state.tableName = action.payload
+        }
+    }
+})
+
+export default tableNameSlice.reducer;
+export const { setTableNameAction } = tableNameSlice.actions; 
+```
+
+> ```reduxToolkitSlice/usersReducer.js```
+
+```js
+import { createSlice } from '@reduxjs/toolkit';
+
+const usersSlice = createSlice({
+    name: 'users',
+    initialState: {
+        users: []
+    },
+    reducers: {
+        getUsersAction(state, action) {
+            state.users = [...state.users, ...action.payload]
+        },
+
+        addUserAction(state, action) {
+            state.users.push(action.payload)
+        },
+
+        deleteUserAction(state, action) {
+            const index = state.users.findIndex(user => user.id === action.payload)
+            state.users.splice(index, 1)
+        }
+    }
+})
+
+export default usersSlice.reducer;
+export const { getUsersAction, addUserAction, deleteUserAction } = usersSlice.actions;
+```
+
+
+</details>
