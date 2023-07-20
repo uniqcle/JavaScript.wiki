@@ -213,6 +213,7 @@ const Table = ({ tableName, users, deleteUser }) => {
         <table className="table">
             <caption>{tableName}</caption>
 ...
+
 ```
 
 
