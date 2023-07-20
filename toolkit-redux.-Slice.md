@@ -215,7 +215,4 @@ const Table = ({ tableName, users, deleteUser }) => {
 ...
 ```
 
-<details>
-<summary> полный код </summary> 
 
-</details>
