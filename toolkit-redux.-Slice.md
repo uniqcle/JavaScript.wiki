@@ -188,7 +188,7 @@ const Main = ({ tableName, setTableName, getUsers, addUser }) => {
             <button onClick={e => dispatch(addUser(e))} className="btn btn-primary">Добавить 1 пользователя</button>
             <button onClick={e => dispatch(getUsers(e))} className="btn btn-primary">Добавить пользователей</button>
         </form>
-```
+...
 ```
 
 > ```Table.js```
@@ -213,7 +213,6 @@ const Table = ({ tableName, users, deleteUser }) => {
         <table className="table">
             <caption>{tableName}</caption>
 ...
-
 ```
 
 
