@@ -20,7 +20,7 @@ console.log(style)
 console.log(document.documentElement.scrollTop)
 ```
 
-[sadfsdafs](https://disk.yandex.ru/i/szLiDyE_-Uo_Fg)
+[metric](https://disk.yandex.ru/i/szLiDyE_-Uo_Fg)
 
 
 ### Свойства
