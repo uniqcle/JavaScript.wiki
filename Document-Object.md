@@ -20,6 +20,8 @@ console.log(style)
 console.log(document.documentElement.scrollTop)
 ```
 
+![](https://disk.yandex.ru/i/szLiDyE_-Uo_Fg)
+
 ### Свойства
 
 | Свойство  |     Значение    |   
