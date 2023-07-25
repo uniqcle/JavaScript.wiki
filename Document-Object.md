@@ -12,6 +12,12 @@ btn.addEventListener('click', function () {
     //box.style.height = box.scrollHeight + 'px';
     console.log(box.scrollTop)
     console.log(box.getBoundingClientRect()) // получение координат
+
+// получаем все измененные стили
+const style = window.getComputedStyle(box)
+console.log(style)
+
+console.log(document.documentElement.scrollTop)
 ```
 
 ### Свойства
