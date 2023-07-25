@@ -1,6 +1,18 @@
-document – HTML документ, загруженный в окно (вкладку) браузера. Он является корневым узлом HTML документа и "владельцем" всех других узлов: элементов, текстовых узлов, атрибутов и комментариев. Объект document содержит свойства и методы для доступа ко всем узловым объектам. document как и другие объекты, является частью объекта window и, следовательно, он может быть доступен как window.document.
+```js
+const width = box.clientWidth;
+const height = box.clientHeight;
 
-Объект Document используется для получения, изменения или добавления содержимого в HTML-документ и для обработки событий в этом документе.
+const width = box.offsetWidth;
+const height = box.offsetHeight;
+
+const width = box.scrollWidth;
+const height = box.scrollHeight;
+
+btn.addEventListener('click', function () {
+    //box.style.height = box.scrollHeight + 'px';
+    console.log(box.scrollTop)
+    console.log(box.getBoundingClientRect()) // получение координат
+```
 
 ### Свойства
 
