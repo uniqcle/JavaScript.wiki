@@ -21,7 +21,7 @@ showThis(3, 4)
 ```
 
 <details>
-<summary> для возвращения свойств объекта window </summary> 
+<summary> пример. для возвращения свойств объекта window </summary> 
 
 Когда ф-я создается на верхнем уровне сценария (т.е не внутри др. объекта или ф-ии), она находится в глобальной области видимости или глобальный контекст. 
 По умолч. таким контекстом является объект window, т.е оперирует объектом окна. 
@@ -66,7 +66,40 @@ shape.getWidth();
 
 </details>
 
-> ### 2. Контекст у методов объекта - сам объект.  А если вызывается ф-я внутри метода, то контекст теряется - ```undefined```, поэтому используем стрелочн. ф-ию ```() => {}```
+> ### 2. ```this``` в конструкторах и классах - это новый экземпляр объекта. 
+
+```js
+function User(name, id) {
+    this.name = name;
+    this.id = id
+    this.hello = function () {
+        console.log(`Hello, ${this.name}`)
+    }
+}
+let Ivan = new User('Ivan', 10) 
+```
+
+<details>
+<summary> пример. методы в объектах </summary>
+
+```js
+// Метод getArea() находится внутри объекта shape, 
+// поэтому this указывает на этот объект shape, в котором содержится этот метод
+
+var shape = {
+	width: 600, 
+	height: 400, 
+	getArea: function(){
+		return this.width * this.height; // Равноценно shape.width * shape.height
+	}
+}; 
+```
+
+Если бы мы создавали несколько объектов при помощи конструктора объектов (причем у каждой фигуры были бы свои размеры), то ```this``` указывало бы на конкретный экземпляр создаваемого объекта.  При вызове метода ```getArea()``` он рассчитывал бы размеры данного конкретного экземпляра объекта. 
+
+</details>
+
+> ### 3. Контекст у методов объекта - сам объект.  А если вызывается ф-я внутри метода, то контекст теряется - ```undefined```, поэтому используем стрелочн. ф-ию ```() => {}```
 
 ```js
 const obj = {
@@ -86,7 +119,7 @@ obj.sum()
 ```
 
 <details> 
-<summary> вариант со стрелочной ф-ей </summary> 
+<summary> пример. вариант со стрелочной ф-ей </summary> 
 
 ```js
 const objArrow = {
@@ -107,6 +140,8 @@ objArrow.sum()
 
 </details>
 
+> ### Потеря контекста
+
 Пример с обработчиком событий. При передаче ```callback``` контекст теряется. 
 
 ```js
@@ -121,39 +156,114 @@ btn.addEventListener('click', () => {
 })
 ```
 
-
-> ### 3. ```this``` в конструкторах и классах - это новый экземпляр объекта. 
+> Проблема. ```this``` внутри функции ```callback``` ссылается на ```window```, а не на объект который нам нужен
 
 ```js
-function User(name, id) {
-    this.name = name;
-    this.id = id
-    this.hello = function () {
-        console.log(`Hello, ${this.name}`)
+var obj = {
+    objName: "Object with array",
+    numbers: [10, 15, 25, 05],
+    value: 100,
+    increaseArrayOnValue: function () {
+        this.numbers.forEach(function (item) {
+            console.log(this); // Window
+            console.log(item); // 15
+            console.log(this.value); // undefined
+            console.log(item + this.value); // NaN
+        })
     }
 }
-let Ivan = new User('Ivan', 10) 
+
+obj.increaseArrayOnValue();
 ```
 
 <details>
-<summary> методы в объектах </summary>
+<summary> 1-й вариант решения: Сохраняем this в that </summary>
 
 ```js
-// Метод getArea() находится внутри объекта shape, 
-// поэтому this указывает на этот объект shape, в котором содержится этот метод
+var obj = {
+    objName: "Object with array",
+    numbers: [10, 15, 25, 05],
+    value: 100,
+    increaseArrayOnValue: function(){
+        var that = this;
+        this.numbers.forEach(function(item){
+            console.log(that);
+            console.log(item); // 15
+            console.log(that.value); // undefined
+            console.log(item + that.value); // NaN
+        })
+    }
 
-var shape = {
-	width: 600, 
-	height: 400, 
-	getArea: function(){
-		return this.width * this.height; // Равноценно shape.width * shape.height
-	}
-}; 
+}
+obj.increaseArrayOnValue();
 ```
 
-Если бы мы создавали несколько объектов при помощи конструктора объектов (причем у каждой фигуры были бы свои размеры), то ```this``` указывало бы на конкретный экземпляр создаваемого объекта.  При вызове метода ```getArea()``` он рассчитывал бы размеры данного конкретного экземпляра объекта. 
+</details>
+
+<details>
+<summary> 2-й вариант решения: Привязка контекста через bind() </summary>
+
+```js
+var obj = {
+    objName: "Object with array",
+    numbers: [10, 15, 25, 05],
+    value: 100,
+    increaseArrayOnValue: function () {
+
+        this.numbers.forEach(function (item) {
+            console.log(this); // Window
+            console.log(item); // 15
+            console.log(this.value); // undefined
+            console.log(item + this.value); // NaN
+        }.bind(this))
+
+    }
+
+}
+obj.increaseArrayOnValue();
+```
 
 </details>
+
+<details>
+<summary> 3-й вариант решения: Используем стрелочную ф-и </summary>
+
+```js 
+var obj = {
+    objName: "Object with array",
+    numbers: [10, 15, 25, 05],
+    value: 100,
+    increaseArrayOnValue: function () {
+        this.numbers.forEach((item)=>{
+            console.log(this); // obj
+            console.log(item); // 15
+            console.log(this.value); // 100
+            console.log(item + this.value); // 115
+        })
+    }
+}
+obj.increaseArrayOnValue();
+```
+
+</details> 
+
+```
+Выводы:
+1) Синтаксис стрелочной функции:
+() => {}
+
+2) Сокращенный синтаксис стрелочной функции:
+() => return value or expression;
+
+3) Стрелочная функция не имеет своего this, а заимствует его из окружения первой нормальной функции, 
+метода или объекта в котором находится.
+
+4) Алгоритм поиска определения this для стрелочной функции:
+
+1. Идем вверх до первой нормальной функции (метода или объекта)
+2. Смотрим в каком окружении находится эта функция (метод или объект)
+3. this "ссылается" на это окружение
+```
 
 
 > ### 5. ```() => {}``` у стрелочн. ф-ии нет своего контекста вызова.  Берет у своего родителя
@@ -176,7 +286,7 @@ objArrow.sum()
 ```
 
 <details>
-<summary> Стрелочные функции и this </summary>
+<summary> пример. стрелочные функции и this </summary>
 
 ```js
 /* ------------------------- ES5 ----------------------------------*/
@@ -239,6 +349,8 @@ this в стрелочной функции - делит this с окружен�
 3. this "ссылается" на это окружение
 ```
 
+<details>
+<summary> Примеры контекста this в стрелочных ф-х </summary> 
 
 ```js
 /* --------------------------- Пример 1 ----------------------------- */
@@ -276,110 +388,15 @@ var objectOuter = {
 objectOuter.someAction();
 ```
 
+</details>
+
 ``` 
 1. Идем вверх до первой нормальной функции (метода или объекта)
 2. Смотрим в каком окружении находится эта функция (метод или объект)
 3. this "ссылается" на это окружение
 ``` 
 
-```js
-/* ------------------------- Пример из реальной жизни --------------------------- */
 
-// Проблема. this внутри функции callback ссылается на window,
-// а не на объект который нам нужен
-
-var obj = {
-    objName: "Object with array",
-    numbers: [10, 15, 25, 05],
-    value: 100,
-    increaseArrayOnValue: function () {
-        this.numbers.forEach(function (item) {
-            console.log(this); // Window
-            console.log(item); // 15
-            console.log(this.value); // undefined
-            console.log(item + this.value); // NaN
-        })
-    }
-
-}
-
-obj.increaseArrayOnValue();
-
-
-/* -------------------- 1-й вариант решения: Сохраняем this в that --------------- */
-
-var obj = {
-    objName: "Object with array",
-    numbers: [10, 15, 25, 05],
-    value: 100,
-    increaseArrayOnValue: function(){
-        var that = this;
-        this.numbers.forEach(function(item){
-            console.log(that);
-            console.log(item); // 15
-            console.log(that.value); // undefined
-            console.log(item + that.value); // NaN
-        })
-    }
-
-}
-obj.increaseArrayOnValue();
-
-/* ------------- 2-й вариант решения: Привязка контекста через bind() ----------- */
-
-var obj = {
-    objName: "Object with array",
-    numbers: [10, 15, 25, 05],
-    value: 100,
-    increaseArrayOnValue: function () {
-
-        this.numbers.forEach(function (item) {
-            console.log(this); // Window
-            console.log(item); // 15
-            console.log(this.value); // undefined
-            console.log(item + this.value); // NaN
-        }.bind(this))
-
-    }
-
-}
-obj.increaseArrayOnValue();
-
-/* ------------- 3-й вариант решения: Используем стрелочную ф-и ----------- */
- 
-var obj = {
-    objName: "Object with array",
-    numbers: [10, 15, 25, 05],
-    value: 100,
-    increaseArrayOnValue: function () {
-        this.numbers.forEach((item)=>{
-            console.log(this); // obj
-            console.log(item); // 15
-            console.log(this.value); // 100
-            console.log(item + this.value); // 115
-        })
-    }
-}
-obj.increaseArrayOnValue();
-``` 
-
-```
-Выводы:
-1) Синтаксис стрелочной функции:
-() => {}
-
-2) Сокращенный синтаксис стрелочной функции:
-() => return value or expression;
-
-3) Стрелочная функция не имеет своего this, а заимствует его из окружения первой нормальной функции, 
-метода или объекта в котором находится.
-
-4) Алгоритм поиска определения this для стрелочной функции:
-
-1. Идем вверх до первой нормальной функции (метода или объекта)
-2. Смотрим в каком окружении находится эта функция (метод или объект)
-3. this "ссылается" на это окружение
-```
 
 
 
