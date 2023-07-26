@@ -393,7 +393,8 @@ justSay('Smith')
 ```
 
 
-> ### ```call```, ```apply```, ```bind``` - привязка/переопределение контекста
+<details>
+<summary> call, apply, bind - привязка/переопределение контекста </summary>
 
 ```js
 // this всегда ссылается на тот объект, который вызвал этот метод
@@ -442,6 +443,7 @@ maryFormal('formal', 'вечер')
 john.sayHello.bind(mary)('friendly', 'день')
 ```
 
+</details>
 
 <details> 
 <summary> call() </summary>
