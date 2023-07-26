@@ -1,15 +1,16 @@
 
 ```this``` используется в функциях и объектах. Это то что окружает ф-ию и в каких условиях она вызывается. 
 
-> 1. Обычная ф-ия: ```this``` - window, но если ```use strict``` - ```undefined```
+> #### 1. Обычная ф-ия: ```this``` - window, но если ```use strict``` - ```undefined```
 
 ```js
-'use strict';
+//'use strict';
+
 function showThis(a, b) {
-    console.log(this)
+    console.log(this) // window
 
     function sum() {
-        console.log(this)
+        console.log(this) // window
         return a + b
     }
 
