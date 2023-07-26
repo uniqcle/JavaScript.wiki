@@ -46,6 +46,24 @@ var showWidth = function(){
 }; 
 ```
 
+Если именованная ф-я определяется в глобальном области видимости, а затем используется как метод объекта, ```this``` указывает на тот объект, в котором содержится этот метод.
+```js
+// Ф-я выражение showWidth() присваивается как метод объекта
+var width = 500; 
+var shape = {width: 300}; 
+
+var showWidth = function(){
+	document.write(this.width);
+}; 
+// Указывает, что ф-я showWidth() используется как метод объекта shape.
+// Метод получает другое имя getWidth()
+shape.getWidth = showWidth; 
+// При вызове метода getWidth(), хотя он и используется ф-ю showWidth(), 
+// this теперь указывает на объект shape, а не на глобальный контекст. 
+// На страницу запишется  300
+shape.getWidth(); 
+```
+
 </details>
 
 > ### 2. Контекст у методов объекта - сам объект.  А если вызывается ф-я внутри метода, то контекст теряется - ```undefined```, поэтому используем стрелочн. ф-ию ```() => {}```
@@ -93,12 +111,12 @@ objArrow.sum()
 
 ```js
 btn.addEventListener('click', function () {
-    console.log(this) // сам элемент, на кот. произошло событие. this = event.target
+    console.log(this) // button. сам элемент, на кот. произошло событие. this = event.target
     this.style.backgroundColor = 'red'
 })
 
 btn.addEventListener('click', () => {
-    console.log(this) // контекс вызова теряется. Поэтому используют e.target
+    console.log(this) // undefined. контекс вызова теряется. Поэтому используют e.target
     this.style.backgroundColor = 'red'
 })
 ```
@@ -137,25 +155,10 @@ var shape = {
 
 </details>
 
-### Function-Expression in Object
 
-Если именованная ф-я определяется в глобальном области видимости, а затем используется как метод объекта, ```this``` указывает на тот объект, в котором содержится этот метод.
-```js
-// Ф-я выражение showWidth() присваивается как метод объекта
-var width = 500; 
-var shape = {width: 300}; 
+ 
 
-var showWidth = function(){
-	document.write(this.width);
-}; 
-// Указывает, что ф-я showWidth() используется как метод объекта shape.
-// Метод получает другое имя getWidth()
-shape.getWidth = showWidth; 
-// При вызове метода getWidth(), хотя он и используется ф-ю showWidth(), 
-// this теперь указывает на объект shape, а не на глобальный контекст. 
-// На страницу запишется  300
-shape.getWidth(); 
-```
+
 
 ### Стрелочные функции и ключевое слово ```this```
 
