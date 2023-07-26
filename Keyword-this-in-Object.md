@@ -58,6 +58,28 @@ const obj = {
 obj.sum()
 ```
 
+<details> 
+<summary> вариант со стрелочной ф-ей </summary> 
+
+```js
+const objArrow = {
+    a: 20,
+    b: 15,
+    sum: function () {
+        console.log(this) // obj
+
+        const shout = () => {
+            console.log(this) // obj
+        }
+        shout();
+    }
+}
+
+objArrow.sum()
+```
+
+</details>
+
 
 ### Variables in Global Scope 
 
