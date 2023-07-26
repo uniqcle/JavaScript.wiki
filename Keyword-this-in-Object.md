@@ -89,6 +89,20 @@ objArrow.sum()
 
 </details>
 
+Пример с обработчиком событий. При передаче ```callback``` контекст теряется. 
+
+```js
+btn.addEventListener('click', function () {
+    console.log(this) // сам элемент, на кот. произошло событие. this = event.target
+    this.style.backgroundColor = 'red'
+})
+
+btn.addEventListener('click', () => {
+    console.log(this) // контекс вызова теряется. Поэтому используют e.target
+    this.style.backgroundColor = 'red'
+})
+```
+
 
 > ### 3. ```this``` в конструкторах и классах - это новый экземпляр объекта. 
 
@@ -107,7 +121,9 @@ let Ivan = new User('Ivan', 10)
 <summary> методы в объектах </summary>
 
 ```js
-// Метод getArea() находится внутри объекта shape, поэтому this указывает на этот объект shape, в котором содержится этот метод
+// Метод getArea() находится внутри объекта shape, 
+// поэтому this указывает на этот объект shape, в котором содержится этот метод
+
 var shape = {
 	width: 600, 
 	height: 400, 
