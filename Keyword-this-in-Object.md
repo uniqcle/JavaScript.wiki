@@ -5,7 +5,6 @@
 
 ```js
 'use strict';
-
 function showThis(a, b) {
     console.log(this)
 
