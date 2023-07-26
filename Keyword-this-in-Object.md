@@ -156,11 +156,27 @@ var shape = {
 </details>
 
 
- 
+> ### 5. ```() => {}``` у стрелочн. ф-ии нет своего контекста вызова.  Берет у своего родителя
 
+```js
+const objArrow = {
+    a: 20,
+    b: 15,
+    sum: function () {
+        console.log(this) // objArrow
 
+        const shout = () => {
+            console.log(this) // objArrow
+        }
+        shout();
+    }
+}
 
-### Стрелочные функции и ключевое слово ```this```
+objArrow.sum() 
+```
+
+<details>
+<summary> Стрелочные функции и this </details>
 
 ```js
 /* ------------------------- ES5 ----------------------------------*/
@@ -175,7 +191,7 @@ var objectOne = {
         function printToConsole(){
             console.log("-----------------");
             console.log(this);
-            console.log(this.objectName);
+            console.log(this.objectName);  // undefined
             console.log("-----------------");
         }
 
@@ -208,6 +224,8 @@ var objectOne = {
 objectOne.sayHi();
 ``` 
 
+</details>
+
 ```
 Стрелочные функции особенные:
 у них нет своего «собственного» this. Если мы используем this внутри стрелочной функции, 
@@ -220,6 +238,7 @@ this в стрелочной функции - делит this с окружен�
 2. Смотрим в каком окружении находится эта функция (метод или объект)
 3. this "ссылается" на это окружение
 ```
+
 
 ```js
 /* --------------------------- Пример 1 ----------------------------- */
