@@ -168,7 +168,7 @@ var obj = {
     increaseArrayOnValue: function () {
         this.numbers.forEach(function (item) {
             console.log(this); // Window
-            console.log(item); // 15
+            console.log(item); // 10
             console.log(this.value); // undefined
             console.log(item + this.value); // NaN
         })
@@ -191,8 +191,8 @@ var obj = {
         this.numbers.forEach(function(item){
             console.log(that);
             console.log(item); // 15
-            console.log(that.value); // undefined
-            console.log(item + that.value); // NaN
+            console.log(that.value); // 100
+            console.log(item + that.value); // 115
         })
     }
 
@@ -215,8 +215,8 @@ var obj = {
         this.numbers.forEach(function (item) {
             console.log(this); // Window
             console.log(item); // 15
-            console.log(this.value); // undefined
-            console.log(item + this.value); // NaN
+            console.log(this.value); // 100
+            console.log(item + this.value); // 115
         }.bind(this))
 
     }
@@ -361,7 +361,14 @@ objectOuter.someAction();
 
 </details>
 
- 
+
+```
+Алгоритм поиска определения this для стрелочной функции:
+
+1. Идем вверх до первой нормальной функции (метода или объекта)
+2. Смотрим в каком окружении находится эта функция (метод или объект)
+3. this "ссылается" на это окружение
+```  
 
 
 > ### 5. Ручное привязка контекста ```this```: ```call```, ```apply```, ```bind```
