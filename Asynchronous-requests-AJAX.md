@@ -1,3 +1,5 @@
+### GET
+
 ```js
 const inputRub = document.querySelector('#rub'),
     inputUsd = document.querySelector('#usd');
@@ -41,6 +43,8 @@ inputRub.addEventListener('input', () => {
 
 ```open```, вопреки своему названию, не открывает соединение. Он лишь конфигурирует запрос. 
 
+```timeout``` время, кот. готовы ждать ответ ```request.timeout = 10000; // указывается в миллисекундах, т.е. 10 секунд```.  Если запрос не успевает выполниться в установленное время, то он прерывается, и происходит событие ```timeout```.
+
 > свойства ответа
 
 ```
@@ -50,14 +54,6 @@ repsonse - данные от сервера
 readyState - текущ. состояние запроса (0 - UNSET, 1 - OPENED, 3 - LOADING, 4 - DONE)
 ```
 
-> события запроса
-
-```
-readystatechange - отслеживает статус готовности нашего запроса в данный момент. 
-load - когда запрос полностью загрузился
-```
-
-
 ```
 UNSENT = 0; // исходное состояние
 OPENED = 1; // вызван метод open
@@ -65,7 +61,16 @@ HEADERS_RECEIVED = 2; // получены заголовки ответа
 LOADING = 3; // ответ в процессе передачи (данные частично получены)
 DONE = 4; // запрос завершён
 ```
+
+> события запроса
+
+```
+readystatechange - отслеживает статус готовности нашего запроса в данный момент. 
+load - когда запрос полностью загрузился
+```
+
 Состояния объекта ```XMLHttpRequest``` меняются в таком порядке: ```0 → 1 → 2 → 3 → … → 3 → 4```. Состояние ```3``` повторяется каждый раз, когда получена часть данных.
+
 ```js
   if (xhr.readyState == 3) {
     // загрузка
@@ -75,17 +80,10 @@ DONE = 4; // запрос завершён
   }
 ```
  
-#### ```timeout```
-
-Таймаут (промежуток времени, который мы готовы ждать ответ) ```xhr.timeout = 10000; // таймаут указывается в миллисекундах, т.е. 10 секунд```
-
-Если запрос не успевает выполниться в установленное время, то он прерывается, и происходит событие ```timeout```.
 
 
- 
 
-
-### Method ```POST```
+### ```POST```
 
 Изменим вышеприведённый пример. Теперь AJAX запрос к серверу будет выполняться после нажатию на кнопку. Он будет получать имя, которое ввёл пользователь в элемент ```input``` и отправлять его посредством метода ```POST``` на сервер. После получения ответа с сервера, заменим им содержимое элемента ```div``` на странице.
 ```html
@@ -145,28 +143,7 @@ document.addEventListener("DOMContentLoaded",function() {
 </body>
 </html>
 ```
-php
-```php
-<?php
-// создадим переменную для формирования ответа
-$output ='';
-// если в массиве пост есть ключ nameUser, то
-if (isset($_POST['nameUser'])) {
-  // в переменную name помещаем переданное с помощью запроса имя
-  $name = $_POST['nameUser'];
-  // добавляем в переменную output строку приветствия с именем
-  $output .= 'Здравствуйте, '.$name.'! ';
-  // добавляем в переменную output IP-адрес пользователя
-  if ($_SERVER['REMOTE_ADDR']) {
-    $output .= 'Ваш IP адрес: '. $_SERVER['REMOTE_ADDR'];
-  }
-  else {
-   $output .= 'Ваш IP адрес неизвестен.';
-  }
-  // выводим ответ
-  echo $output;
-}
-```
+
 
 
 
@@ -174,21 +151,16 @@ if (isset($_POST['nameUser'])) {
 <summary> пример кода Ajax </summary> 
 
 ```js
-// 1. Создаём новый XMLHttpRequest-объект
 let xhr = new XMLHttpRequest();
-
-// 2. Настраиваем его: GET-запрос по URL /article/.../load
 xhr.open('GET', '/article/xmlhttprequest/example/load');
-
-// 3. Отсылаем запрос
 xhr.send();
 
-// 4. Этот код сработает после того, как мы получим ответ сервера
+// сработает после того, как мы получим ответ сервера
 xhr.onload = function() {
-  if (xhr.status != 200) { // анализируем HTTP-статус ответа, если статус не 200, то произошла ошибка
-    alert(`Ошибка ${xhr.status}: ${xhr.statusText}`); // Например, 404: Not Found
-  } else { // если всё прошло гладко, выводим результат
-    alert(`Готово, получили ${xhr.response.length} байт`); // response -- это ответ сервера
+  if (xhr.status != 200) { // анализируем HTTP-статус ответа
+    alert(`Ошибка ${xhr.status}: ${xhr.statusText}`); 
+  } else { // если всё прошло гладко
+    alert(`Готово, получили ${xhr.response.length} байт`); 
   }
 };
 
@@ -204,38 +176,6 @@ xhr.onprogress = function(event) {
 xhr.onerror = function() {
   alert("Запрос не удался");
 };
-```
-</details>
-
-<details> 
-<summary> С использованием атрибута событий onclick при нажатии на кнопку вызываем функцию getPhone </summary> 
-
-```html
-<!DOCTYPE html>
-<html>
-	<head>
-		<title>Использование JavaScript методов open() и send() объекта XMLHttpRequest</title>
-	</head>
-	<body>
-		<button onclick = "getPhone()">Запросить телефон</button> <!-- добавляем атрибут событий onclick -->
-		<div id = "demo"></div>
-		<script>
-	function getPhone() {
-	  let xhr = new XMLHttpRequest(); // инициализируем переменную новым объектом XMLHttpRequest
-	  xhr.open("GET", "user.json"); // определяем параметры для запроса 
-	  xhr.send(); // отправляем запрос на сервер
-
-	  xhr.onreadystatechange = function() {
-	    // проверяем состояние запроса и числовой код состояния HTTP ответа
-	    if (this.readyState == 4 && this.status == 200) {
-	      const data = JSON.parse(this.responseText); // анализируем строку в формате JSON и инициализируем переменную значением, полученным в ходе анализа
-	      document.getElementById("demo").innerHTML = "Телефон пользователя: " + data.phone; // находим элемент по id и изменяем его содержимое значением ключа объекта, содержащегося в переменной
-	    }
-	  }; 
-	}
-		</script>
-	</body>
-</html>
 ```
 </details>
 
@@ -279,7 +219,7 @@ if(xhr.status === 200) {
 
 
 <details> 
-<summary> Загрузка XML с помощью Ajax </summary> 
+<summary> загрузка XML с помощью Ajax </summary> 
 
 ```html
 <!DOCTYPE html>
