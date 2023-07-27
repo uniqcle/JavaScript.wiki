@@ -48,7 +48,6 @@
 <details>
 <summary>basics</summary>
 
-   - [json server](https://github.com/uniqcle/JavaScript/wiki/json-server)
    - [```Router```](https://github.com/uniqcle/JavaScript/wiki/Router)
    - [links, params](https://github.com/uniqcle/JavaScript/wiki/links,-useParams)
 
@@ -111,7 +110,7 @@
 <details> 
 <summary> Packs, Tools, API's </summary> 
  
-  - [API](https://github.com/uniqcle/JavaScript/wiki/API)
+  - [json server](https://github.com/uniqcle/JavaScript/wiki/json-server), [API](https://github.com/uniqcle/JavaScript/wiki/API)
   - [Debug](https://github.com/uniqcle/JavaScript/wiki/Debug)
   - [Webpack](https://github.com/uniqcle/JavaScript/wiki/Webpack), [Babel](https://github.com/uniqcle/JavaScript/wiki/Babel)
   - [Lodash](https://github.com/uniqcle/JavaScript/wiki/Lodash)
