@@ -20,7 +20,6 @@ inputRub.addEventListener('input', () => {
         }
     })
 
-    /*
     // или такой вариант
     request.addEventListener('readystatechange', () => {
         if (request.readyState === 4 && request.status == 200) {
@@ -30,7 +29,6 @@ inputRub.addEventListener('input', () => {
             inputUsd.value = 'Что-то пошло не так...'
         }
     })
-    */
 })
 ```
 
