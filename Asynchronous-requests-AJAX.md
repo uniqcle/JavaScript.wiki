@@ -1,23 +1,54 @@
-* [Sequence of actions](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-requests-AJAX#sequence-of-actions)
-* [Method ```GET```](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-requests-AJAX#method-get)
-* [Method ```POST```](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-requests-AJAX#method-post)
-* [Response Properties](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-requests-AJAX#response-properties)
-* [Examples](https://github.com/uniqcle/JavaScript/wiki/Asynchronous-requests-AJAX#examples)
- 
-Ajax - способ загрузки данных в определенную часть страницы без ее полного обновления. 
-Данные часто передаются в формате JSON (JavaScript Object Notation).
- 
-## Sequence of actions
+```js
+const inputRub = document.querySelector('#rub'),
+    inputUsd = document.querySelector('#usd');
 
-### 1. **Подготовим данные**, необходимые для выполнения запроса на сервере. 
+inputRub.addEventListener('input', () => {
+    const request = new XMLHttpRequest();   //экземпляр запроса. Нет аргументов
 
-Если для выполнения запроса на сервере данные никакие не нужны, то данный этап можно пропустить.
+    // xhr.open(method, URL, [async, user, password])
+    request.open('GET', 'http://localhost:8000/current');  // собирает настройки для запроса
+    request.setRequestHeader('Content-type', 'application/json; charset=utf-8');
+    request.send() // отправляем запрос. 
 
-### 2. **Создаем объект** класса ```XMLHttpRequest``` (экземпляр запроса)
+    request.addEventListener('load', () => {
+        if (request.status === 200) {
+            const data = JSON.parse(request.response)
+            inputUsd.value = (+inputRub.value / data.usd).toFixed(2)
+        } else {
+            inputUsd.value = 'Что-то пошло не так...'
+        }
+    })
 
-```var xhr = new XMLHttpRequest(); // у конструктора нет аргументов```
+    /*
+    // или такой вариант
+    request.addEventListener('readystatechange', () => {
+        if (request.readyState === 4 && request.status == 200) {
 
-### 3. **Настроим запрос** с помощью метода ```open()```
+            const data = JSON.parse(request.response)
+            inputUsd.value = (+inputRub.value / data.usd).toFixed(2)
+        } else {
+            inputUsd.value = 'Что-то пошло не так...'
+        }
+    })
+    */
+})
+```
+
+> свойства ответа
+
+```
+  status - статус запроса (200, 404, 503)
+   statusText - текст. описание ответа от сервера (OK, Not Found)
+   repsonse - данные от сервера
+   readyState - текущ. состояние запроса (0 - UNSET, 1 - OPENED, 3 - LOADING, 4 - DONE)
+```
+
+> события запроса
+
+```
+   readystatechange - отслеживает статус готовности нашего запроса в данный момент. 
+   load - когда запрос полностью загрузился
+```
 
 ```xhr.open(method, URL, [async, user, password])```
 
