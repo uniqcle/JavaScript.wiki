@@ -5,8 +5,7 @@ const inputRub = document.querySelector('#rub'),
 inputRub.addEventListener('input', () => {
     const request = new XMLHttpRequest();   //экземпляр запроса. Нет аргументов
 
-    // xhr.open(method, URL, [async, user, password])
-    request.open('GET', 'http://localhost:8000/current');  // собирает настройки для запроса
+    request.open('GET', 'http://localhost:8000/current');  
     request.setRequestHeader('Content-type', 'application/json; charset=utf-8');
     request.send() // отправляем запрос. 
 
@@ -34,25 +33,7 @@ inputRub.addEventListener('input', () => {
 })
 ```
 
-> свойства ответа
-
-```
-  status - статус запроса (200, 404, 503)
-   statusText - текст. описание ответа от сервера (OK, Not Found)
-   repsonse - данные от сервера
-   readyState - текущ. состояние запроса (0 - UNSET, 1 - OPENED, 3 - LOADING, 4 - DONE)
-```
-
-> события запроса
-
-```
-   readystatechange - отслеживает статус готовности нашего запроса в данный момент. 
-   load - когда запрос полностью загрузился
-```
-
-```xhr.open(method, URL, [async, user, password])```
-
-Этот метод обычно вызывается сразу после new XMLHttpRequest. В него передаются основные параметры:
+> собираем настройки для запроса ```request.open(method, URL, [async, user, password])```
 
 - ```method``` – HTTP-метод. Обычно это ```"GET"``` или ```"POST"```.
 - ```URL``` – URL, куда отправляется запрос: строка, может быть и объект URL.
@@ -61,22 +42,32 @@ inputRub.addEventListener('input', () => {
 
 ```open```, вопреки своему названию, не открывает соединение. Он лишь конфигурирует запрос. 
 
-### 4. **Подпишемся на событие** ```onreadystatechange``` объекта ```xhr``` 
-и укажем обработчик в виде анонимной или именованной функции. После этого создадим код внутри этой функции, который будет проверять **состояние ответа**, и выполнять определённые действия на странице. Ответ, который приходит с сервера, всегда находится в свойстве ```responseText```.
+> свойства ответа
 
-```js
-xhr.addEventListener('readystatechange', function() {
-...
+```
+status - статус запроса (200, 404, 503)
+statusText - текст. описание ответа от сервера (OK, Not Found)
+repsonse - данные от сервера
+readyState - текущ. состояние запроса (0 - UNSET, 1 - OPENED, 3 - LOADING, 4 - DONE)
 ```
 
+> события запроса
+
+```
+readystatechange - отслеживает статус готовности нашего запроса в данный момент. 
+load - когда запрос полностью загрузился
+```
+
+ 
 <details> 
-<summary> Слушаем события на xhr c помощью события on </summary> 
+<summary> Слушаем события на request c помощью события on </summary> 
 
 Три наиболее используемых события:
 
 - ```load``` – происходит, когда получен какой-либо ответ, включая ответы с HTTP-ошибкой, например 404.
 - ```error``` – когда запрос не может быть выполнен, например, нет соединения или невалидный URL.
 - ```progress``` – происходит периодически во время загрузки ответа, сообщает о прогрессе. 
+
 ```js
 xhr.onload = function() {  // Когда ответ загрузился
   alert(`Загружено: ${xhr.status} ${xhr.response}`);
