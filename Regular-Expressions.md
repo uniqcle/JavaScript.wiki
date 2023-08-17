@@ -16,6 +16,13 @@ console.log(ans.search(reg))  // показывает первое совпад�
 console.log(ans.match(reg))   // показывает все совпадение. ['An', index: 0, input: 'Andre', groups: undefined]
 
 // Замена
+//что заменяем, на что заменяем
+console.log(ans.replace(/./g, '*'))
+
+// тестирование есть ли в данной регурке что-нибудь
+const ans = 'Andre';
+const regul = /n/ig;
+regul.test(ans)      // true/false
 ```
 
 
