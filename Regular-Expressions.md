@@ -1,3 +1,25 @@
+```js
+
+//  new RegExp('pattern', 'flag')
+// /pattern/f
+
+// Поиск
+const ans = 'Andre';
+const reg = /An/i;          // регулярка
+
+// flags
+// i ищем вне зависимости от регистра
+// g пытаемся найти неск. вхождений
+// m включает многострочный режим
+
+console.log(ans.search(reg))  // показывает первое совпадение. Не ищет по флагу g. 0
+console.log(ans.match(reg))   // показывает все совпадение. ['An', index: 0, input: 'Andre', groups: undefined]
+
+// Замена
+```
+
+
+
 ```abc…```	Letters
 
 ```123…```	Digits
