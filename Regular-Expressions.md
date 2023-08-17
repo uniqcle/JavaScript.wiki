@@ -1,5 +1,4 @@
 ```js
-
 //  new RegExp('pattern', 'flag')
 // /pattern/f
 
@@ -23,6 +22,7 @@ console.log(ans.replace(/./g, '*'))
 const ans = 'Andre';
 const regul = /n/ig;
 regul.test(ans)      // true/false
+
 ```
 
 
