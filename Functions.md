@@ -182,11 +182,15 @@ piped(input)
 const multiply20 = (price) => price * 20;
 const divide100 = (price) => price / 100;
 const normalizePrice = (price) => price.toFixed(2);
+const log = result => console.log(result)
 
-const discount = normalizePrice(divide100(multiply20(200)));
+//const discount = normalizePrice(divide100(multiply20(200)));
 
+const compose = fns => val => fns.reduce((fn1, fn2) => fn2(fn1), val)
+const discount = compose([multiply20, divide100, normalizePrice, log])
 
-
+discount(10)
+// еще вариант
 const arrNum = () => [1, 2, 3, 4, 5];
 const log = result => console.log(result)
 const fnFilter = arr => arr.filter(x => x > 3)
