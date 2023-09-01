@@ -179,6 +179,29 @@ piped(input)
 ```
 
 ```js
+const multiply20 = (price) => price * 20;
+const divide100 = (price) => price / 100;
+const normalizePrice = (price) => price.toFixed(2);
+
+const discount = normalizePrice(divide100(multiply20(200)));
+
+
+
+const arrNum = () => [1, 2, 3, 4, 5];
+const log = result => console.log(result)
+const fnFilter = arr => arr.filter(x => x > 3)
+
+//log(fnFilter(arrNum()))
+// или аналог
+
+const compose = fns => val => fns.reduce((fn1, fn2) => fn2(fn1), val)
+
+const composed = compose([arrNum, fnFilter, log])
+
+composed();
+```
+
+```js
 // Currying 
 function add(a) {
     return function (b) {
