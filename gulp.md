@@ -40,3 +40,14 @@ install gulp command line interface
 ```
 npm install --global gulp-cli
 ```
+
+```js
+const gulp = require('gulp');
+
+gulp.task('hello', function (done) {
+    console.log('Hello from Gulp')
+    done();
+});
+
+gulp.task('default', gulp.series('hello'))
+```
