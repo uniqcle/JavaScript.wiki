@@ -145,10 +145,10 @@ newDate.setDate(0);
 
 ```js
 const calcDaysBetweenDays = (dFirst, dSecond) => {
-  // return (dFirst - dSecond) / (1000 * 60 * 60 * 24); //сколько дней
-  // return (dFirst - dSecond) / (1000 * 60 * 60); //сколько часов
-  //return (dFirst - dSecond) / (1000 * 60); //сколько минут
-  return (dFirst - dSecond) / 1000; //сколько секунд (в одной сек. 1000 мсек)
+  return (dFirst - dSecond) / (1000 * 60 * 60 * 24); //сколько дней
+  return (dFirst - dSecond) / (1000 * 60 * 60);      //сколько часов
+  return (dFirst - dSecond) / (1000 * 60);           //сколько минут
+  return (dFirst - dSecond) / 1000;                  //сколько секунд (в одной сек. 1000 мсек)
 };
 ```
 
