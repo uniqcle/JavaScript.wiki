@@ -1,9 +1,6 @@
 Объект Number является объектом-обёрткой, который позволяет вам работать с числовыми значениями как с объектами. Объект Number создаётся с помощью конструктора Number().
 ```js
 var num = Number("32");
-```
-В контексте обычной функции (то есть, без оператора new), объект Number может использоваться для явного приведения типов. 
-```js
 var num = new Number(value);
 ```
 ### Методы
@@ -17,17 +14,35 @@ var num = new Number(value);
 | toFixed()	| Преобразует число с кол-м знаков после запятой |
 
 ```js
-// Создаем переменную для хранения числа, которое будет использоваться
-var originalNumber = 10.23456;
-// Создаем переменную для хранения сообщения, которое будет отображаться на странице
-var msg = '<h2>исходное число</h2><p>' + originalNumber + '</p>';
-// Округляем число до 3 десятичных разрядов и помещаем полученное значение в переменную msg
-msg += '<h2>3 десят. разряда</h2><p>' + originalNumber.toFixed(3) + '</p>';
-// Округляем число до 3 цифр и помещаем полученное значение в переменную msg
-msg += '<h2>3 цифры</h2><p>' + originalNumber.toPrecision(3) + '</p>';
+// Интернационализация чисел
+const number = 23000;
 
-// Создаем переменную el для записи элемента с идентификатором info
-var el = document.getElementById('info');
-// Записываем сообщение в элемент
-el.innerHTML = msg;
+const optionsRU = {
+  style: "currency",
+  currency: "RUB",
+};
+console.log(new Intl.NumberFormat("ru-RU", optionsRU).format(number)); //23 000,00 ₽
+
+const optionsUS = {
+  style: "currency",
+  currency: "USD",
+};
+console.log(new Intl.NumberFormat("en-US", optionsUS).format(number)); //$23,000.00
+console.log(new Intl.NumberFormat("ru-RU", optionsUS).format(number)); //23 000,00 $
+
+const optionsDec = {
+  style: "decimal",
+};
+console.log(new Intl.NumberFormat("ru-RU", optionsDec).format(number)); //23 000
+
+const optionsPercent = {
+  style: "percent",
+};
+console.log(new Intl.NumberFormat("ru-RU", optionsPercent).format(0.1)); //10%
+
+const optionsUnit = {
+  style: "unit",
+  unit: "celsius",
+};
+console.log(new Intl.NumberFormat("ru-RU", optionsUnit).format(25)); //25 °C
 ```
