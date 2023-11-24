@@ -185,3 +185,15 @@ console.log('Сегодня ' + days[now.getDay()]);
 | toLocaleString() | дату и время |
 | toLocaleDateString()	| только дату |
 | toLocaleTimeString()	| только время |
+
+```js
+const date = new Date(); 
+console.log(new Intl.DateTimeFormat('ru-Ru').format(date)) //24.11.2023
+
+const optionNumeric = {
+  hour: 'numeric', 
+  minute: 'numeric'
+}
+console.log(new Intl.DateTimeFormat('ru-RU', optionNumeric).format(date)) //09:36
+console.log(new Intl.DateTimeFormat('en-US', optionNumeric).format(date)) //9:37 AM
+```
