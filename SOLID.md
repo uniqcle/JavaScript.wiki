@@ -34,6 +34,8 @@ class DB {
 }
 ```
 
+### Open Close Principle
+
 ```js
 // 2. Принцип открытости и закрытости
 // Открыт для дополнения, но закрыт для модификации
@@ -68,6 +70,55 @@ class Inventary {
   }
 }
 ```
+
+<details>
+<sum> Open Close Principle </sum> 
+
+```js
+// Open Close Principle
+
+class Shape {
+}
+
+class Square extends Shape {
+}
+
+class Circle extends Shape {
+}
+
+class Rect extends Shape {
+}
+
+class Triangle extends Shape {
+}
+
+class AreaCalculator {
+  constructor(shapes = []) {
+    this.shapes = shapes
+  }
+
+  sum() {
+    return this.shapes.reduce((acc, shape) => {
+      acc += shape.area()
+      return acc
+    }, 0)
+  }
+}
+
+
+const calc = new AreaCalculator([
+  new Square(10),
+  new Circle(1),
+  new Circle(5),
+  new Rect(10, 20),
+  new Triangle(10, 15)
+])
+
+console.log(calc.sum())
+```
+
+</details>
+
 ```js
 //3. Принцип подстановки Барбары Лисков
 // если сделали частный класс от общего, то
