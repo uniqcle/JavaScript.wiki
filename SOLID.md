@@ -91,3 +91,35 @@ function logRole(user) {
 logRole(new User());
 logRole(new Admin());
 ```
+```js
+//4. Принцип разделения интерфейса
+// Класс не должен зависеть от методов,
+// кот. на практике ему никогда не нужны.
+class Weapon {
+  strike() {}
+  shoot() {}
+}
+
+class Sword {
+  strike() {}
+  shoot() {}
+}
+
+class Rifle {
+  strike() {}
+  shoot() {}
+}
+
+// правильно
+class Weapon {
+  clearWeapon() {}
+}
+
+class Sword {
+  strike() {}
+}
+
+class Rifle {
+  shoot() {}
+}
+```
