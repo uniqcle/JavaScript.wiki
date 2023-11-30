@@ -37,7 +37,7 @@ class DB {
 ```
 
 <details>
-<summary></summary>
+<summary>Single Responsibility Principle</summary>
 
 ```js
 class News {
