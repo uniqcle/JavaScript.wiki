@@ -68,3 +68,26 @@ class Inventary {
   }
 }
 ```
+```js
+//3. Принцип подстановки Барбары Лисков
+// если сделали частный класс от общего, то
+// можно заменять безболезненно на него
+class User {
+  role = "user";
+
+  getRole() {
+    return this.role;
+  }
+}
+
+class Admin extends User {
+  role = ["user", "admin"]; // нарушение
+}
+
+function logRole(user) {
+  console.log("Role: " + user.getRole().toUpperCase());
+}
+
+logRole(new User());
+logRole(new Admin());
+```
