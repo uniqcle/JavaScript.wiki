@@ -72,7 +72,7 @@ class Inventary {
 ```
 
 <details>
-<sum> Open Close Principle </sum> 
+<summary> Open Close Principle </summary> 
 
 ```js
 // Open Close Principle
