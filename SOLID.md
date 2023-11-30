@@ -123,3 +123,37 @@ class Rifle {
   shoot() {}
 }
 ```
+```js
+//5. Принцип инверсии зависимостей
+// Должный зависеть от абстракций, а не от конкретных реализаций
+class DB {
+  save(items) {
+    console.log(`Save DB: ${items}`);
+  }
+}
+
+class MongoDB extends DB {
+  save(items) {
+    console.log(`Save to MongoDB: ${items}`);
+  }
+}
+
+class ToDoList {
+  items = [1, 2, 3];
+  db;
+
+  constructor(db) {
+    this.db = db;
+  }
+
+  saveToDb() {
+    this.db.save(this.items);
+  }
+}
+
+const todoDB = new ToDoList(new DB());
+todoDB.saveToDb();
+
+const todoMongo = new ToDoList(new MongoDB());
+todoMongo.saveToDb();
+```
