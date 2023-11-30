@@ -1,0 +1,68 @@
+```js
+// S Принцип единой ответственности
+// Один класс должен делать что-то одно, но хорошо
+// т.е то что относится только к нему
+class Character {
+  #inventory = [];
+  #health = 100;
+
+  pickItem(item) {
+    this.#inventory.push(item);
+    return this;
+  }
+
+  receiveDamage(damage) {
+    this.#health -= damage;
+  }
+  // класс по работы с БД и сохранении должны быть разнесены
+  // потому что у каждого должна быть 1 ответственность
+  saveCharacter() {
+    localStorage.setItem("char", this);
+  }
+
+  loadCharachter() {}
+}
+
+class DB {
+  save(item) {
+    localStorage.setItem();
+  }
+
+  load() {
+    ///
+  }
+}
+
+// 2. Принцип открытости и закрытости
+// Открыт для дополнения, но закрыт для модификации
+// Т.е мы можем его расширить, но не путем изменения класса внутри
+class Treasure {}
+
+class Coin extends Treasure {
+  value = 1;
+}
+
+class Crystal extends Treasure {
+  value = 10;
+}
+
+class Brilliant extends Treasure {
+  value = 20;
+}
+
+class Inventary {
+  #score;
+  //неправильно
+  pick(treasure) {
+    if (treasure instanceof Coin) {
+    }
+    if (treasure instanceof Crystal) {
+    }
+    //... нужно модиф-ть brilliant
+  }
+  // правильно
+  pick(treasure) {
+    this.#score += treasure.value;
+  }
+}
+```
