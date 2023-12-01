@@ -1,3 +1,5 @@
+```https://dummyjson.com/```
+
 ```js
 npm i -g json-server                                  // Установка json-server глобально в систему
 ```
