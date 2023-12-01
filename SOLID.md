@@ -288,9 +288,42 @@ openDoor(new AnotherPerson());
 <summary> Пример с Component </summary>
 
 ```js
+class Component {}
+
+class ComponentWithTemplate extends Component {
+  render() {
+    return `<div>Component</div>`;
+  }
+}
+
+class HigherOrderComponent extends Component {}
+
+class HeaderComponent extends ComponentWithTemplate {
+  onInit() {}
+}
+
+class FooterComponent extends ComponentWithTemplate {
+  afterInit() {}
+}
+
+class HOC extends HigherOrderComponent {
+  render() {
+    throw new Error("Render is impossible here");
+  }
+}
+
+function renderComponent(component) {
+  console.log(component.render());
+}
+
+renderComponent(new HeaderComponent());
+renderComponent(new FooterComponent());
+renderComponent(new HOC()); 
 ```
 
 </details>
+
+### 4. Interface segregation principle
 
 ```js
 //4. Принцип разделения интерфейса
