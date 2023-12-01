@@ -1,4 +1,4 @@
-### Single Responsibility Principle
+### 1. Single Responsibility Principle
 
 ```js
 // S Принцип единой ответственности
@@ -97,7 +97,7 @@ console.log(printer.json())
 
 </details>
 
-### Open Close Principle
+### 2. Open Close Principle
 
 ```js
 // 2. Принцип открытости и закрытости
@@ -135,7 +135,7 @@ class Inventary {
 ```
 
 <details>
-<summary> Open Close Principle </summary> 
+<summary> Пример с Shape  </summary> 
 
 ```js
 class Shape {
@@ -217,6 +217,8 @@ console.log(calc.sum())
 
 </details>
 
+### 3. Liskov substitution principle
+
 ```js
 //3. Принцип подстановки Барбары Лисков
 // если сделали частный класс от общего, то
@@ -240,6 +242,56 @@ function logRole(user) {
 logRole(new User());
 logRole(new Admin());
 ```
+
+<details>
+<summary> пример с Person </summary>
+
+```js
+class Person {}
+
+// промежуточный слой абстракции
+class Member extends Person {
+  access() {
+    console.log(`pass through`);
+  }
+}
+// промежуточный слой абстракции
+class Guest extends Person {}
+
+class Frontend extends Member {
+  front() {}
+}
+
+class Backend extends Member {
+  back() {}
+}
+
+class AnotherPerson extends Guest {
+  access() {
+    throw new Error(`У тебя нет доступа!`);
+  }
+}
+
+function openDoor(person) {
+  person.access();
+}
+
+openDoor(new Frontend());
+openDoor(new Backend());
+openDoor(new AnotherPerson());
+```
+
+</details>
+
+
+<details>
+<summary> Пример с Component </summary>
+
+```js
+```
+
+</details>
+
 ```js
 //4. Принцип разделения интерфейса
 // Класс не должен зависеть от методов,
