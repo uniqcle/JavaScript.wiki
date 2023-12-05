@@ -969,3 +969,40 @@ async function init() {
 
 init();
 ```
+
+### Другие комбинации promise
+
+```js
+async function getProductById(id) {
+  const response = await fetch("https://dummyjson.com/products/" + id);
+  return await response.json();
+}
+
+async function getProductByIdError(id) {
+  const response = await fetch("https://dummyjsons.com/products/" + id);
+  return await response.json();
+}
+
+async function init() {
+  // вернет если все хорошо
+  const productsAll = await Promise.all([getProductById(1), getProductById(2)]);
+
+  // вернет в любом случае, даже если один упадет
+  //+ есть доп. вложенность status, value
+  const productsSettled = await Promise.allSettled([
+    getProductById(1),
+    getProductByIdError(2),
+  ]);
+  console.log(productsSettled);
+
+  //гонка между результатами, кто первым придет
+  //возвращается 1й самый быстрый
+  const productsRaсe = await Promise.race([
+    getProductById(1),
+    getProductById(2),
+  ]);
+  console.log(productsRaсe);
+}
+
+init();
+```
