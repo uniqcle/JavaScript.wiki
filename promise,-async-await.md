@@ -398,6 +398,9 @@ writeFileAsync(pathFile, text)
 
 ### Асинхронные функции ```async```/```await```
 
+<details> 
+<summary> async/await с возвратом промиса </summary> 
+
 ```js
 function functionFirst() {
     return new Promise(function (resolve, reject) {
@@ -474,6 +477,8 @@ codeRun().then((someValue) => {
     console.log('next code after async ' + someValue)
 });
 ```
+
+</details> 
 
 <details>
 <summary>Передача результата внутри async функции</summary>
