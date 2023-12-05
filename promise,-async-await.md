@@ -1008,3 +1008,53 @@ async function init() {
 
 init();
 ```
+
+<details>
+<summary> random generate promiseAll </summary> 
+
+```js
+const btnGenerate = document.querySelector("#generate");
+const cards = document.querySelector("#cards");
+
+async function getActive() {
+  try {
+    const response = await fetch("https://www.boredapi.com/api/activity");
+    const active = await response.json();
+    return active;
+  } catch (e) {
+    throw new Error(e.message);
+  }
+}
+
+async function getActivities() {
+  try {
+    const res = await Promise.allSettled([
+      getActive(),
+      getActive(),
+      getActive(),
+    ]);
+    return res;
+  } catch (e) {
+    throw new Error(e.message);
+  }
+}
+
+async function showActivities() {
+  const activities = await getActivities();
+  const cardsHtml = activities.map((active) => {
+    return `<div class="card" id="${active.key}">` + active.activity + `</div>`;
+  });
+  console.log(cardsHtml);
+
+  cards.insertAdjacentHTML("beforeend", cardsHtml);
+}
+
+function generateActivity() {
+  showActivities();
+  console.log("generate...");
+}
+
+btnGenerate.addEventListener("click", generateActivity);
+```
+
+</details>
