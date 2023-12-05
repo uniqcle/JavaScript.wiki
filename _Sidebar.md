@@ -32,7 +32,7 @@
 <details> 
 <summary> API DOM </summary> 
 
-  - [Nodes](https://github.com/uniqcle/JavaScript/wiki/DOM-Nodes)
+  - [Position Elements](https://github.com/uniqcle/JavaScript/wiki/position)
   - [Get Elements](https://github.com/uniqcle/JavaScript/wiki/Get-Elements)
   - [Add/Remove Element](https://github.com/uniqcle/JavaScript/wiki/Add-Remove-Replace-Element)
   - [Content](https://github.com/uniqcle/JavaScript/wiki/Get-Set-Content-of-Node)
