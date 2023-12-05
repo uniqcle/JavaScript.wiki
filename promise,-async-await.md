@@ -806,20 +806,43 @@ fetch('https://jsonplaceholder.typicode.com/posts')
 > через async await
 
 ```js
-async function getData() {
-    try {
-        const result = await fetch('https://jsonplaceholder.typicode.com/posts')
-        if (!result.ok) {
-            throw new Error('Ошибка получения данных async await...')
-        }
-        const data = await result.json();
-        console.log('обработка ', data)
-    } catch (e) {
-        console.log(e)
-    }
+const getCoordinate = async () => {
+  return new Promise((resolve, reject) => {
+    navigator.geolocation.getCurrentPosition(
+      ({ coords }) => {
+        resolve({
+          latitude: coords.latitude,
+          longitude: coords.longitude,
+        });
+      },
+
+      (err) => {
+        reject(err);
+      }
+    );
+  });
+};
+
+async function whichCity({ lat, long }) {
+  const response = await fetch(
+    `https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${lat}&longitude=${long}`
+  );
+  if (!response.ok) {
+    throw new Error("Ошибка получения данных");
+  }
+  const data = await response.json();
+  console.log(data);
 }
 
-getData()
+async function getMyCity() {
+  try {
+    const { latitude, longitude } = await getCoordinate();
+    const { city } = await whichCity(latitude, longitude);
+    console.log(city);
+  } catch (e) {}
+}
+
+getMyCity();
 ```
 
 ### Fetch отправка POST запроса
