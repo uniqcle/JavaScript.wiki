@@ -922,3 +922,50 @@ getProducts()
   console.log("step 2");
 })();
 ```
+
+### Параллельное выполнение ```promise.all```
+
+```js
+const getProducts = async () => {
+  try {
+    const response = await fetch("https://dummyjson.com/products/");
+    const { products } = await response.json();
+    return products;
+  } catch (e) {
+    console.log(e);
+    throw e;
+  }
+};
+
+async function getProductById(id) {
+  const response = await fetch("https://dummyjson.com/products/" + id);
+  return await response.json();
+}
+
+async function init() {
+  const products = await getProducts();
+  //последовательное выполнение запросов
+  for (let product of products) {
+    const res = await getProductById(product.id);
+    console.log(res);
+  }
+
+  //Запараллелить несколько запросов. Принимает массив проимисов,
+  // кот. хотим запустить параллельно
+  // all вернется, когда все resolve
+  const res = await Promise.all([
+    getProductById(1),
+    getProductById(2),
+    getProductById(3),
+  ]);
+  console.log(res);
+
+  //через map
+  const resMap = await Promise.all(
+    products.map((product) => getProductById(product.id))
+  );
+  console.log(resMap);
+}
+
+init();
+```
