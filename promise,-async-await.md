@@ -802,13 +802,12 @@ fetchAsyncTodo();
 
 </details>
 
-### Fetch - запрос данных и обработка ошибок
+###  обработка ошибок
 
 <details> 
 <summary> fetch через then </summary> 
 
-```js
-> через then. смотрим result.ok
+> через then. смотрим ```result.ok```
 
 ```js
 fetch('https://jsonplaceholder.typicode.com/posts')
@@ -887,3 +886,39 @@ getMyCity();
 ```
 
 </details> 
+
+### Последовательное выполнение 
+
+```js
+const getProducts = async () => {
+  try {
+    const response = await fetch("https://dummyjson.com/products/");
+    const { products } = await response.json();
+    return products;
+  } catch (e) {
+    console.log(e);
+    throw e; // перебрасываем в catch
+  }
+};
+// Вар. 1 не очень хорошая практика
+// лучше не миксовать
+console.log("step 1");
+
+getProducts()
+  .then((products) => {
+    console.log(products);
+    console.log("step 2");
+  })
+  .catch((error) => console.error(error))
+  .finally(() => {
+    console.log("step 3");
+  });
+
+//Вар. 2 через анонимную самовызывающ. ф-ию
+(async () => {
+  console.log("step 1");
+  const products = await getProducts();
+  console.log(products);
+  console.log("step 2");
+})();
+```
