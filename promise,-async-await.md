@@ -640,9 +640,7 @@ codeRun().then(() => {
 ### ```fetch```
 
 ```js
-// Ajax запросы через Fetch
-// Сайт с курсами валют: https://www.cbr-xml-daily.ru/
-
+// get запросы через fetch
 fetch('https://www.cbr-xml-daily.ru/daily_json.js') // возвращает промис
 .then((result) => {
     return result.json() // распарсиваем в json. Возвращает промис
@@ -655,6 +653,26 @@ fetch('https://www.cbr-xml-daily.ru/daily_json.js') // возвращает пр
     console.log('ошибка ' + err)
 })
 ```
+
+```js
+// post запросы через fetch
+const data = {
+    title: 'new title',
+    body: 'Lorem ipsum dolor sit amet.',
+    userId: 1
+}
+
+fetch('https://jsonplaceholder.typicode.com/posts', {
+    method: 'POST',
+    headers: {
+        'Content-type': 'application/json; charset=UTF-8'
+    },
+    body: JSON.stringify(data)
+})
+.then(response => response.json())
+.then(json => console.log(json))
+```
+
 
 <details>
 <summary>fetch через then</summary>
@@ -786,6 +804,10 @@ fetchAsyncTodo();
 
 ### Fetch - запрос данных и обработка ошибок
 
+<details> 
+<summary> fetch через then </summary> 
+
+```js
 > через then. смотрим result.ok
 
 ```js
@@ -817,8 +839,12 @@ fetch('https://jsonplaceholder.typicode.com/posts')
 })
 .catch(error => console.log(error))
 ```
+ 
 
-> через async await
+</details> 
+
+<details>
+<summary> fetch через async await </summary> 
 
 ```js
 const getCoordinate = async () => {
@@ -860,22 +886,4 @@ async function getMyCity() {
 getMyCity();
 ```
 
-### Fetch отправка POST запроса
-
-```js
-const data = {
-    title: 'new title',
-    body: 'Lorem ipsum dolor sit amet.',
-    userId: 1
-}
-
-fetch('https://jsonplaceholder.typicode.com/posts', {
-    method: 'POST',
-    headers: {
-        'Content-type': 'application/json; charset=UTF-8'
-    },
-    body: JSON.stringify(data)
-})
-.then(response => response.json())
-.then(json => console.log(json))
-```
+</details> 
