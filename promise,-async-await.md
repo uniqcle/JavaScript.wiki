@@ -159,6 +159,9 @@ functionFirst(function () {
 или при ошибке - что делать в случае ошибки
 ```
 
+<details>
+<summary> Пример 1. Создаем объект с промисом (на примере объекта) </summary> 
+
 ```js
 // Пример 1. Создаем объект с промисом (на примере объекта)
 const functionFirstObject = new Promise(function (resolve, reject) {
@@ -186,6 +189,11 @@ functionFirstObject.then(function (data) {
 });
 ```
 
+</details>
+
+<details> 
+<summary> Пример 2. Функция которая возвращает промис (на примере ф-ии) </details>
+
 ```js
 // Пример 2. Функция которая возвращает промис 
 // (на примере ф-ии)
@@ -212,6 +220,8 @@ functionFirst().then(function (data) {
     console.log('next error' + data)
 })
 ```
+
+</details> 
  
 <details>
 <summary>Решение задачи на промисах</summary>
