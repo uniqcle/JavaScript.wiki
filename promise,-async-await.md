@@ -656,21 +656,23 @@ fetch('https://www.cbr-xml-daily.ru/daily_json.js') // возвращает пр
 
 ```js
 // post запросы через fetch
-const data = {
-    title: 'new title',
-    body: 'Lorem ipsum dolor sit amet.',
-    userId: 1
+async function login() {
+  const response = await fetch("https://dummyjson.com/auth/login", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({
+      username: "kminchelle",
+      password: "0lelplR",
+    }),
+  });
+
+  const login = await response.json();
+  console.log(login);
 }
 
-fetch('https://jsonplaceholder.typicode.com/posts', {
-    method: 'POST',
-    headers: {
-        'Content-type': 'application/json; charset=UTF-8'
-    },
-    body: JSON.stringify(data)
-})
-.then(response => response.json())
-.then(json => console.log(json))
+login();
 ```
 
 
