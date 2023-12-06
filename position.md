@@ -1,14 +1,3 @@
-### Свойства узлов
-
-* ```nextSibling``` - для перемещения слева направо, т.е. к следующему соседу (сиблингу). 
-* ```previousSibling``` - для перемещения справа налево, т.е. к предыдущему соседу (сиблингу). 
-* ```children``` (возвращает коллекцию дочерних элементов (детей));
-* ```firstElementChild``` (возвращает первый дочерний узел-элемент);
-* ```lastElementChild``` (возвращает последний дочерний узел-элемент);
-* ```parentElement``` (родительский узел-элемент);
-* ```nextElementSibling``` (следующий соседний узел-элемент);
-* ```previousElementSibling``` (предыдущий соседний узел-элемент).
-
 ### Визуальное положение элементов
 
 ```js
@@ -35,4 +24,24 @@ function generateHandler(event) {
 }
 
 generateBtn.addEventListener("click", generateHandler);
+```
+
+### Перемещение по DOM
+
+```js
+const generateBtn = document.querySelector("#generate");
+
+console.log(rowBlock.childNodes); // все вложенные дочерние элементы
+console.log(rowBlock.children); // только ноды типа элемент
+
+console.log(rowBlock.parentNode); // непосредственного родителя
+console.log(rowBlock.parentElement);
+console.log(rowBlock.parentElement.children);
+console.log(rowBlock.closest(".container")); // ближайшего родителя по определенному селектору
+
+console.log(generateBtn.previousElementSibling);
+console.log(generateBtn.previousSibling);
+
+console.log(generateBtn.nextElementSibling);
+console.log(generateBtn.nextSibling);
 ```
