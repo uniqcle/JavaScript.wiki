@@ -1,5 +1,5 @@
-- [overload](https://github.com/uniqcle/Typescript/wiki/Classes#overload-constructor)
-- [overload methods](https://github.com/uniqcle/Typescript/wiki/Classes#overload-methods)
+- [overload](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Classes#overload-constructor--methods)
+- [```this```](https://github.com/uniqcle/Typescript/wiki/Classes#overload-methods)
 
 ### Overload constructor / methods
 
