@@ -68,13 +68,6 @@
 
 </details>
 
-<details> 
-<summary> Gist </summary> 
-
-[cart](https://github.com/uniqcle/Typescript/wiki/cart)
-
-</details> 
-
 ## React
 
 <details>
