@@ -2,7 +2,7 @@
 - [```readonly```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Basic-Types#readonly)
 - [```tuple```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Basic-Types#tuple)
 - [```arrays```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Basic-Types#arrays)
-- [```objects```](https://github.com/uniqcle/Typescript/wiki/Basic-Types#objects)
+- [```objects```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Basic-Types#objects)
 - [```functions```](https://github.com/uniqcle/Typescript/wiki/Basic-Types#functions)
 - [```number, string, boolean```](https://github.com/uniqcle/Typescript/wiki/Basic-Types#number-string-boolean)
 
