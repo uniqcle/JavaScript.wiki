@@ -1,5 +1,5 @@
 - [overload](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Classes#overload-constructor--methods)
-- [```this```](https://github.com/uniqcle/Typescript/wiki/Classes#overload-methods)
+- [```this```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Classes#typing-this)
 
 ### Overload constructor / methods
 
@@ -268,4 +268,29 @@ if (access.isAdmin()) {
 } else {
   console.log(access);
 }
+```
+
+### ```absctract```
+
+```js
+abstract class Controller{
+  abstract handle(req: any): void; 
+
+  //может быть реализация, в отличие от интерфейсов
+  handleWithLogs(req: any) {
+    console.log('start'); 
+    this.handle(req);  //у наследника он может быть реализован
+    console.log('end')
+  }
+}
+//сделали базу Controller, а затем наслаиваем в виде
+//конкретной реализации
+class UserController extends Controller{
+  handle(req: any): void {
+    console.log(req)
+  }
+}
+
+//new Controller(); //error Cannot create an instance of an abstract class.
+new UserController().handleWithLogs('request'); 
 ```
