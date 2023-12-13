@@ -1,4 +1,4 @@
-- [overload constructor](https://github.com/uniqcle/Typescript/wiki/Classes#overload-constructor)
+- [overload](https://github.com/uniqcle/Typescript/wiki/Classes#overload-constructor)
 - [overload methods](https://github.com/uniqcle/Typescript/wiki/Classes#overload-methods)
 
 ### Overload constructor / methods
@@ -181,7 +181,6 @@ yauhen.myAge = 31;	// 31
 
 </details>
 
-### Overload methods
 
 ```js
 /*************************************/
@@ -234,7 +233,7 @@ run('10');
 
 </details>
 
-### Типизация ```this```
+### Typing ```this```
 
 ```js
 class UserBuilder {
