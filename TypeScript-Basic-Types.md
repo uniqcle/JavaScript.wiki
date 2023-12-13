@@ -1,4 +1,4 @@
-- [```Enum```](https://github.com/uniqcle/Typescript/wiki/Basic-Types#enum)
+- [```Enum```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Basic-Types#enum)
 - [```readonly```](https://github.com/uniqcle/Typescript/wiki/Basic-Types#readonly)
 - [```tuple```](https://github.com/uniqcle/Typescript/wiki/Basic-Types#tuple)
 - [```arrays```](https://github.com/uniqcle/Typescript/wiki/Basic-Types#arrays)
