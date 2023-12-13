@@ -29,7 +29,7 @@
 </details>
  
 
-<details open> 
+<details> 
 <summary> API DOM </summary> 
 
   - [Position Elements](https://github.com/uniqcle/JavaScript/wiki/position)
@@ -62,7 +62,7 @@
 <details open>
 <summary> Classes </summary> 
 
-[overload constructor](https://github.com/uniqcle/Typescript/wiki/Classes#overload-constructor), [overload methods](https://github.com/uniqcle/Typescript/wiki/Classes#overload-methods), [```this```](https://github.com/uniqcle/Typescript/wiki/this)
+[overload](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Classes#overload-constructor--methods), [```this```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Classes#typing-this), [```absctract```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Classes#absctract)
 
 </details>
 
@@ -83,7 +83,7 @@
 
 </details>
 
-<details open> 
+<details> 
 <summary> State </summary> 
 
   - [компонент класс](https://github.com/uniqcle/JavaScript/wiki/%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82-%D0%BA%D0%BB%D0%B0%D1%81%D1%81)
