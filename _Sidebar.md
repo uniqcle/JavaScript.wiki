@@ -48,7 +48,7 @@
 <details open>
 <summary> Basic Types </summary> 
  
-[```Enum```](https://github.com/uniqcle/Typescript/wiki/Basic-Types#enum), [```readonly```](https://github.com/uniqcle/Typescript/wiki/Basic-Types#readonly), [```tuple```](https://github.com/uniqcle/Typescript/wiki/Basic-Types#tuple), [```arrays```](https://github.com/uniqcle/Typescript/wiki/Basic-Types#arrays), [```objects```](https://github.com/uniqcle/Typescript/wiki/Basic-Types#objects), [```functions```](https://github.com/uniqcle/Typescript/wiki/Basic-Types#functions), [```number, string, boolean```](https://github.com/uniqcle/Typescript/wiki/Basic-Types#number-string-boolean)
+[```Enum```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Basic-Types#enum), [```readonly```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Basic-Types#readonly), [```tuple```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Basic-Types#tuple), [```arrays```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Basic-Types#arrays), [```objects```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Basic-Types#objects), [```functions```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Basic-Types#functions), [```number, string, boolean```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Basic-Types#number-string-boolean)
 
 </details>
 
