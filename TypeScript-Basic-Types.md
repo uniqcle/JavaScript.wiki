@@ -1,0 +1,146 @@
+- [```Enum```](https://github.com/uniqcle/Typescript/wiki/Basic-Types#enum)
+- [```readonly```](https://github.com/uniqcle/Typescript/wiki/Basic-Types#readonly)
+- [```tuple```](https://github.com/uniqcle/Typescript/wiki/Basic-Types#tuple)
+- [```arrays```](https://github.com/uniqcle/Typescript/wiki/Basic-Types#arrays)
+- [```objects```](https://github.com/uniqcle/Typescript/wiki/Basic-Types#objects)
+- [```functions```](https://github.com/uniqcle/Typescript/wiki/Basic-Types#functions)
+- [```number, string, boolean```](https://github.com/uniqcle/Typescript/wiki/Basic-Types#number-string-boolean)
+
+
+### ```Enum```
+
+```js
+enum StatusCode {
+	SUCCESS = 1, 
+	IN_PROCESS = 2, 
+	FAILED = 3
+}
+
+const res = {
+	message: 'Платеж успешен', 
+	statusCode: StatusCode.SUCCESS
+}
+
+// 1 - успех
+// 'p' - в процессе
+// 'f' - отклонен
+
+if (res.statusCode === StatusCode.SUCCESS) {}
+
+function action(status: StatusCode) {}
+
+action(StatusCode.SUCCESS)
+
+// вычисляемые enum 
+function compute() {
+	return 3
+}
+
+enum Roles {
+	ADMIN = 1, 
+	USER = compute()
+}
+
+```
+
+### ```readonly```
+
+```js
+const skill: readonly [number, string] = [1, 'DevOps'];
+skill[0] = 2; //error
+
+const skills: readonly string[] = ['Dev', 'DevOps'];
+const skills: ReadonlyArray<string> = ["Dev", "DevOps"];
+skills[0] = 'Testing' //error
+```
+
+### ```tuple```
+
+```js
+const skills: [number, string] = [1, "Dev"];
+// const id = skills[0];
+// const skillName = skills[1]
+
+const [id, skillName] = skills;
+const array: [number, string, ...boolean[] ] = [1, 'DevOps', true, true, true]
+```
+
+### ```arrays```
+
+```js
+const skills: string[] = ['Dev', 'DevOps', 'Testing'];
+const skills: Array<string> = ["Dev", "DevOps", "Testing"];
+
+for (const skill of skills) {
+  console.log(skill.toLocaleLowerCase());
+}
+
+const res = skills
+	.filter((s: string) => s !== 'DevOps')
+	.map(s => s + '! ')
+
+	console.log(res)
+```
+
+### ```objects```
+
+```js
+let info: {
+  officeId: number;
+  isOpened: boolean;
+  contacts: {
+    phone: string;
+    email: string;
+    address: {
+      city: string;
+    };
+  };
+} = {
+  officeId: 45,
+  isOpened: false,
+  contacts: {
+    phone: "+79100000000",
+    email: "my@email.ru",
+    address: {
+      city: "Москва",
+    },
+  },
+};
+
+const user = {
+	firstname: 'Андрей',
+	surname: 'Анучкин',
+	city: 'Новосибирск',
+	age: 39
+}
+
+function getFullName(user: {firstname: string, surname: string}): string {
+	return `${user.firstname} ${user.surname}`;
+}
+
+console.log(getFullName(user))
+```
+
+### ```functions```
+
+```js
+function getFullName(firstname: string, surname: string): string {
+	return `${firstname} ${surname}`
+}
+
+const getFullNameArrow = (firstname: string, surname: string): string => {
+	return `${firstname} ${surname}`
+}
+```
+
+### ```number, string, boolean```
+
+```js
+let revenue: number = 1000;
+let bonus: number = 500;
+let c: string = 'string';
+let d: boolean = true;
+
+let res: number = revenue + bonus;
+console.log(res)
+```
