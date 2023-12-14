@@ -1,14 +1,35 @@
 ```js
-const a: Array<number> = [1, 2, 3]; 
+//Generic или общие типы, т.е обозначение типов в общем виде
+//Example of using any. On executing stage
+const getter = (data: any): any => data; 
+getter(10).length;    //undefined
+getter('test').length //4
 
-async function test() {
-  const a = await new Promise<number>((resolve, reject) => {
-    resolve(1);
-  });
+
+//Using of generic type
+//ES6 syntax
+const getter = <T>(data: T): T => data; 
+
+//ES5
+function getter<T>(data: T): T {
+  return data; 
 }
 
-const check: Record<string, boolean> = {
-  drive: true, 
-  kpp: false
-}
+//Defining issue immediately. On the write code state
+const getter = <T>(data: T): T => data; 
+getter(10).length;    //Property 'length' does not exist on type '10'.
+getter('test').length //4
+
+//Define type in function calling
+getter<number>(10).length;    //Property 'length' does not exist on type '10'.
+getter<string>('test').length; //4
 ```
+
+### ```Array<T>```
+
+```js
+//Array generic type
+const list: Array<number> = [1, 2, 3]; 
+```
+
+### ```class<T>```
