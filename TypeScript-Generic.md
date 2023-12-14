@@ -57,3 +57,20 @@ class User<T>{
 const user1 = new User('Vasya', '40'); 
 const user2 = new User(123, 40); 
 ```
+```js
+//Specify generic type 'K' with key-word 'extends'
+class User<T, K extends number>{
+  constructor(public name: T, public age: K) { }
+  
+  public getPass(): string{
+    return `${this.name}${this.age}`
+  }
+
+  public getSecret(): number{
+    return this.age**2    //age must be a number
+  }
+}
+//в обоих случаях передаем данные обоих типов
+const user1 = new User('Vasya', 40); 
+const user2 = new User('Petya', 40); 
+```
