@@ -67,6 +67,26 @@ function logMiddleWare<T>(data: T): T {
 const res = logMiddleWare<number>(10);
 ```
 
+### ```interface IInterface<T>```
+
+```js
+interface ILogoLine<T>{
+  timeStampe: Date, 
+  data: T
+}
+
+type LogoLineType<T> = {
+  timeStampe: Date; 
+  data: T
+}
+
+const logLine: ILogoLine<{a: number}> = {
+  timeStampe: new Date(), 
+  data: {
+    a: 1
+  }
+}
+```
 
 ### ```class<T>```
 
