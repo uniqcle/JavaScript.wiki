@@ -44,3 +44,16 @@ class User{
   }
 }
 ```
+```js
+//Generic class
+class User<T>{
+  constructor(public name: T, public age: T) { }
+  
+  public getPass(): string{
+    return `${this.name}${this.age}`
+  }
+}
+//в обоих случаях передаем данные обоих типов
+const user1 = new User('Vasya', '40'); 
+const user2 = new User(123, 40); 
+```
