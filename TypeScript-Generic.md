@@ -31,6 +31,42 @@ getter<string>('test').length; //4
 //Array generic type
 const list: Array<number> = [1, 2, 3]; 
 ```
+```js
+// универсальная ф-ия с точки зрения типов
+function splitHalf<T>(data: Array<T>): Array<T> {
+  const l = data.length / 2;
+  return data.splice(0, l);
+}
+splitHalf([1, 2, 3, 4, 5, 6]);            //[ 1, 2, 3 ]
+splitHalf<string>(["a", "b", "c", "d"]); //[ 'a', 'b' ]
+```
+
+### Object
+
+```js
+const check: Record<string, boolean> = {
+  drive: true,
+  kpp: false,
+};
+```
+```js
+async function test() {
+  const a = await new Promise<number>((resolve, reject) => {
+    resolve(1);
+  });
+}
+```
+
+### ```function<T>```
+
+```js
+function logMiddleWare<T>(data: T): T {
+  console.log(data);
+  return data;
+}
+const res = logMiddleWare<number>(10);
+```
+
 
 ### ```class<T>```
 
