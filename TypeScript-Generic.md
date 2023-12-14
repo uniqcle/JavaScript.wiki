@@ -33,3 +33,14 @@ const list: Array<number> = [1, 2, 3];
 ```
 
 ### ```class<T>```
+
+```js
+//Simple class example
+class User{
+  constructor(public name: string, public age: number) { }
+  
+  public getPass(): string{
+    return `${this.name}${this.age}`
+  }
+}
+```
