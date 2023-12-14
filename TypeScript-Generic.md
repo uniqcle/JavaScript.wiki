@@ -70,8 +70,8 @@ const res = logMiddleWare<number>(10);
 ### ```interface IInterface<T>```
 
 ```js
-interface ILogoLine<T>{
-  timeStampe: Date, 
+interface ILogoLine<D extends Date, T>{
+  timeStampe: D, 
   data: T
 }
 
@@ -80,7 +80,7 @@ type LogoLineType<T> = {
   data: T
 }
 
-const logLine: ILogoLine<{a: number}> = {
+const logLine: ILogoLine<Date, {a: number}> = {
   timeStampe: new Date(), 
   data: {
     a: 1
