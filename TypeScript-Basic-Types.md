@@ -124,6 +124,13 @@ console.log(getFullName(user))
 ### ```functions```
 
 ```js
+type TSUM = (x: number, y: number) => number; 
+
+const sum: TSUM = (x: number, y: number): number => {
+	return x+y
+} 
+```
+```js
 function getFullName(firstname: string, surname: string): string {
 	return `${firstname} ${surname}`
 }
