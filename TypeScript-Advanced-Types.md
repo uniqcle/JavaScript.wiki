@@ -1,7 +1,7 @@
 - [```Asserts```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#asserts)
 - [```Type Guard```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#type-guard)
 - [```Type Conversion```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#type-conversion)
-- [```Void```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#void)
+- [```Void```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#void), [```never```]()
 - [ ```Optional```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#optional)
 - [```TYPE & Interfaces```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#type--interfaces)
 - [```Interfaces```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#interfaces)
@@ -237,6 +237,70 @@ const f: voidFunc = () => {
   return true; 
 }
 ```
+
+### ```never```
+
+```js
+type RouteRecordRedirect = RouteRecordBase & {
+	redirect: string,
+	component?: never,
+	children?: never
+}
+```
+
+<details>
+<summary> routes </summary> 
+
+```js
+type Component = () => string
+ 
+type RouteRecordBase = {
+	path: string
+}
+
+type RouteRecordComponent = RouteRecordBase & {
+	component: () => string,
+	children?: RouteRecord[],
+	redirect?: never
+}
+
+type RouteRecordRedirect = RouteRecordBase & {
+	redirect: string,
+	component?: never,
+	children?: never
+}
+
+type RouteRecord = RouteRecordComponent | RouteRecordRedirect;
+
+createRouter([
+	{
+		path: '/',
+		component: () => 'home page',
+	},
+	{
+		path: '/old',
+		redirect: '/',
+		/* component: () => 'home old' */
+	},
+	{
+		path: '/products',
+		/* redirect: '/catalog', */
+		component: () => 'home old',
+		children: [
+			{
+				path: '/',
+				component: () => '1'
+			}
+		]
+	}
+])
+
+function createRouter(routes: RouteRecord[]){
+	routes
+}
+```
+
+</details> 
 
 ### ```Optional```
 
