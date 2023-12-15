@@ -240,6 +240,8 @@ const f: voidFunc = () => {
 
 ### ```never```
 
+> недостижимый код
+
 ```js
 type RouteRecordRedirect = RouteRecordBase & {
 	redirect: string,
