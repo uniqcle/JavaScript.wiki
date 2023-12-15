@@ -1,7 +1,7 @@
 - [```Asserts```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#asserts)
 - [```Type Guard```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#type-guard)
 - [```Type Conversion```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#type-conversion)
-- [```Void```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#void), [```never```]()
+- [```Void```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#void), [```never```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#never)
 - [ ```Optional```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#optional)
 - [```TYPE & Interfaces```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#type--interfaces)
 - [```Interfaces```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#interfaces)
