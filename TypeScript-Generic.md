@@ -299,3 +299,38 @@ anotherList.add({ id: 3 })
 ```
 
 </details>
+
+<details> 
+<summary> Наследование в классах </summary> 
+
+```js
+class Resp<D, E>{
+  data?: D; 
+  error?: E; 
+
+  constructor(data?: D, error?: E) {
+    if (data) {
+      this.data = data; 
+    }
+    if (error) {
+      this.error = error; 
+    }
+  }
+}
+const resp = new Resp<string, number>('Данные'); 
+
+//Наследоване от определенных string и number
+//Доп. дженерики могут быть свободны
+class HTTPResp<F> extends Resp<string, number>{
+  code: F; 
+  setCode(code: F) {
+    this.code = code; 
+  }
+}
+
+const httpResp = new HTTPResp(); 
+httpResp.setCode(307)
+console.log(httpResp.code)
+```
+
+</details> 
