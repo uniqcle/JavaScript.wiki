@@ -130,3 +130,66 @@ class User<T, K extends number>{
 const user1 = new User('Vasya', 40); 
 const user2 = new User('Petya', 40); 
 ```
+
+<details>
+<summary> class Generic </summary> 
+
+```js
+type TUserBase = {
+  id: number;
+  login: string;
+};
+
+type TAdminUser = TUserBase & {
+  type: "admin";
+  accessLevel: number;
+};
+
+type TManagerUser = TUserBase & {
+  type: "manager";
+  accessLevel: number;
+  roles: string[];
+};
+
+export type TClientUser = TUserBase & {
+  type: "client";
+};
+
+type TUser = TAdminUser | TManagerUser | TClientUser; 
+```
+
+```js
+import { TClientUser } from './literal';
+
+export default {}
+
+//class Storage<T extends object> {
+class Storage<T extends {id: number}> {
+	
+	items: Array<T>; 
+
+	constructor() {
+		this.items = []
+	}
+
+	add(item: T) {
+		this.items.push(item)
+	}
+
+	remove(id: number) {
+		this.items = this.items.filter(i => i.id !== id)
+	}
+
+	clean() {
+		this.items = []
+	}
+}
+
+const usersList = new Storage<TClientUser>(); 
+usersList.add({ id: 1, type: "client", login: "admin" })
+
+const anotherList = new Storage<{ id: number }>(); 
+anotherList.add({ id: 3 })
+```
+
+</details>
