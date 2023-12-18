@@ -69,7 +69,7 @@ function logId(id: string | number) {
 }
 
 //2. вариант
-// ф-ия type guard
+// ф-ия type guard с предикатом
 function isString(x: string | number): x is string {
   return typeof x === 'string'
 }
@@ -174,6 +174,67 @@ function getIdFromData(res: Res): number{
 ```
 
 </details> 
+
+<details>
+<summary> Type guard с предикатом </summary> 
+
+```js
+export default {};
+
+type TUserBase = {
+  id: number;
+  login: string;
+};
+
+type TAdminUser = TUserBase & {
+  type: "admin";
+  accessLevel: number;
+};
+
+type TManagerUser = TUserBase & {
+  type: "manager";
+  accessLevel: number;
+  roles: string[];
+};
+
+type TClientUser = TUserBase & {
+  type: "client";
+};
+
+type TUser = TAdminUser | TManagerUser | TClientUser; 
+
+function loadUser(): TUser[] {
+  return [
+    { type: "admin", id: 1, login: "some", accessLevel: 5 }, 
+    { type: "client", id: 2, login: "who" },
+    {type: "manager", id: 3, login: "manager", accessLevel: 3, roles: ["1", "2"]}
+  ]
+}
+
+let users = loadUser();
+let uids = users.map(u => u.id); 
+
+users.filter(u => u.type === 'manager').map(u => u.) //only i, login, type
+users.filter(isManager).map(u => u.) // i, login, type, accessLevel, roles
+
+// users.filter(u => {
+//   if (u.type === 'manager') {
+//     u.
+//   }
+// })
+
+const u1 = users[0]; 
+
+if (isManager(u1)) {
+  u1.
+}
+// type guard с предикатом
+function isManager(user: TUser): user is TManagerUser {
+  return user.type === 'manager'
+}
+```
+
+</details>
 
 ### ```Type Conversion```
 
