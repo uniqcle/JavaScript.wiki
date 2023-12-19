@@ -44,6 +44,9 @@ enum Roles {
 ```
 
 ### ```readonly```
+```js
+const numbers: ReadonlyArray<number> = [1, 2, 3]; 
+```
 
 ```js
 const skill: readonly [number, string] = [1, 'DevOps'];
@@ -55,6 +58,11 @@ skills[0] = 'Testing' //error
 ```
 
 ### ```tuple```
+
+```js
+type TypeArray = [number, string, null]; 
+const newArr: TypeArray = [1, '2', null]; 
+```
 
 ```js
 const skills: [number, string] = [1, "Dev"];
