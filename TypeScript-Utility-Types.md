@@ -15,3 +15,72 @@ type Any = Extract<'max' | 'andrey', 'andrey' | 'misha'>
 type Ex = Exclude<"max" | "andrey", "andrey" | "misha">
 type NotNull = NonNullable<string | number | null | undefined>
 ```
+
+```js
+interface ICar {
+  id: number; 
+  name: string; 
+  price: number; 
+  yearBuild: number; 
+}
+```
+
+### ```Omit```
+
+```js
+//Omit - пропускать
+interface ICarCreate extends Omit<ICar, 'id'> {
+}
+const car: ICarCreate = {
+  name: 'BMW', 
+  price: 1000, 
+  yearBuild: 1994
+}
+```
+
+### ```Pick```
+
+```js
+//Pick 
+interface ICarId extends Pick<ICar, 'id'>{ }
+const carID: ICarId = {
+  id: 1
+}
+```
+
+### ```Partial```
+
+```js
+//Partical все свойства необязательные 
+interface IOptionalCar extends Partial<ICar>{ }
+const carPart: IOptionalCar = {}
+
+//Required Делает все поля обязательным
+interface IRequiredCar extends Required<ICar>{}
+
+//Readonly все полня только для чтения
+interface IReadonlyCar extends Readonly<ICar>{ }
+const carReadOnly: IReadonlyCar = {
+  id: 1, 
+  name: 'Volvo', 
+  price: 1000, 
+  yearBuild: 1994
+}
+
+
+//Record для создания своего нового типа
+type TypeCarRecord = Record<'name' | 'price', string | number>
+const carRecord: TypeCarRecord = {
+  name: 'Volvo', 
+  price: 10000
+}
+
+
+//Return Type тип возвращаемого значения
+type TypeGetName = () => string; 
+type Return = ReturnType<TypeGetName>
+
+type Any = Extract<'max' | 'andrey', 'andrey' | 'misha'>
+type Ex = Exclude<"max" | "andrey", "andrey" | "misha">
+type NotNull = NonNullable<string | number | null | undefined>
+```
