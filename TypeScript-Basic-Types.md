@@ -11,6 +11,36 @@
 ### ```Enum```
 
 ```js
+enum EnumRoles{
+  ADMIN = 7, 
+  GUEST = 9, 
+  USER = 12
+}
+
+const enum EnumColors {
+  pink, 
+  green, 
+  black
+}
+
+interface IUser {
+  role: EnumRoles, 
+  color: EnumColors
+}
+
+const user: IUser = {
+  role: EnumRoles.ADMIN, 
+  color: EnumColors.black  //2
+}
+
+//reverse mapping
+console.log(EnumRoles[7]) //ADMIN
+```
+
+<details>
+<summary> Вычисляемые enum </summary> 
+
+```js
 enum StatusCode {
 	SUCCESS = 1, 
 	IN_PROCESS = 2, 
@@ -43,6 +73,8 @@ enum Roles {
 }
 
 ```
+
+</details> 
 
 ### ```readonly```
 ```js
