@@ -95,7 +95,7 @@ type TypeGetName = () => string;
 type Return = ReturnType<TypeGetName>
 ```
 
-# ```Extract``` / ```Exclude``` / ```NonNullable```
+### ```Extract``` / ```Exclude``` / ```NonNullable```
 
 ```js
 type Any = Extract<'max' | 'andrey', 'andrey' | 'misha'>
