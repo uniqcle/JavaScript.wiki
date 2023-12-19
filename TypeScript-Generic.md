@@ -173,7 +173,43 @@ async function getJSON<T>(url: string): Promise<GetJsonResult<T>> {
 
 </details> 
 
-### ```interface IInterface<T>```
+### ```interface```
+
+```js
+interface IPair<K, V> {
+  key: K, 
+  value: V
+}
+
+const pair1: IPair<string, number> = {
+  key: '1', 
+  value: 1
+}
+
+const pair2: IPair<number, number> = {
+  key: 1,
+  value: 1,
+};
+```
+
+```generic by type```
+
+```js
+//generic by default
+type TypeLength = {
+  length: number
+}
+
+function getNameLength<T extends TypeLength>(entity: T): number {
+  return entity.length; 
+}
+
+getNameLength('234'); 
+getNameLength([1,2,3])
+```
+
+<details> 
+<summary> interface generic </summary> 
 
 ```js
 interface ILogoLine<D extends Date, T>{
@@ -193,6 +229,8 @@ const logLine: ILogoLine<Date, {a: number}> = {
   }
 }
 ```
+
+</details> 
 
 ### ```class<T>```
 
