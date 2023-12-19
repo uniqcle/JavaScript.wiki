@@ -519,6 +519,14 @@ let method = 'fasdfasd';
 fetchWithAuth('asf', method as 'post'); 
 ```
 
+```js
+//с помощью generic
+type TypeIsNumber<T> = T extends number ? 'yes' : 'no'; 
+
+type Type1 = TypeIsNumber<number> //yes
+type Type2 = TypeIsNumber<string> //no
+```
+
 <details>
 <summary> example literal with type guard </summary> 
 
