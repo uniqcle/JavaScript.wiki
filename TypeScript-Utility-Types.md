@@ -54,10 +54,18 @@ const carID: ICarId = {
 //Partical все свойства необязательные 
 interface IOptionalCar extends Partial<ICar>{ }
 const carPart: IOptionalCar = {}
+```
 
+### ```Required```
+
+```js
 //Required Делает все поля обязательным
 interface IRequiredCar extends Required<ICar>{}
+```
 
+### ```Readonly```
+
+```js
 //Readonly все полня только для чтения
 interface IReadonlyCar extends Readonly<ICar>{ }
 const carReadOnly: IReadonlyCar = {
@@ -66,20 +74,30 @@ const carReadOnly: IReadonlyCar = {
   price: 1000, 
   yearBuild: 1994
 }
+```
 
+### ```Record```
 
+```js
 //Record для создания своего нового типа
 type TypeCarRecord = Record<'name' | 'price', string | number>
 const carRecord: TypeCarRecord = {
   name: 'Volvo', 
   price: 10000
 }
+```
 
+### ```Return Type```
 
+```js
 //Return Type тип возвращаемого значения
 type TypeGetName = () => string; 
 type Return = ReturnType<TypeGetName>
+```
 
+# ```Extract``` / ```Exclude``` / ```NonNullable```
+
+```js
 type Any = Extract<'max' | 'andrey', 'andrey' | 'misha'>
 type Ex = Exclude<"max" | "andrey", "andrey" | "misha">
 type NotNull = NonNullable<string | number | null | undefined>
