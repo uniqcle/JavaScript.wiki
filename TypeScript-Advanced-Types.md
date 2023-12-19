@@ -526,6 +526,15 @@ type TypeIsNumber<T> = T extends number ? 'yes' : 'no';
 type Type1 = TypeIsNumber<number> //yes
 type Type2 = TypeIsNumber<string> //no
 ```
+```js
+//конкатенация
+type TypeBrand = 'bwm' | 'volvo' | 'merc'
+type TypePrice = '$100' | '$200' | '$300'
+
+type TypeCar = `${TypeBrand} ${TypePrice}`; 
+
+const car: TypeCar = 'bwm $100'; 
+```
 
 <details>
 <summary> example literal with type guard </summary> 
