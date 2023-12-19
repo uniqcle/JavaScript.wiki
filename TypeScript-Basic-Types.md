@@ -132,19 +132,33 @@ console.log(getFullName(user))
 ### ```functions```
 
 ```js
-type TSUM = (x: number, y: number) => number; 
-
-const sum: TSUM = (x: number, y: number): number => {
-	return x+y
-} 
+//usual function
+type TypeUniqcleReturn = {
+  name: string
+}
+function getChannel(name: string): TypeUniqcleReturn {
+  return { name };
+}
 ```
 ```js
-function getFullName(firstname: string, surname: string): string {
-	return `${firstname} ${surname}`
+//arrow function
+type TypeUniqcleReturn = {
+  name: string
+} 
+const getChannel = (name: string): TypeUniqcleReturn  => {
+  return {name}
+}; 
+```
+```js
+//minify arrow function
+type TypeUniqcleReturn = {
+  name: string
 }
 
-const getFullNameArrow = (firstname: string, surname: string): string => {
-	return `${firstname} ${surname}`
+type TypeUniqcleFunction = (name: string) => TypeUniqcleReturn; 
+
+const getUniqcleFunction: TypeUniqcleFunction = (name) => {
+  return {name}
 }
 ```
 
@@ -156,6 +170,7 @@ let bonus: number = 500;
 let c: string = 'string';
 let d: boolean = true;
 
-let res: number = revenue + bonus;
-console.log(res)
+const getNumbers = (...numbers: number[]) => {
+  return numbers; 
+}
 ```
