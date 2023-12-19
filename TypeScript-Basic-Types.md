@@ -2,7 +2,8 @@
 - [```readonly```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Basic-Types#readonly)
 - [```tuple```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Basic-Types#tuple)
 - [```arrays```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Basic-Types#arrays)
-- [```objects```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Basic-Types#objects)
+- [```object```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Basic-Types#objects)
+- [```class```]()
 - [```functions```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Basic-Types#functions)
 - [```number, string, boolean```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Basic-Types#number-string-boolean)
 
@@ -90,7 +91,7 @@ const res = skills
 	console.log(res)
 ```
 
-### ```objects```
+### ```object```
 
 ```js
 let info: {
@@ -127,6 +128,33 @@ function getFullName(user: {firstname: string, surname: string}): string {
 }
 
 console.log(getFullName(user))
+```
+
+### ```class```
+
+```js
+class Car{
+  name: string; 
+  price: number; 
+  constructor(name: string, price: number) {
+    this.name = name; 
+    this.price = price; 
+  }
+  protected getInfo(): string{
+    return `${this.name} = ${this.price}`
+  }
+}
+
+class MiniCar extends Car {
+  constructor(name: string, price: number) {
+    super(name, price); 
+  }
+  public getMiniInfo() {
+    this.getInfo(); 
+  }
+}
+
+new MiniCar('BMW', 1000).getMiniInfo(); 
 ```
 
 ### ```functions```
