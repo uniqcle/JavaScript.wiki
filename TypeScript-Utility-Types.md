@@ -110,10 +110,35 @@ type TypeGetName = () => string;
 type Return = ReturnType<TypeGetName>
 ```
 
-### ```Extract``` / ```Exclude``` / ```NonNullable```
+### ```Exclude<UnionType, ExcludedMembers>```
 
 ```js
-type Any = Extract<'max' | 'andrey', 'andrey' | 'misha'>
+//Exclude<T, U> Создает тип, исключае все типы, которые передаются вторым аргументом
+type T0 = Exclude<"a" | "b" | "c", "a">;  //type T0 = "b" | "c"
+type T1 = Exclude<"a" | "b" | "c", "a" | "b">;  //type T1 = "c"
+type T2 = Exclude<string | number | (() => void), Function>;  //type T2 = string | number
+```
+
+```js
+type Shape =
+  | { kind: "circle"; radius: number }
+  | { kind: "square"; x: number }
+  | { kind: "triangle"; x: number; y: number };
+
+type T3 = Exclude<Shape, { kind: "circle" }>;
+// type T3 =
+//   | {
+//       kind: "square";
+//       x: number;
+//     }
+//   | {
+//       kind: "triangle";
+//       x: number;
+//       y: number;
+// 	};
+```
+
+```js
 type Ex = Exclude<"max" | "andrey", "andrey" | "misha">
 type NotNull = NonNullable<string | number | null | undefined>
 ```
