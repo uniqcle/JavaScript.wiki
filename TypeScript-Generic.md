@@ -41,6 +41,49 @@ splitHalf([1, 2, 3, 4, 5, 6]);            //[ 1, 2, 3 ]
 splitHalf<string>(["a", "b", "c", "d"]); //[ 'a', 'b' ]
 ```
 
+<details>
+<summary> filter by </summary> 
+
+```js
+interface IData {
+	group: number; 
+	name: string
+}
+
+type TKeyRecord = string | symbol | number;
+
+const data: IData[] = [
+  { group: 1, name: "a" },
+  { group: 1, name: "b" },
+  { group: 2, name: "c" },
+];
+
+interface IGroup<T>{
+	[key: string]: T[]
+}
+
+function groupBy<T extends Record<TKeyRecord, any >>(data: T[], key: keyof T): IGroup<T> {
+	return data.reduce<IGroup<T>>((map: IGroup<T>, item) => {
+		const itemKey = item[key]; 
+		let curElement = map[itemKey]
+		if (Array.isArray(curElement)) {
+			curElement.push(item)
+		} else {
+			curElement = [item]; 
+		}
+		map[itemKey] = curElement; 
+		return map; 
+	}, {})
+
+}
+
+
+const res = groupBy(data, 'group'); 
+console.log(res)
+```
+
+</details>
+
 ### Object
 
 ```js
