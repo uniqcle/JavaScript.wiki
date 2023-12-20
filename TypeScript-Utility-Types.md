@@ -87,6 +87,21 @@ const carRecord: TypeCarRecord = {
 }
 ```
 
+```js
+interface IData {
+	group: number; 
+	name: string
+}
+
+type TKeyRecord = string ;
+type TRecord = Record<TKeyRecord, IData[]>
+
+const x: TRecord =  {
+	'1': [ { group: 1, name: 'a' }, { group: 1, name: 'b' } ],
+	'2': [ { group: 2, name: 'c' } ]
+}
+```
+
 ### ```Return Type```
 
 ```js
