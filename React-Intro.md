@@ -30,7 +30,9 @@ root.render(
 > ```App.js```
 
 ```js
-import { Component, StrictMode } from "react";
+import { Component } from "react";
+
+import { StrictMode } from "react";
 import "./App.css";
 
 const Header = () => {
@@ -60,11 +62,52 @@ function Btn() {
   return <button>{res()}</button>;
 }
 
+class WhoAmI extends Component {
+  constructor(props) {
+    super(props);
+    this.state = {
+      years: 39,
+      text: "some text",
+    };
+  }
+
+  nextYear = () => {
+    // this.setState({
+    //   years: this.state.years + 1,
+    // });
+
+    this.setState((state) => ({
+      years: state.years + 1,
+    }));
+  };
+
+  render() {
+    const { name, surname } = this.props;
+
+    return (
+      <div>
+        <h1>
+          My name is {name} {surname}, age - {this.state.years}
+        </h1>
+        <button onClick={this.nextYear}>{this.state.text}</button>
+      </div>
+    );
+  }
+}
+
 function App() {
   return (
     <div className="App">
       <StrictMode>
         <Header />
+        <WhoAmI
+          name={() => {
+            return "Andrey";
+          }}
+          surname={() => {
+            return "Anuchkin";
+          }}
+        />
       </StrictMode>
       <Field />
       <Btn />
