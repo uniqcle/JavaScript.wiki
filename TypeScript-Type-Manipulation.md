@@ -45,6 +45,62 @@ function getMenuValue<T, L1 extends keyof T, L2 extends keyof T[L1] >(obj: T, le
 const res = getMenuValue(menu, 'design', 'graphical')
 ```
 
+<details>
+<summary> обращение по индексу </summary> 
+
+```js
+interface Role{
+	name: string; 
+}
+
+interface Permission {
+	endDate: Date
+}
+
+interface User{
+	name: string; 
+	roles: Role[]; 
+	permission: Permission
+}
+
+const user: User = {
+	name: 'Vasya', 
+	roles: [], 
+	permission: {
+		endDate: new Date()
+	}
+}
+```
+
+```js
+const nameUser = user['name']; //в js по индексу
+type RolesTypes = User["roles"];  //type RoleTypes = Role[]. Здесь мы работаем с типами
+
+//если const
+const roleNames = 'roles'
+type RolesTypes2 = User[roleNames]//Error. Т.к работаем с const
+type RolesTypes3 = User[typeof roleNames]//Получим тип. Так будет работать
+type dateType = User['permission']['endDate']  //Date
+
+//если let. либо так через строко-литеральный тип
+let roleNames2: 'roles' = 'roles'; 
+type RolesTypes4 = User[typeof roleNames2]; 
+```
+
+```js
+//number спец.тип, который говорит, что хотим получить элемент массива
+//хотим из массива вытащить тип
+type roleType = User['roles'][number]
+
+const roles1 = ['admin', 'super-user', 'user']; //string[]
+
+//хотим создать union type среди этиз значений
+const roles2 = ["admin", "super-user", "user"] as const; //readonly ["admin", "super-user", "user"]
+type roles3 = typeof roles2[number]                      //"admin" | "super-user" | "user"
+```
+
+</details> 
+
 ### ```typeof```
 
 ```js
