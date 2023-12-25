@@ -1,7 +1,6 @@
 ```https://styled-components.com/```
 
 ```js
-```js
 import styled from "styled-components";
 
 export const HeaderStyled = styled.h2`
