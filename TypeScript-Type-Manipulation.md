@@ -209,11 +209,6 @@ const user1 = getUser2(1)
 const user2 = getUser2('str')
 ```
 
-</details> 
-
-<details>
-<summary> перегрузка методов </summary> 
-
 ```js
 interface IdLabel {
 	id: number
@@ -251,6 +246,21 @@ function createLabel<T extends number | string>(idOrName: T): NameOrId<T> {
 
 const r1 = createLabel('typescript')
 const r2 = createLabel(123)
+```
+
+```js
+interface Email {
+	message: string
+}
+
+interface Dog {
+	bark(): void; 
+}
+
+type MessageOf<T> = T extends { message: string } ? T["message"] : never; 
+
+type EmailMessageContents = MessageOf<Email>
+type DogMessageContents = MessageOf<Dog>
 ```
 
 </details> 
