@@ -147,4 +147,27 @@ type d = keyof typeof Direction;  //"Up" | "Down"
 
 </details> 
 
+### Conditional Types
 
+```js
+const a: number = Math.random() > 0.5 ? 1 : 0; 
+
+//динамическая подстановка типа в зависимости от T
+interface HTTPResponse<T extends "success" | "failed"> {
+  code: number;
+  data1: T extends 'success' ? string : Error;
+  data2: T extends "success" ? string : number;  
+}
+
+const suc: HTTPResponse<'success'> = {
+	code: 200, 
+	data1: 'string', 
+	data2: 'string'
+}
+
+const err: HTTPResponse<'failed'> = {
+	code: 404, 
+	data1: new Error(), 
+	data2: 404
+}
+```
