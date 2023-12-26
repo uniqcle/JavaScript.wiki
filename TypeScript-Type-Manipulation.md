@@ -210,3 +210,47 @@ const user2 = getUser2('str')
 ```
 
 </details> 
+
+<details>
+<summary> перегрузка методов </summary> 
+
+```js
+interface IdLabel {
+	id: number
+}
+
+interface NameLabel {
+	name: string
+}
+
+
+// function createLabel(id: number): IdLabel;
+// function createLabel(name: string): NameLabel;
+// function createLabel(nameOrId?: string | number): IdLabel | NameLabel;
+// function createLabel(nameOrId?: string | number): IdLabel | NameLabel{
+// 	if (typeof nameOrId === 'string') {
+// 		return {name: 'string'};
+// 	} else {
+// 		return {id: 123};
+// 	}
+// }
+
+// createLabel('')
+
+
+type NameOrId<T extends number | string> = T extends number	? IdLabel : NameLabel; 
+
+function createLabel<T extends number | string>(idOrName: T): NameOrId<T> {
+	if (typeof idOrName === "number") {
+		return { id: 1 } as NameOrId<T>; 
+	} else {
+		return { name: "234" } as NameOrId<T>; 
+	}
+}
+
+
+const r1 = createLabel('typescript')
+const r2 = createLabel(123)
+```
+
+</details> 
