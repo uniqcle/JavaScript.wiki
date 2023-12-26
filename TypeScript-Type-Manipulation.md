@@ -171,3 +171,42 @@ const err: HTTPResponse<'failed'> = {
 	data2: 404
 }
 ```
+
+<details>
+<summary> перегрузка методов </summary> 
+
+```js
+class User {
+	id: number; 
+	name: string; 
+}
+
+class UserPersisted extends User{
+	dbId: string
+}
+
+function getUser(id: number): User;
+function getUser(dbId: string ): UserPersisted;
+function getUser(dbIdOrId: string | number): User | UserPersisted{
+	if (typeof dbIdOrId === 'number') {
+		return new User()
+	} else {
+		return new UserPersisted()
+	}
+}
+
+// или так
+type UserOrUserPersisted<T extends string | number> = T extends number ? User : UserPersisted;
+function getUser2<T extends string | number>(id: T): UserOrUserPersisted<T> {
+	if (typeof id === "number") {
+      return new User() as UserOrUserPersisted<T>;
+    } else {
+      return new UserPersisted() as UserOrUserPersisted<T>;
+    }
+}
+
+const user1 = getUser2(1)
+const user2 = getUser2('str')
+```
+
+</details> 
