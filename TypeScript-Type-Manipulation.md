@@ -150,6 +150,15 @@ type d = keyof typeof Direction;  //"Up" | "Down"
 ### Conditional Types
 
 ```js
+type Flatten<T> = T extends any[] ? T[number] : T; 
+type Str = Flatten<string[]>
+type Num = Flatten<number>
+
+const a1: Str = '123'; 
+const b1: Num = 124; 
+```
+
+```js
 const a: number = Math.random() > 0.5 ? 1 : 0; 
 
 //динамическая подстановка типа в зависимости от T
