@@ -341,3 +341,31 @@ type UserAccess2 = ModifierToAccess<UserRoles>
 //   readonly canAccessprojects: boolean;
 // };
 ```
+
+<details>
+<summary> validation form </summary> 
+
+```js
+interface IForm {
+  name: string; 
+  password: string; 
+}
+
+const form: IForm = {
+  name: 'Vasya', 
+  password: '123'
+}
+
+
+type ValidationType<T> = {
+  [Property in keyof T]: {isValid: true} | {isValid: false, errorMessage: string};
+};
+
+
+const formValidation: ValidationType<IForm> = {
+  name: { isValid: true },
+  password: { isValid: false, errorMessage: "Должен быть длинее 5 символов" },
+};
+```
+
+</details> 
