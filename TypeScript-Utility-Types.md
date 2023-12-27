@@ -150,3 +150,8 @@ type T3 = Exclude<Shape, { kind: "circle" }>;
 type Ex = Exclude<"max" | "andrey", "andrey" | "misha">
 type NotNull = NonNullable<string | number | null | undefined>
 ```
+
+```js
+//Вытаскивание к-л части
+type ExtractEx = Extract<'from' | 'to' | Payment, string> //type ExtractEx = "from" | "to"
+```
