@@ -273,3 +273,23 @@ type DogMessageContents = MessageOf<Dog>
 ```
 
 </details> 
+
+### ```infer```
+
+```js
+function runTransation(transaction: {
+  fromTo: [string, string]
+}) {
+  console.log('')
+}
+
+//первый тип аргумента из ф-ии
+type getFirstArg<T> = T extends (first: infer First, ...args: any[]) => any ? First : never; 
+
+const transaction: getFirstArg<typeof runTransation> = {
+  // fromTo: ['1', '2'] as [string, string]
+  fromTo: ["1", "2"],
+};
+
+runTransation(transaction);
+```
