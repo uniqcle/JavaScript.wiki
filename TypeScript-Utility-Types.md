@@ -114,8 +114,23 @@ const x: TRecord =  {
 
 ```js
 //Return Type тип возвращаемого значения
-type TypeGetName = () => string; 
-type Return = ReturnType<TypeGetName>
+class User {
+  constructor(public id: number, public name: string){}
+}
+
+function getData(id: number): User {
+  return new User(id, 'Vasya')
+}
+
+type RT1 = ReturnType<typeof getData> //type RT = User
+type RT2 = ReturnType<() => void>    //type RT2 = void
+type RT3 = ReturnType<<T>() => T>    // type RT3 = unknown
+type RT4 = ReturnType<<T extends string>() => T>    // type RT4 = string
+
+type PT = Parameters<typeof getData> //type PT = [id: number]
+type first = PT[0]                   //type first = number
+
+type CP = ConstructorParameters<typeof User> //type CP = [id: number, name: string]
 ```
 
 ### ```Exclude<UnionType, ExcludedMembers>```
