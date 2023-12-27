@@ -170,3 +170,25 @@ type NotNull = NonNullable<string | number | null | undefined>
 //Вытаскивание к-л части
 type ExtractEx = Extract<'from' | 'to' | Payment, string> //type ExtractEx = "from" | "to"
 ```
+
+### ```Awaited``
+
+```js
+type A = Promise<string>           //type A = Promise<string>
+type A1 = Awaited<Promise<string>> //type A1 = string
+type A2 = Awaited<Promise<Promise<string>>> //type A2 = string
+```
+
+```js
+//кейс
+interface IMenu {
+  name: string; 
+  url: string
+}
+
+async function getMenu(): Promise<IMenu[]> {
+  return [{name: 'Analytics', url: 'analytics'}]
+}
+
+type RT = Awaited<ReturnType<typeof getMenu>> //type RT = IMenu[]
+```
