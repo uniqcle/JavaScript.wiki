@@ -48,11 +48,12 @@ type Payment = Omit<PaymentPersistent, 'id'>
 ### ```Pick```
 
 ```js
-//Pick 
-interface ICarId extends Pick<ICar, 'id'>{ }
-const carID: ICarId = {
-  id: 1
-}
+type PaymentRequisits = Pick<Payment, 'from' | 'to'>
+
+// type PaymentRequisits = {
+//   from: string;
+//   to: string;
+// };
 ```
 
 ### ```Partial```
