@@ -171,7 +171,7 @@ type NotNull = NonNullable<string | number | null | undefined>
 type ExtractEx = Extract<'from' | 'to' | Payment, string> //type ExtractEx = "from" | "to"
 ```
 
-### ```Awaited``
+### ```Awaited```
 
 ```js
 type A = Promise<string>           //type A = Promise<string>
