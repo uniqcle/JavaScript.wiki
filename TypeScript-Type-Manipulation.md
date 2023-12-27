@@ -369,3 +369,37 @@ const formValidation: ValidationType<IForm> = {
 ```
 
 </details> 
+
+### template literal types
+
+```js
+type ReadOrWrite = 'read' | 'write'; 
+type Bulk = 'bulk' | ''
+//собираем 
+type Access1 = `can${ReadOrWrite}`              //type Access = "canread" | "canwrite"
+type Access2 = `can${Uppercase<ReadOrWrite>}`; //type Access2 = "canREAD" | "canWRITE"
+type Access3 = `can${Capitalize<ReadOrWrite>}` //type Access3 = "canRead" | "canWrite"
+type Access4 = `can${Capitalize<ReadOrWrite>}${Capitalize<Bulk>}` //type Access4 = "canRead" | "canWrite" | "canReadBulk" | "canWriteBulk"
+
+//распаковываем
+type ReadOrWriteBulk<T> = T extends `can${infer R}` ? R : never; 
+
+type T = ReadOrWriteBulk<Access4>  //type T = "Read" | "Write" | "ReadBulk" | "WriteBulk"
+```
+
+<details> 
+<summary> http response </summary> 
+
+```js
+type SuccessError = 'success' | 'error'; 
+
+type ResponseT = {
+  result: `http${Capitalize<SuccessError>}`;
+};
+
+const result: ResponseT = {
+  result: 'httpError' // httpSuccess
+}
+```
+
+</details> 
