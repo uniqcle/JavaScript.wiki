@@ -29,13 +29,20 @@ interface ICar {
 
 ```js
 //Omit - пропускать
-interface ICarCreate extends Omit<ICar, 'id'> {
+interface PaymentPersistent {
+  id: number; 
+  sum: number; 
+  from: string; 
+  to: string; 
 }
-const car: ICarCreate = {
-  name: 'BMW', 
-  price: 1000, 
-  yearBuild: 1994
-}
+//выбрасываем ненужные ключи
+type Payment = Omit<PaymentPersistent, 'id'>
+
+// type Payment = {
+//   sum: number;
+//   from: string;
+//   to: string;
+// };
 ```
 
 ### ```Pick```
