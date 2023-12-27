@@ -293,3 +293,51 @@ const transaction: getFirstArg<typeof runTransation> = {
 
 runTransation(transaction);
 ```
+
+### ```mapped types```
+
+```js
+type Modifier = 'read' | 'write' | 'create'
+
+type UserRoles = {
+  customers?: Modifier, 
+  projects?: Modifier, 
+  admin?: Modifier
+}
+
+//созданный руками
+type UserAccess1 = {
+  customers?: boolean,
+  projects?: boolean,
+  admin?: boolean
+}
+
+//with map
+type ModifierToAccess<Type> = {
+  // +readonly [Property in keyof Type]-?: boolean  //-обязательные. + необязательные
+  // +readonly [Property in keyof Type as `canAccess${string & Property}`]-?: boolean
+  +readonly [Property in keyof Type as Exclude<
+    `canAccess${string & Property}`,
+    "canAccessadmin"
+  >]-?: boolean;
+};
+
+type UserAccess2 = ModifierToAccess<UserRoles>
+// type UserAccess2 = {
+//   readonly customers: boolean;
+//   readonly projects: boolean;
+//   readonly admin: boolean;
+// };
+
+
+// type UserAccess2 = {
+//   readonly canAccesscustomers: boolean;
+//   readonly canAccessprojects: boolean;
+//   readonly canAccessadmin: boolean;
+// };
+
+// type UserAccess2 = {
+//   readonly canAccesscustomers: boolean;
+//   readonly canAccessprojects: boolean;
+// };
+```
