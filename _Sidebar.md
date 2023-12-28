@@ -55,11 +55,12 @@
 <details open>
 <summary> Advanced Types </summary> 
 
-[```Asserts```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#asserts), [```Type Guard```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#type-guard), [```Type Conversion```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#type-conversion), [```Void```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#void), [```never```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#never), [ ```Optional```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#optional), [```TYPE & Interfaces```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#type--interfaces), [```Interfaces```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#interfaces), [```Type Aliases```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#type-aliases), [```Literal Types```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#literal-types), [```Union```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#union), [```Generic<T>```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Generic), [Mixins](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Mixins)
+ - [```Asserts```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#asserts), [```Type Guard```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#type-guard), [```Type Conversion```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#type-conversion), [```Void```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#void), [```never```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#never), [ ```Optional```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#optional), [```TYPE & Interfaces```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#type--interfaces), [```Interfaces```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#interfaces), [```Type Aliases```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#type-aliases), [```Literal Types```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#literal-types), [```Union```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#union), [```Generic<T>```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Generic), [Mixins](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Mixins)
 
-[Type Manipulation](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Type-Manipulation)
-[Utility Types](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Utility-Types)
-[Decorators](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Decorators)
+- [overload](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Classes#overload-constructor--methods), [```this```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Classes#typing-this), [```absctract```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Classes#absctract)
+
+- [Type Manipulation](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Type-Manipulation)
+- [Utility Types](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Utility-Types)
 
 </details>
 
@@ -72,12 +73,13 @@
 
 </details>
 
-<details open>
-<summary> Classes </summary> 
+<details>
+<summary> Patterns </summary> 
 
-[overload](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Classes#overload-constructor--methods), [```this```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Classes#typing-this), [```absctract```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Classes#absctract)
+- [Decorators](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Decorators)
 
-</details>
+</details> 
+
 
 ## React
 
