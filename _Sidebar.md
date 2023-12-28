@@ -61,8 +61,14 @@
 [Utility Types](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Utility-Types)
 [Decorators](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Decorators)
 
+</details>
+
+<details>
+<summary> working examples </summary> 
+
 [```tsconfig```](https://github.com/uniqcle/JavaScript/wiki/tsconfig)
 [cart](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Cart)
+[```async function```](https://github.com/uniqcle/JavaScript/wiki/Typescript-async-function)
 
 </details>
 
