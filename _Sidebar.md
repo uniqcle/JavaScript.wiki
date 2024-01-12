@@ -88,6 +88,7 @@
    - [```Router```](https://github.com/uniqcle/JavaScript/wiki/Router)
    - [links, params](https://github.com/uniqcle/JavaScript/wiki/links,-useParams)
    - [Styled Component](https://github.com/uniqcle/JavaScript/wiki/React-Styled-Component)
+   - [```PropTypes```](https://github.com/uniqcle/JavaScript/wiki/PropTypes,-Prop-Children#props-types), [```props.children```](https://github.com/uniqcle/JavaScript/wiki/PropTypes,-Prop-Children#props-children)
 
 </details>
 
