@@ -53,3 +53,30 @@ function App() {
 ...
 ```
 
+> Передача компонента в качестве ```props```
+
+```js
+function App() {
+  return (
+    <Wrapper>
+      <StrictMode>
+        <Header />
+        <Bootstrap
+          left={
+            <DynamicGreating color={"primary"}>
+              <h2>This is good...</h2>
+              <p>Hello, world</p>
+            </DynamicGreating>
+          }
+          right={"Для правой колонки текст"}
+        />
+...
+```
+```js
+const Bootstrap = (props) => {
+  return (
+    <Container>
+      {props.left}
+      {props.right}
+...
+```
