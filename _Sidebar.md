@@ -107,14 +107,9 @@
 <details>
 <summary> Hooks </summary>
 
-  - [```useState```](https://github.com/uniqcle/JavaScript/wiki/useState)
-  - [```useEffect```](https://github.com/uniqcle/JavaScript/wiki/useEffect)
-  - [```useRef```](https://github.com/uniqcle/JavaScript/wiki/useRef)
-  - [```useContext```](https://github.com/uniqcle/JavaScript/wiki/useContext)
-  - [```useReducer```](https://github.com/uniqcle/JavaScript/wiki/useReducer)
-  - [```useMemo```](https://github.com/uniqcle/JavaScript/wiki/useMemo)
-  - [```useCallback```](https://github.com/uniqcle/JavaScript/wiki/useCallback)
-  - [```useFetch```](https://github.com/uniqcle/JavaScript/wiki/useFetch)
+[```useState```](https://github.com/uniqcle/JavaScript/wiki/useState), [```useEffect```](https://github.com/uniqcle/JavaScript/wiki/useEffect), [```useCallback```](https://github.com/uniqcle/JavaScript/wiki/useCallback), [```useMemo```](https://github.com/uniqcle/JavaScript/wiki/useMemo), 
+[```useRef```](https://github.com/uniqcle/JavaScript/wiki/useRef), [```useCustomHook```](https://github.com/uniqcle/JavaScript/wiki/useCustomHook), 
+[```useContext```](https://github.com/uniqcle/JavaScript/wiki/useContext), [```useReducer```](https://github.com/uniqcle/JavaScript/wiki/useReducer), [```useFetch```](https://github.com/uniqcle/JavaScript/wiki/useFetch)
 
 </details>
 
