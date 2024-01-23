@@ -423,7 +423,7 @@ export default Header;
 <details>
 <summary> Auth Context </summary>  
 
-``` > AuthProvider.jsx ```
+> ``` AuthProvider.jsx ```
 
 ```js
 import { createContext, useState } from "react";
