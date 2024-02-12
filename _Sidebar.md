@@ -117,6 +117,7 @@
 <details>
 <summary>Redux</summary>
 
+   - [basic](https://github.com/uniqcle/JavaScript/wiki/Basic-Redux)
    - [store](https://github.com/uniqcle/JavaScript/wiki/store.-redux)
    - [toolkitRedux](https://github.com/uniqcle/JavaScript/wiki/reduxjs-toolkit)
    - [toolkitRedux Slice](https://github.com/uniqcle/JavaScript/wiki/toolkit-redux.-Slice)
