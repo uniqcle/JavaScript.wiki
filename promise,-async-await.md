@@ -1058,3 +1058,88 @@ btnGenerate.addEventListener("click", generateActivity);
 ```
 
 </details>
+
+### Samurai 
+
+```js
+const http = require("http");
+var path = require("path");
+var fs = require("fs");
+
+let requestCounter = 0;
+let data;
+
+const delay = (ms) => {
+  return new Promise((resolve, reject) => {
+    setTimeout(() => {
+      resolve();
+    }, ms);
+  });
+};
+
+const readFile = (path) => {
+  return new Promise((resolve, reject) => {
+    fs.readFile(path, (err, data) => {
+      if (err) reject(err);
+      else resolve(data);
+    });
+  });
+};
+
+const server = http.createServer(async (req, res) => {
+  requestCounter++;
+
+  switch (req.url) {
+    case "/student":
+      res.write("Student ");
+      break;
+    case "/course":
+      res.write("Courses ");
+      res.end();
+      break;
+
+    case "/favicon.ico":
+      const filePath = path.join(__dirname, "favicon.ico"); // Укажите путь к вашему favicon.ico
+
+      // Читаем файл и отправляем его как ответ
+      fs.readFile(filePath, (err, data) => {
+        if (err) {
+          console.error("Ошибка при чтении файла favicon.ico:", err);
+          res.writeHead(404); // Файл не найден
+          res.end();
+          return;
+        }
+
+        res.writeHead(200, { "Content-Type": "image/x-icon" }); // Устанавливаем правильный тип контента
+      });
+
+      break;
+
+    case "/":
+      try {
+        const data = await readFile("pages/home.html");
+        res.write(data);
+        res.end();
+      } catch (error) {
+        res.write("something wrong");
+        res.end();
+      }
+
+      break;
+
+    case "/about":
+      await delay(3000);
+
+      res.write("ABOUT...");
+      res.end();
+
+      break;
+
+    default:
+      res.write("404 not found");
+      res.end();
+  }
+});
+
+server.listen(3003);
+```
