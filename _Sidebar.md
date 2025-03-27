@@ -78,7 +78,7 @@
 <details>
 <summary> Decorators </summary> 
  
-[```Декоратор класса```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Basic-Types#enum), [```readonly```]
+[```Декоратор класса```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Basic-Types#enum),  
 - [Decorators](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Decorators)
 
 </details> 
