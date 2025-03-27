@@ -45,14 +45,14 @@
 
 ## TypeScript
 
-<details open>
+<details>
 <summary> Basic Types </summary> 
  
 [```Enum```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Basic-Types#enum), [```readonly```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Basic-Types#readonly), [```tuple```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Basic-Types#tuple), [```arrays```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Basic-Types#arrays), [```objects```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Basic-Types#objects), [```functions```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Basic-Types#functions), [```number, string, boolean```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Basic-Types#number-string-boolean)
 
 </details>
 
-<details open>
+<details>
 <summary> Advanced Types </summary> 
 
  - [```Asserts```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#asserts), [```Type Guard```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#type-guard), [```Type Conversion```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#type-conversion), [```Void```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#void), [```never```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#never), [ ```Optional```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#optional), [```TYPE & Interfaces```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#type--interfaces), [```Interfaces```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#interfaces), [```Type Aliases```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#type-aliases), [```Literal Types```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#literal-types), [```Union```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Advanced-Types#union), [```Generic<T>```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Generic), [Mixins](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Mixins)
@@ -71,9 +71,14 @@
 
 </details>
 
-<details>
-<summary> Patterns </summary> 
+ 
 
+## Patterns 
+
+<details>
+<summary> Decorators </summary> 
+ 
+[```Декоратор класса```](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Basic-Types#enum), [```readonly```]
 - [Decorators](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Decorators)
 
 </details> 
