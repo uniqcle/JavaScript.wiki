@@ -80,7 +80,7 @@ const withMilk = new WithMilk(coffee);
 const withSure = new WithSure(withMilk);
 
 console.log(withSure.cost()); 
-
+```
 
 </details>
 
@@ -123,6 +123,7 @@ class AdminDecorator {
 const admin = new AdminDecorator(user); 
 admin.sayHello(); 
 ```
+
 </details>
 
 <details>
