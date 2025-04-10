@@ -1,26 +1,4 @@
-```js
-interface IUserService {
-  users: number;
-  getUsersDb(): number;
-}
 
-class UserService implements IUserService {
-  users: number = 1000;
-
-  getUsersDb(): number {
-    return this.users;
-  }
-}
-
-
-function nullUsers(obj: IUserService) {
-  obj.users = 0; 
-  return obj; 
-}
-
-console.log(new UserService().getUsersDb())
-console.log(nullUsers(new UserService()).getUsersDb() )
-```
 
 
 > class decorator Car
