@@ -1,3 +1,5 @@
+Декоратор объекта класса
+
 <details>
 <summary> class decorator Car </summary>
  
@@ -155,6 +157,46 @@ math.add(2, 5);
 
 const loggingMath = new LoggingMathUtils(math)
 loggingMath.add(3, 7); 
+```
+
+</details>
+
+Декоратор класса
+
+<details> 
+<summary> Модицикация поведения класса </summary>
+
+```js
+
+interface IUser {
+  users: number; 
+  getUserDb(): number
+}
+
+// Декоратор до конструктора
+function decorClassBefore(constructorFn: Function) {
+  constructorFn.prototype.users = 15; 
+}
+
+// модицикация поведения класса
+// конструируемый класс
+function decorClass<T extends { new (...args: any[]): {} }>(constructorFn: T) {
+  return class extends constructorFn {
+    users = 15; 
+  }
+}
+
+//@decorClassBefore
+@decorClass
+class UserService implements IUser {
+  users: number = 10; 
+
+  getUserDb(): number {
+    return this.users; 
+  }
+}
+
+console.log(new UserService().getUserDb())
 ```
 
 </details>
