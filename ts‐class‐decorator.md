@@ -200,3 +200,47 @@ console.log(new UserService().getUserDb())
 
 </details>
 
+
+<details>
+<summary> Фабрика декораторов </summary> 
+
+```js
+
+// Фабрика декораторов
+// Ф-ия возвращающая новый декоратор, т.е ф-ия производящая новый декоратор с разными параметрами.
+interface IUser {
+  users: number;
+  getUserDb(): number;
+}
+
+// Фабрика простого декоратора
+function setUserDecor(users: number) {
+  return (constructorFn: Function) => {
+    constructorFn.prototype.users = users; 
+  }
+}
+
+// Фабрика, кот. возвращает декоратор модифицирующий "На лету"
+function setModUserDecor(users: number) {
+  return <T extends { new (...args: any[]): {} }>(constructorFn: T) => {
+      return class extends constructorFn {
+      users = users; 
+  }
+}
+}
+
+//@setUserDecor(20)
+@setModUserDecor(30)
+class UserService implements IUser {
+  users: number = 10;
+
+  getUserDb(): number {
+    return this.users;
+  }
+}
+
+
+console.log(new UserService().getUserDb());
+```
+
+</details>
