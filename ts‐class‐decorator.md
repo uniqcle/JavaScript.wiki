@@ -36,7 +36,10 @@ flyingCar.fly();
 
 </details>
 
-> class decorator Coffee
+
+<details>
+<summary> class decorator Coffee</summary>
+
 
 ```js
 class Coffee {
@@ -77,9 +80,13 @@ const withMilk = new WithMilk(coffee);
 const withSure = new WithSure(withMilk);
 
 console.log(withSure.cost()); 
-``
 
-> class decorator User
+
+</details>
+
+
+<details>
+<summary> class decorator User </summary>
 
 ```js
 class User {
@@ -117,7 +124,11 @@ const admin = new AdminDecorator(user);
 admin.sayHello(); 
 ```
 
-> class decorator LoggingMathUtils
+</details>
+
+<details>
+<summary> class decorator LoggingMathUtils </summary>
+
 
 ```js
 class MathUtils {
@@ -125,7 +136,6 @@ class MathUtils {
     return a + b;
   }
 }
-
 
 class LoggingMathUtils {
   private mathUtils: MathUtils; 
@@ -141,11 +151,12 @@ class LoggingMathUtils {
   }
 }
 
-
 const math = new MathUtils(); 
 math.add(2, 5); 
-
 
 const loggingMath = new LoggingMathUtils(math)
 loggingMath.add(3, 7); 
 ```
+
+</details>
+
