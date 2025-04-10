@@ -79,7 +79,7 @@
 <summary> Decorators </summary> 
  
 [```Декоратор класса```](https://github.com/uniqcle/JavaScript/wiki/ts‐class‐decorator),  [```Декоратор функций```](https://github.com/uniqcle/JavaScript/wiki/ts‐function‐decorator), 
-- [Decorators](https://github.com/uniqcle/JavaScript/wiki/TypeScript-Decorators)
+
 
 </details> 
 
