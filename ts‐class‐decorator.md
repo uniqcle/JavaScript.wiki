@@ -123,12 +123,10 @@ class AdminDecorator {
 const admin = new AdminDecorator(user); 
 admin.sayHello(); 
 ```
-
 </details>
 
 <details>
 <summary> class decorator LoggingMathUtils </summary>
-
 
 ```js
 class MathUtils {
