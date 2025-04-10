@@ -244,3 +244,49 @@ console.log(new UserService().getUserDb());
 ```
 
 </details>
+
+
+<details>
+<summary> Добавление нового свойства в декораторе </summary> 
+
+```js
+interface IUser {
+  users: number;
+  getUserDb(): number;
+}
+
+// Фабрика простого декоратора
+function setUserDecor(users: number) {
+  return (constructorFn: Function) => {
+    constructorFn.prototype.users = users;
+  };
+}
+
+// Фабрика, кот. возвращает декоратор модифицирующий "На лету"
+function setModUserDecor<T extends { new (...args: any[]): {} }>(
+  constructorFn: T
+) {
+  return class extends constructorFn {
+    createdAt = new Date();
+  };
+}
+
+@setUserDecor(20)
+@setModUserDecor
+class UserService implements IUser {
+  users: number = 10;
+
+  getUserDb(): number {
+    return this.users;
+  }
+}
+
+type CreatedAtType = {
+  createdAt: Date;
+};
+
+console.log((new UserService() as IUser & CreatedAtType).createdAt);
+```
+
+</details>
+
