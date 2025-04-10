@@ -78,7 +78,7 @@
 <details>
 <summary> Decorators </summary> 
  
-[```Декоратор класса```](https://github.com/uniqcle/JavaScript/wiki/ts‐class‐decorator),  [```Декоратор функций```](https://github.com/uniqcle/JavaScript/wiki/ts‐function‐decorator), 
+[```Декоратор класса```](https://github.com/uniqcle/JavaScript/wiki/ts‐class‐decorator),  [```Декоратор методов```](https://github.com/uniqcle/JavaScript/wiki/ts‐method‐decorator), [```Декоратор функций```](https://github.com/uniqcle/JavaScript/wiki/ts‐function‐decorator), 
 
 
 </details> 
