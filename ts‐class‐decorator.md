@@ -164,10 +164,9 @@ loggingMath.add(3, 7);
 Декоратор класса
 
 <details> 
-<summary> Модицикация поведения класса </summary>
+<summary> Модификация поведения класса </summary>
 
 ```js
-
 interface IUser {
   users: number; 
   getUserDb(): number
