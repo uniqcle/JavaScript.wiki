@@ -1,7 +1,6 @@
-
-
-
-> class decorator Car
+<details>
+<summary> class decorator Car </summary>
+ 
 
 ```js
 class Car {
@@ -34,6 +33,8 @@ const flyingCar = new FlyingCar(myCar)
 flyingCar.drive(); 
 flyingCar.fly(); 
 ```
+
+</details>
 
 > class decorator Coffee
 
