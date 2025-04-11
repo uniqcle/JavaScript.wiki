@@ -46,3 +46,40 @@ console.log(userService.users); // 10
 userService.users = 101;
 console.log(userService.users); // Нельзя установить значение больше 100
 ```
+
+еще один вариант 
+
+```js
+function validate(min: number, max: number) {
+  return function (target: any, propertyKey: string) {
+    let value: number;
+
+    const getter = () => value;
+
+    const setter = (newValue: number) => {
+      if (newValue < min || newValue > max) {
+        throw new Error(
+          `Значение ${propertyKey} должно быть между ${min} и ${max}`
+        );
+      }
+      value = newValue;
+    };
+
+    Object.defineProperty(target, propertyKey, {
+      get: getter,
+      set: setter,
+      enumerable: true,
+      configurable: true,
+    });
+  };
+}
+
+class Product {
+  @validate(0, 100)
+  discount: number;
+}
+
+const p = new Product();
+p.discount = 50; // OK
+p.discount = 150; // Ошибка!
+```
