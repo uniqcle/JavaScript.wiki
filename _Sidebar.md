@@ -81,8 +81,14 @@
 - [```Декоратор функций```](https://github.com/uniqcle/JavaScript/wiki/ts‐function‐decorator)
 - [```Декоратор класса```](https://github.com/uniqcle/JavaScript/wiki/ts‐class‐decorator),  [```Декоратор методов```](https://github.com/uniqcle/JavaScript/wiki/ts‐method‐decorator), [```Декоратор свойства```](https://github.com/uniqcle/JavaScript/wiki/ts‐property‐decorator)
 
-
 </details> 
+
+<details>
+<summary> Порождающие паттерны</summary> 
+
+- [```Простая фабрика```](https://github.com/uniqcle/JavaScript/wiki/Simple‐Factory)
+
+</details>
 
 
 ## React
