@@ -87,6 +87,7 @@
 <summary> Порождающие паттерны</summary> 
 
 - [```Простая фабрика```](https://github.com/uniqcle/JavaScript/wiki/Simple‐Factory)
+- [```Фабричный метод```](https://github.com/uniqcle/JavaScript/wiki/Factory-Method)
 
 </details>
 
