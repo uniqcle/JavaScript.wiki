@@ -64,4 +64,45 @@ console.log(instance1)
 </details>
 
 
+<details>
+<summary> Singleton с использованием namespace (Logger) </summary> 
+
+```js
+namespace LoggerSingleton {
+  let instance: Logger; 
+
+  class Logger {
+    private logs: string[] = []; 
+
+    public log(message: string): void {
+      this.logs.push(message)
+      console.log(message)
+    }
+
+    public printLogCount(): void {
+      console.log(`Количество логов: ${this.logs.length}`)
+    }
+  }
+
+  export function getInstance(): Logger {
+    if (!instance) {
+      instance = new Logger(); 
+    }
+    return instance
+  }
+
+}
+
+
+const logger1 = LoggerSingleton.getInstance(); 
+logger1.log('Певрео сообщение')
+
+const logger2 = LoggerSingleton.getInstance(); 
+logger1.log('Второе сообщение')
+
+logger1.printLogCount(); //// Количество логов: 2
+```
+
+</details>
+
 
