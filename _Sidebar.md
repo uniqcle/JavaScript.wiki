@@ -88,6 +88,8 @@
 
 - [```Простая фабрика```](https://github.com/uniqcle/JavaScript/wiki/Simple‐Factory)
 - [```Фабричный метод```](https://github.com/uniqcle/JavaScript/wiki/Factory-Method)
+- [```Singleton```](https://github.com/uniqcle/JavaScript/wiki/ts‐Singleton)
+- [```Prototype```]()
 
 </details>
 
