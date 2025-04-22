@@ -90,6 +90,7 @@
 - [```Фабричный метод```](https://github.com/uniqcle/JavaScript/wiki/Factory-Method)
 - [```Singleton```](https://github.com/uniqcle/JavaScript/wiki/ts‐Singleton)
 - [```Prototype```](https://github.com/uniqcle/JavaScript/wiki/ts‐Prototype)
+- [```Builder```](https://github.com/uniqcle/JavaScript/wiki/ts‐Builder)
 
 </details>
 
