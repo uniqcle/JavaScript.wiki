@@ -129,3 +129,75 @@ console.log(pizza);
 ```
 
 </details>
+
+<details>
+<summary> IImageConversion </summary>
+
+```js
+enum ImageFormat {
+  Png = 'png', 
+  Jpeg = 'jpeg'
+}
+
+interface IResolution {
+  width: number, 
+  height: number
+}
+
+interface IImageConversion extends IResolution{
+  format: ImageFormat, 
+}
+
+class ImageBuilder {
+  private format: ImageFormat[] = [];
+  private resolution: IResolution[] = [];
+
+  addPng() {
+    if (this.format.includes(ImageFormat.Png)) {
+      return this;
+    }
+    this.format.push(ImageFormat.Png);
+    return this;
+  }
+
+  addJpeg() {
+    if (this.format.includes(ImageFormat.Jpeg)) {
+      return this;
+    }
+    this.format.push(ImageFormat.Jpeg);
+    return this;
+  }
+
+  addResolution(width: number, height: number) {
+    this.resolution.push({ width, height });
+    return this;
+  }
+
+  build(): IImageConversion[] {
+    const res: IImageConversion[] = []; 
+
+    for (const r of this.resolution) {
+      for (const f of this.format) {
+        res.push({
+          format: f, 
+          width: r.width, 
+          height: r.height
+        })
+      }
+    }
+
+    return res; 
+  }
+}
+
+
+console.log(new ImageBuilder()
+  .addPng()
+  .addJpeg()
+  .addResolution(100, 50)
+  .addResolution(200, 100)
+  .build()
+)
+```
+
+</details>
