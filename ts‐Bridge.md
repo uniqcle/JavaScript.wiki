@@ -138,3 +138,71 @@ mongoDb.query("{ name: 'Алиса' }");
 ```
 
 </details>
+
+
+<details>
+<summary> Работа с провайдерами </summary> 
+
+```js
+interface IProvider {
+  sendMessage(message: string): void; 
+  connect<T>(config: T): void; 
+  disconnect(): void; 
+}
+ 
+class TelegramProvider implements IProvider{
+  sendMessage(message: string): void {
+    console.log(message)
+  }
+
+  connect<T>(config: T): void {
+    console.log(config)
+  }
+
+  disconnect(): void {
+    console.log('Disconnected TG')
+  }
+}
+
+class WhatsupProvider implements IProvider {
+  sendMessage(message: string): void {
+    console.log(message);
+  }
+
+  connect<T>(config: T): void {
+    console.log(config);
+  }
+
+  disconnect(): void {
+    console.log("Disconnected Whatsup");
+  }
+}
+
+
+class NotificationSender {
+  constructor(private provider: IProvider) { }
+  
+  send() {
+    this.provider.connect('connect')
+    this.provider.sendMessage(`сообщение...`)
+    this.provider.disconnect(); 
+  }
+}
+
+class DelayedNotificationSender extends NotificationSender {
+
+  constructor(provider: IProvider) { 
+    super(provider)
+  }
+  
+  send(){}
+}
+
+const senderTg = new NotificationSender(new TelegramProvider())
+senderTg.send(); 
+
+const senderWtsUp = new NotificationSender(new WhatsupProvider())
+senderWtsUp.send(); 
+```
+
+</details>
