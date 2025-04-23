@@ -236,7 +236,7 @@ facade.runQuery("SELECT * FROM users;");
 // Отключение от базы данных...
 ```
 
-</details
+</details>
 
 
 <details>
