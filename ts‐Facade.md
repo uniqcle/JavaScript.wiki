@@ -1,6 +1,59 @@
 Паттерн Фасад (Facade) — это структурный паттерн проектирования, который предоставляет упрощённый интерфейс для работы со сложной системой. Он скрывает внутреннюю сложность и позволяет клиентам взаимодействовать с системой через простой API.
 
 ```js
+
+class Notify {
+  send(template: string, to: string) {
+    console.log(`Отправляю ${template} кому-то ${to}`)
+  }
+}
+
+class Log {
+  log(message: string) {
+    console.log(message)
+  }
+}
+
+class Template {
+  private template = [
+    { name: 'A', template: 'template A' }
+  ]; 
+
+  getByName(name: string) {
+    this.template.find(t => t.name === name)
+  }
+}
+
+class NotificationFacade {
+  private notify: Notify; 
+  private log: Log; 
+  private template: Template; 
+
+  constructor() {
+    this.notify = new Notify(); 
+    this.template = new Template(); 
+    this.log = new Log(); 
+  }
+
+  send(to: string, template: string) {
+    const data: any = this.template.getByName(template)
+    if (!data) {
+      this.log.log('Не найден шаблон')
+      return; 
+    }
+    this.notify.send(data.template, to)
+    this.log.log('Шаблон отправлен')
+  }
+}
+
+const notificationService = new NotificationFacade()
+notificationService.send('a@a.ru', 'A'); 
+```
+
+<details>
+<summary> Фасад для работы с домашним кинотеатром </summary> 
+
+```js
 // Сложные подсистемы
 class Amplifier {
     on(): void {
@@ -108,6 +161,9 @@ homeTheater.endMovie();
 // DVD-плеер выключен
 // Проектор выключен
 ```
+
+</details>
+
 
 <details>
 <summary> Фасад для работы с API </summary> 
