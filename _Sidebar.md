@@ -98,6 +98,7 @@
 <summary> Структурные паттерны</summary> 
 
 - [```Мост (Bridge)```](https://github.com/uniqcle/JavaScript/wiki/ts‐Bridge)
+- [```Фасад (Facade)```](https://github.com/uniqcle/JavaScript/wiki/ts‐Facade)
 
 </details>
 
