@@ -97,7 +97,7 @@
 <details>
 <summary> Структурные паттерны</summary> 
 
-- [```Мости (Bridge) ```](https://github.com/uniqcle/JavaScript/wiki/ts‐Bridge)
+- [```Мост (Bridge)```](https://github.com/uniqcle/JavaScript/wiki/ts‐Bridge)
 
 </details>
 
