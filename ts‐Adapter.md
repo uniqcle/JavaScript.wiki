@@ -116,3 +116,47 @@ mongoAdapter.disconnect();
 </details>
 
 
+<details>
+<summary> Конвертация API ответа </summary> 
+
+```js
+// Сторонний API
+interface ExternalApiResponse {
+  userId: string;
+  fullName: string;
+  contactEmail: string;
+}
+
+const externalApiData: ExternalApiResponse = {
+  userId: "123",
+  fullName: "Алиса Петрова",
+  contactEmail: "alice@example.com",
+};
+
+// Новый интерфейс
+interface User {
+  id: number;
+  name: string;
+  email: string;
+}
+
+// Адаптер
+class ApiResponseAdapter {
+  static adapt(data: ExternalApiResponse): User {
+    return {
+      id: parseInt(data.userId, 10),
+      name: data.fullName.split(" ")[0], // Берём только имя
+      email: data.contactEmail,
+    };
+  }
+}
+
+// Использование
+const user = ApiResponseAdapter.adapt(externalApiData);
+console.log(user);
+
+// Вывод:
+// { id: 123, name: "Алиса", email: "alice@example.com" }
+```
+
+</details>
