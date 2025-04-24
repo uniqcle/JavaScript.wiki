@@ -32,3 +32,87 @@ const user = UserAdapter.adapt(jsonData)
 
 console.log(user)
 ```
+
+<details>
+<summary> Работа с базой данных </summary> 
+
+Представим, что у вас есть два разных способа работы с базой данных (MySQL и MongoDB), и вы хотите создать единую обёртку для их использования.
+
+```js
+//MySQL реализация
+class MysqlDatabase {
+  connect(): void {
+    console.log("Подключение к MySQL...");
+  }
+
+  query(sql: string): void {
+    console.log(`Выполнение SQL запроса: ${sql}`);
+  }
+
+  disconnect(): void {
+    console.log("Отключение от MySQL...");
+  }
+}
+
+// MongoDB реализация:
+class MongoDatabase {
+  connect(): void {
+    console.log("Подключение к MongoDB...");
+  }
+
+  find(query: any): void {
+    console.log(`Поиск в MongoDB:`, query);
+  }
+
+  close(): void {
+    console.log("Закрытие соединения с MongoDB...");
+  }
+}
+
+// Адаптер для MongoDB:
+class MongoToMysqlAdapter implements MysqlDatabase {
+  private mongoDb = new MongoDatabase();
+
+  connect(): void {
+    this.mongoDb.connect();
+  }
+
+  query(sql: string): void {
+    const queryObject = parseSqlToMongoQuery(sql); // Предполагаем функцию перевода SQL в MongoDB запрос
+    this.mongoDb.find(queryObject);
+  }
+
+  disconnect(): void {
+    this.mongoDb.close();
+  }
+}
+
+function parseSqlToMongoQuery(sql: string): any {
+  return { sql }; // Упрощённая имитация перевода SQL в MongoDB запрос
+}
+
+// Использование:
+const mysqlDb = new MysqlDatabase();
+mysqlDb.connect();
+mysqlDb.query("SELECT * FROM users;");
+mysqlDb.disconnect();
+
+// Вывод:
+// Подключение к MySQL...
+// Выполнение SQL запроса: SELECT * FROM users;
+// Отключение от MySQL...
+
+const mongoAdapter = new MongoToMysqlAdapter();
+mongoAdapter.connect();
+mongoAdapter.query("SELECT * FROM users;");
+mongoAdapter.disconnect();
+
+// Вывод:
+// Подключение к MongoDB...
+// Поиск в MongoDB: { sql: "SELECT * FROM users;" }
+// Закрытие соединения с MongoDB...
+```
+
+</details>
+
+
