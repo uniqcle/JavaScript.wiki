@@ -160,3 +160,82 @@ console.log(user);
 ```
 
 </details>
+
+<details>
+<summary> Работа с Node.js модулями </summary> 
+
+Представим, что вы хотите использовать модуль fs из Node.js для работы с файлами, но хотите скрыть сложность его API.
+
+```js
+import * as fs from "fs";
+
+//Старый модуль
+fs.writeFileSync("file.txt", "Hello, world!");
+fs.readFile("file.txt", "utf8", (err, data) => {
+  if (err) throw err;
+  console.log(data);
+});
+
+// Новый интерфейс
+interface FileHandler {
+  writeFileSync(path: string, content: string): void;
+  readFileSync(path: string): string;
+}
+
+// Адаптер
+class FsAdapter implements FileHandler {
+  writeFileSync(path: string, content: string): void {
+    fs.writeFileSync(path, content);
+  }
+
+  readFileSync(path: string): string {
+    return fs.readFileSync(path, "utf8");
+  }
+}
+
+// Использование
+const fileHandler = new FsAdapter();
+fileHandler.writeFileSync("file.txt", "Hello, TypeScript!");
+const content = fileHandler.readFileSync("file.txt");
+
+console.log(content);
+
+// Вывод:
+// "Hello, TypeScript!"
+```
+
+</details>
+
+<details>
+<summary> Работа с API запросами </summary> 
+
+```js
+import axios from "axios";
+//Старый код
+async function fetchData(url: string) {
+  const response = await axios.get(url);
+  return response.data;
+}
+
+//Новый интерфейс
+interface ApiClient {
+  get<T>(url: string): Promise<T>;
+}
+
+//Адаптер
+class AxiosAdapter implements ApiClient {
+  async get<T>(url: string): Promise<T> {
+    const response = await axios.get(url);
+    return response.data as T;
+  }
+}
+
+// использование
+const apiClient = new AxiosAdapter();
+apiClient.get<User>("/api/user").then((user) => console.log(user.name));
+
+// Вывод:
+// "Алиса"
+```
+
+</details> 
