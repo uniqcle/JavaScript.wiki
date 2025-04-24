@@ -99,6 +99,7 @@
 
 - [```Мост (Bridge)```](https://github.com/uniqcle/JavaScript/wiki/ts‐Bridge)
 - [```Фасад (Facade)```](https://github.com/uniqcle/JavaScript/wiki/ts‐Facade)
+- [```Адаптер (Adapter)```](https://github.com/uniqcle/JavaScript/wiki/ts‐Adapter)
 
 </details>
 
