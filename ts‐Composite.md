@@ -124,3 +124,67 @@ console.log(`Общая стоимость: ${bigBox.getPrice()}`); // Выве�
 ```
 
 </details>
+
+<details>
+<summary> Еще одна реализация </summary> 
+
+```js
+abstract class DeliverItem {
+  
+  items: DeliverItem[] = [];
+
+  addItem(item: DeliverItem) {
+    this.items.push(item)
+  }
+
+  abstract getPrice(): number; 
+}
+
+class DeliveryShop extends DeliverItem {
+
+  constructor(public deliveryFee: number) {
+    super(); 
+
+  }
+
+  getPrice() {
+    return this.items.reduce((acc: number, item: DeliverItem) => acc += item.getPrice(), 0) + this.deliveryFee
+  }
+}
+
+
+class Package extends DeliverItem {
+  getPrice() {
+    return (
+      this.items.reduce(
+        (acc: number, item: DeliverItem) => (acc += item.getPrice()),
+        0
+      ) 
+    );
+  }
+}
+
+
+class Product extends DeliverItem {
+  constructor(public price: number) {
+    super()
+  }
+
+  getPrice() {
+    return this.price
+  }
+}
+
+const shop = new DeliveryShop(100)
+shop.addItem(new Product(1000))
+
+const pack1 = new Package()
+pack1.addItem(new Product(100))
+
+const pack2 = new Package();
+pack1.addItem(new Product(200));
+
+console.log(shop.getPrice())
+```
+
+</details>
