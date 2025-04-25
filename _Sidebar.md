@@ -101,6 +101,8 @@
 - [```Фасад (Facade)```](https://github.com/uniqcle/JavaScript/wiki/ts‐Facade)
 - [```Адаптер (Adapter)```](https://github.com/uniqcle/JavaScript/wiki/ts‐Adapter)
 - [```Прокси (Proxy)```](https://github.com/uniqcle/JavaScript/wiki/ts‐Proxy)
+- [```Composite```](https://github.com/uniqcle/JavaScript/wiki/ts‐Composite)
+
 </details>
 
 
