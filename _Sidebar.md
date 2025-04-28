@@ -102,6 +102,7 @@
 - [```Адаптер (Adapter)```](https://github.com/uniqcle/JavaScript/wiki/ts‐Adapter)
 - [```Прокси (Proxy)```](https://github.com/uniqcle/JavaScript/wiki/ts‐Proxy)
 - [```Composite```](https://github.com/uniqcle/JavaScript/wiki/ts‐Composite)
+- [```Цепочка вызовов (Chain of Commands)```](https://github.com/uniqcle/JavaScript/wiki/ts-Chain-of-Commands)
 
 </details>
 
