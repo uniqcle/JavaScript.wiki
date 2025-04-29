@@ -104,6 +104,7 @@
 - [```Composite```](https://github.com/uniqcle/JavaScript/wiki/ts‐Composite)
 - [```Цепочка вызовов (Chain of Commands)```](https://github.com/uniqcle/JavaScript/wiki/ts-Chain-of-Commands)
 - [```Медиатор (Mediator)```](https://github.com/uniqcle/JavaScript/wiki/ts‐Mediator)
+- [```Команда (Command)```](https://github.com/uniqcle/JavaScript/wiki/ts‐Command)
 
 </details>
 
