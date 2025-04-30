@@ -176,3 +176,168 @@ player.pause(); // Невозможно поставить на паузу - т�
 
 </details>
 
+
+<details>
+<summary> Заказ в интернет-магазине </summary> 
+
+```js
+// State interface
+interface OrderState {
+    cancel(): void;
+    verifyPayment(): void;
+    ship(): void;
+    deliver(): void;
+}
+
+// Concrete States
+class NewOrderState implements OrderState {
+    constructor(private order: Order) {}
+    
+    cancel() {
+        console.log("Заказ отменен");
+        this.order.setState(new CancelledOrderState(this.order));
+    }
+    
+    verifyPayment() {
+        console.log("Проверка платежа...");
+        // Логика проверки платежа
+        console.log("Платеж подтвержден");
+        this.order.setState(new PaidOrderState(this.order));
+    }
+    
+    ship() {
+        console.log("Невозможно отправить - платеж не подтвержден");
+    }
+    
+    deliver() {
+        console.log("Невозможно доставить - заказ не отправлен");
+    }
+}
+
+class PaidOrderState implements OrderState {
+    constructor(private order: Order) {}
+    
+    cancel() {
+        console.log("Заказ отменен, инициирован возврат средств");
+        this.order.setState(new CancelledOrderState(this.order));
+    }
+    
+    verifyPayment() {
+        console.log("Платеж уже подтвержден");
+    }
+    
+    ship() {
+        console.log("Заказ отправлен");
+        this.order.setState(new ShippedOrderState(this.order));
+    }
+    
+    deliver() {
+        console.log("Невозможно доставить - заказ не отправлен");
+    }
+}
+
+class ShippedOrderState implements OrderState {
+    constructor(private order: Order) {}
+    
+    cancel() {
+        console.log("Невозможно отменить - заказ уже отправлен");
+    }
+    
+    verifyPayment() {
+        console.log("Платеж уже подтвержден");
+    }
+    
+    ship() {
+        console.log("Заказ уже отправлен");
+    }
+    
+    deliver() {
+        console.log("Заказ доставлен");
+        this.order.setState(new DeliveredOrderState(this.order));
+    }
+}
+
+class DeliveredOrderState implements OrderState {
+    constructor(private order: Order) {}
+    
+    cancel() {
+        console.log("Невозможно отменить - заказ уже доставлен");
+    }
+    
+    verifyPayment() {
+        console.log("Платеж уже подтвержден");
+    }
+    
+    ship() {
+        console.log("Заказ уже отправлен");
+    }
+    
+    deliver() {
+        console.log("Заказ уже доставлен");
+    }
+}
+
+class CancelledOrderState implements OrderState {
+    constructor(private order: Order) {}
+    
+    cancel() {
+        console.log("Заказ уже отменен");
+    }
+    
+    verifyPayment() {
+        console.log("Невозможно проверить платеж - заказ отменен");
+    }
+    
+    ship() {
+        console.log("Невозможно отправить - заказ отменен");
+    }
+    
+    deliver() {
+        console.log("Невозможно доставить - заказ отменен");
+    }
+}
+
+// Context
+class Order {
+    private state: OrderState;
+    
+    constructor() {
+        this.state = new NewOrderState(this);
+    }
+    
+    setState(state: OrderState) {
+        this.state = state;
+    }
+    
+    cancel() {
+        this.state.cancel();
+    }
+    
+    verifyPayment() {
+        this.state.verifyPayment();
+    }
+    
+    ship() {
+        this.state.ship();
+    }
+    
+    deliver() {
+        this.state.deliver();
+    }
+}
+
+// Использование
+const order = new Order();
+
+order.verifyPayment(); // Проверка платежа... Платеж подтвержден
+order.ship();         // Заказ отправлен
+order.deliver();      // Заказ доставлен
+order.cancel();       // Невозможно отменить - заказ уже доставлен
+
+console.log("\nНовый заказ:");
+const newOrder = new Order();
+newOrder.cancel();    // Заказ отменен
+newOrder.ship();      // Невозможно отправить - заказ отменен
+```
+
+</details>
