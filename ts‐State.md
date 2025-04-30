@@ -82,3 +82,97 @@ item.publishDoc();
 item.deleteDoc(); 
 console.log(item.getState());
 ```
+
+<details>
+<summary> Базовый пример с плеером </summary> 
+
+```js
+interface PlayerState {
+  play(player: AudioPlayer): void;
+  pause(player: AudioPlayer): void;
+  stop(player: AudioPlayer): void;
+}
+
+class PlayingState implements PlayerState {
+  play(player: AudioPlayer) {
+    console.log("Уже возпроизводится");
+  }
+
+  pause(player: AudioPlayer) {
+    console.log("Пауза...");
+    player.setState(new PausedState());
+  }
+
+  stop(player: AudioPlayer) {
+    console.log("Остановка");
+    player.setState(new StoppedState());
+  }
+}
+
+class PausedState implements PlayerState {
+  play(player: AudioPlayer) {
+    console.log("Продолжаю проигрывать");
+    player.setState(new PlayingState());
+  }
+
+  pause(player: AudioPlayer) {
+    console.log("Уже на паузе");
+  }
+
+  stop(player: AudioPlayer) {
+    console.log("Переход с паузы на остановку");
+    player.setState(new StoppedState());
+  }
+}
+
+class StoppedState implements PlayerState {
+  play(player: AudioPlayer) {
+    console.log("Начало воспроизведения");
+    player.setState(new PlayingState());
+  }
+
+  pause(player: AudioPlayer) {
+    console.log("Невозможно поставить на паузу - трек остановлен");
+  }
+
+  stop(player: AudioPlayer) {
+    console.log("Уже остановлен");
+  }
+}
+
+class AudioPlayer {
+  private state: PlayerState;
+
+  constructor() {
+    this.state = new StoppedState();
+  }
+
+  setState(state: PlayerState) {
+    this.state = state;
+  }
+
+  play() {
+    this.state.play(this);
+  }
+
+  pause() {
+    this.state.pause(this);
+  }
+
+  stop() {
+    this.state.stop(this);
+  }
+}
+
+// Использование
+const player = new AudioPlayer();
+
+player.play(); // Начало воспроизведения
+player.pause(); // Пауза
+player.play(); // Продолжение воспроизведения
+player.stop(); // Остановка
+player.pause(); // Невозможно поставить на паузу - трек остановлен
+```
+
+</details>
+
