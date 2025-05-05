@@ -38,3 +38,57 @@ console.log(calculator.execute(1, 2));
 calculator.setStrategy(new MultiplyStrategy());
 console.log(calculator.execute(1, 2));
 ```
+
+<details>
+<summary> Работа с разными API </summary> 
+
+```js
+interface ApiService {
+  getData(url: string): Promise<any>;
+}
+
+// Конкретные стратегии
+
+class FetchApiService implements ApiService {
+  async getData(url: string): Promise<any> {
+    const response = await fetch(url);
+    return await response.json();
+  }
+}
+
+class AxiosApiService implements ApiService {
+  async getData(url: string): Promise<any> {
+    const response = await axios.get(url);
+    return response.data;
+  }
+}
+
+// Контекст
+
+class DataService {
+  private api!: ApiService;
+
+  setApi(api: ApiService) {
+    this.api = api;
+  }
+
+  async fetchData(url: string): Promise<any> {
+    return await this.api.getData(url);
+  }
+}
+
+// Использование
+
+const service = new DataService();
+
+// Используем Fetch API
+service.setApi(new FetchApiService());
+await service.fetchData("https://api.example.com/data");
+
+// Меняем на Axios
+service.setApi(new AxiosApiService());
+await service.fetchData("https://api.example.com/data");
+```
+
+</details> 
+
