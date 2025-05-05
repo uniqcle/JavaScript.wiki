@@ -102,10 +102,18 @@
 - [```Адаптер (Adapter)```](https://github.com/uniqcle/JavaScript/wiki/ts‐Adapter)
 - [```Прокси (Proxy)```](https://github.com/uniqcle/JavaScript/wiki/ts‐Proxy)
 - [```Composite```](https://github.com/uniqcle/JavaScript/wiki/ts‐Composite)
+
+</details>
+
+
+<details>
+<summary> Поведенческие паттерны</summary> 
+
 - [```Цепочка вызовов (Chain of Commands)```](https://github.com/uniqcle/JavaScript/wiki/ts-Chain-of-Commands)
 - [```Медиатор (Mediator)```](https://github.com/uniqcle/JavaScript/wiki/ts‐Mediator)
 - [```Команда (Command)```](https://github.com/uniqcle/JavaScript/wiki/ts‐Command)
 - [```Состояние(State)```](https://github.com/uniqcle/JavaScript/wiki/ts‐State)
+- [```Стратегия(Strategy)```](https://github.com/uniqcle/JavaScript/wiki/ts‐Strategy)
 
 </details>
 
