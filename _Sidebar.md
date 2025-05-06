@@ -114,7 +114,7 @@
 - [```Команда (Command)```](https://github.com/uniqcle/JavaScript/wiki/ts‐Command)
 - [```Состояние(State)```](https://github.com/uniqcle/JavaScript/wiki/ts‐State)
 - [```Стратегия(Strategy)```](https://github.com/uniqcle/JavaScript/wiki/ts‐Strategy)
-
+- [```Итератор(Iterator)```](https://github.com/uniqcle/JavaScript/wiki/ts‐Iterator)
 </details>
 
 
