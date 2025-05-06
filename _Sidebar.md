@@ -115,6 +115,7 @@
 - [```Состояние(State)```](https://github.com/uniqcle/JavaScript/wiki/ts‐State)
 - [```Стратегия(Strategy)```](https://github.com/uniqcle/JavaScript/wiki/ts‐Strategy)
 - [```Итератор(Iterator)```](https://github.com/uniqcle/JavaScript/wiki/ts‐Iterator)
+- [```Шаблонный метод(Template Method)```](https://github.com/uniqcle/JavaScript/wiki/ts‐template‐method)
 </details>
 
 
