@@ -167,3 +167,129 @@ service.placeOrder("123");
 
 </details> 
 
+
+<details>
+<summary> Система мониторинга акций </summary> 
+
+```js
+// Типы для примера
+interface StockPrice {
+    symbol: string;
+    price: number;
+    change: number;
+}
+
+// Субъект - биржа акций
+class StockExchange implements Subject {
+    private observers: Observer[] = [];
+    private stocks: Record<string, StockPrice> = {};
+
+    attach(observer: Observer): void {
+        if (!this.observers.includes(observer)) {
+            this.observers.push(observer);
+        }
+    }
+
+    detach(observer: Observer): void {
+        const index = this.observers.indexOf(observer);
+        if (index !== -1) {
+            this.observers.splice(index, 1);
+        }
+    }
+
+    notify(symbol?: string): void {
+        if (symbol) {
+            // Уведомляем только об изменении конкретной акции
+            const stock = this.stocks[symbol];
+            if (stock) {
+                for (const observer of this.observers) {
+                    if (observer instanceof StockTrader) {
+                        const trader = observer as StockTrader;
+                        if (trader.interestedSymbols.includes(symbol)) {
+                            observer.update(stock);
+                        }
+                    } else {
+                        observer.update(stock);
+                    }
+                }
+            }
+        } else {
+            // Уведомляем обо всех изменениях
+            for (const observer of this.observers) {
+                observer.update(this.stocks);
+            }
+        }
+    }
+
+    updateStockPrice(symbol: string, price: number): void {
+        const previousPrice = this.stocks[symbol]?.price || price;
+        const change = ((price - previousPrice) / previousPrice) * 100;
+
+        this.stocks[symbol] = {
+            symbol,
+            price,
+            change: parseFloat(change.toFixed(2))
+        };
+
+        console.log(`Акция ${symbol} изменилась: $${price} (${change > 0 ? '+' : ''}${change}%)`);
+        this.notify(symbol);
+    }
+}
+
+// Наблюдатель - трейдер
+class StockTrader implements Observer {
+    constructor(
+        public name: string,
+        public interestedSymbols: string[]
+    ) {}
+
+    update(data: StockPrice | Record<string, StockPrice>): void {
+        if ('symbol' in data) {
+            // Обновление одной акции
+            if (this.interestedSymbols.includes(data.symbol)) {
+                console.log(`[${this.name}] Получено обновление по ${data.symbol}: $${data.price} (${data.change}%)`);
+                this.makeDecision(data);
+            }
+        } else {
+            // Обновление всех акций (можно фильтровать по интересующим)
+            for (const symbol of this.interestedSymbols) {
+                if (data[symbol]) {
+                    console.log(`[${this.name}] Обновление по ${symbol}: $${data[symbol].price}`);
+                }
+            }
+        }
+    }
+
+    private makeDecision(stock: StockPrice): void {
+        if (stock.change > 5) {
+            console.log(`[${this.name}] Решаю продать ${stock.symbol} (сильный рост)`);
+        } else if (stock.change < -3) {
+            console.log(`[${this.name}] Решаю купить ${stock.symbol} (проседание цены)`);
+        }
+    }
+}
+
+// Использование
+const exchange = new StockExchange();
+
+// Создаем трейдеров с разными интересами
+const dayTrader = new StockTrader("Дневной трейдер", ["AAPL", "GOOGL"]);
+const swingTrader = new StockTrader("Свинг трейдер", ["TSLA", "AMZN"]);
+const longTermInvestor = new StockTrader("Инвестор", ["AAPL", "TSLA", "MSFT"]);
+
+// Подписываем трейдеров
+exchange.attach(dayTrader);
+exchange.attach(swingTrader);
+exchange.attach(longTermInvestor);
+
+// Имитируем изменения цен
+exchange.updateStockPrice("AAPL", 150.25); // Уведомятся dayTrader и longTermInvestor
+exchange.updateStockPrice("TSLA", 650.80); // Уведомятся swingTrader и longTermInvestor
+exchange.updateStockPrice("GOOGL", 2800.50); // Уведомится только dayTrader
+exchange.updateStockPrice("MSFT", 250.75); // Уведомится только longTermInvestor
+exchange.updateStockPrice("AMZN", 3200.00); // Уведомится только swingTrader
+```
+
+</details>
+
+
