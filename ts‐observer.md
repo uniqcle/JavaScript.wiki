@@ -127,3 +127,43 @@ chat.addMessage("Как дела?");
 </details> 
 
 
+<details>
+<summary> EventEmitter в Node.js </summary> 
+
+В Node.js часто используют ```EventEmitter``` — он работает по принципу Observer.
+
+```js
+import { EventEmitter } from 'events';
+
+class OrderService extends EventEmitter {
+  placeOrder(orderId: string) {
+    console.log(`Заказ ${orderId} оформлен`);
+    this.emit('orderPlaced', orderId);
+  }
+}
+
+const service = new OrderService();
+
+// Подписываемся
+service.on('orderPlaced', (id: string) => {
+  console.log(`[EmailService] Отправляем подтверждение по email для заказа ${id}`);
+});
+
+service.on('orderPlaced', (id: string) => {
+  console.log(`[SMSService] Отправляем SMS для заказа ${id}`);
+});
+
+service.placeOrder("123");
+// Заказ 123 оформлен
+// [EmailService] Отправляем подтверждение по email для заказа 123
+// [SMSService] Отправляем SMS для заказа 123
+```
+
+```EventEmitter``` — это реализация Observer в Node.js.
+
+Метод ```emit()``` — уведомляет всех подписчиков.
+
+Подписка происходит через ```on()```.
+
+</details> 
+
