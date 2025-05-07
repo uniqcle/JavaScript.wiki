@@ -61,3 +61,68 @@ subject.setState(20);
 console.log(subject.getState());
 ```
 
+<details>
+<summary> Chat </summary> 
+
+```js
+interface IUser {
+  update(chat: IChat): void;
+}
+
+interface IChat {
+  attach(user: IUser): void;
+  detach(user: IUser): void;
+  notify(): void;
+  getLastMessage(): string;
+}
+
+class User implements IUser {
+  constructor(private name: string) {}
+
+  update(chat: IChat): void {
+    console.log(`${this.name}: Новое сообщение ${chat.getLastMessage()}`);
+  }
+}
+
+class Chat implements IChat {
+  private users: IUser[] = [];
+  private messages: string[] = [];
+
+  addMessage(message: string) {
+    this.messages.push(message);
+    this.notify();
+  }
+
+  getLastMessage(): string {
+    return this.messages[this.messages.length - 1];
+  }
+
+  attach(user: IUser): void {
+    this.users.push(user);
+  }
+
+  detach(user: IUser): void {
+    this.users = this.users.filter((u) => u !== user);
+  }
+
+  notify(): void {
+    this.users.forEach((u) => u.update(this));
+  }
+}
+
+const chat = new Chat();
+const alice = new User("Alice");
+const bob = new User("Bob");
+
+chat.attach(alice);
+chat.attach(bob);
+
+chat.addMessage("Привет, все!");
+
+chat.detach(bob);
+chat.addMessage("Как дела?");
+```
+
+</details> 
+
+
