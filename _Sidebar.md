@@ -116,6 +116,8 @@
 - [```Стратегия(Strategy)```](https://github.com/uniqcle/JavaScript/wiki/ts‐Strategy)
 - [```Итератор(Iterator)```](https://github.com/uniqcle/JavaScript/wiki/ts‐Iterator)
 - [```Шаблонный метод(Template Method)```](https://github.com/uniqcle/JavaScript/wiki/ts‐template‐method)
+- [```Наблюдатель(Observer)```](https://github.com/uniqcle/JavaScript/wiki/ts‐observer)
+
 </details>
 
 
