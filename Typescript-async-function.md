@@ -65,3 +65,47 @@ async function getJSON<T>(url: string): Promise<GetJsonResult<T>> {
  
 })()
 ```
+
+еще пример 
+
+```js
+type User = { id: number; name: string };
+
+// Твой код — он правильный!
+type ApiResponse2<T> = {
+  success: boolean;
+  data?: T;
+  error?: string;
+};
+
+async function fetchData<T>(url: string): Promise<ApiResponse2<T>> {
+  try {
+    const response = await fetch(url);
+    if (!response.ok) {
+      return { success: false, error: 'Error http:...' };
+    }
+    const data: T = await response.json();
+    return { success: true, data };
+  } catch (e) {
+    return {
+      success: false,
+      error: e instanceof Error ? e.message : 'Неизвестная ошибка'
+    };
+  }
+}
+
+// Использование — ОБЯЗАТЕЛЬНО в async-контексте:
+async function main() {
+  const result = await fetchData<User>("/api/user/1");
+
+  if (result.success) {
+    // TypeScript знает: result.data — это User | undefined
+    // Поэтому безопаснее использовать ?. или проверку
+    console.log(result.data?.name); // ✅
+  } else {
+    console.log(result.error);
+  }
+}
+
+main(); // запускаем
+```
