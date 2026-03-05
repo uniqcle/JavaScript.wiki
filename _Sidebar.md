@@ -1,6 +1,14 @@
 ## JavaScript
 
 <details> 
+<summary> Arrays </summary> 
+
+ - Изменяющие оригинальный массив (Mutating)
+   - ```push(...items)```, ```pop()```, ```unshift(...items)```, ```shift()```, ```splice(start, deleteCount, ...items)```, ```sort([compareFunction])```
+
+</details> 
+
+<details> 
 <summary> Basics </summary> 
 
   - [vars](https://github.com/uniqcle/JavaScript/wiki/Variables), [```[]```](https://github.com/uniqcle/JavaScript/wiki/Arrays), [functions](https://github.com/uniqcle/JavaScript/wiki/Functions)
