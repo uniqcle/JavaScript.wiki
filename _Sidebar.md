@@ -14,7 +14,7 @@
 
 
 <details open> 
-<summary> Массивы ```[]```</summary> 
+<summary> Массивы []</summary> 
 
  - Изменяющие оригинальный массив: ```push(...items)```, ```pop()```, ```unshift(...items)```, ```shift()```, ```splice(start, deleteCount, ...items)```, ```sort([compareFunction])```
  -  Не изменяющие массив: ```concat(...arrays/values)```, ```slice(start, end)```, ```join(separator)```, ```toString()```, ```toLocaleString()```, ```at(index)```
