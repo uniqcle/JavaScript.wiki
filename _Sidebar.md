@@ -3,7 +3,7 @@
 <details> 
 <summary> Arrays </summary> 
 
- - Изменяющие оригинальный массив (Mutating)
+ - Изменяющие оригинальный массив
    - ```push(...items)```, ```pop()```, ```unshift(...items)```, ```shift()```, ```splice(start, deleteCount, ...items)```, ```sort([compareFunction])```
 
 </details> 
