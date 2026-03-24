@@ -1,15 +1,7 @@
 ## JavaScript
 
-<details> 
-<summary> Arrays </summary> 
-
- - Изменяющие оригинальный массив: ```push(...items)```, ```pop()```, ```unshift(...items)```, ```shift()```, ```splice(start, deleteCount, ...items)```, ```sort([compareFunction])```
- -  Не изменяющие массив: ```concat(...arrays/values)```, ```slice(start, end)```, ```join(separator)```, ```toString()```, ```toLocaleString()```, ```at(index)```
-
-</details> 
-
 <details open> 
-<summary> Basics </summary> 
+<summary> База </summary> 
 
   - [vars](https://github.com/uniqcle/JavaScript/wiki/Variables), [```[]```](https://github.com/uniqcle/JavaScript/wiki/Arrays), [functions](https://github.com/uniqcle/JavaScript/wiki/Functions)
   - [```if...else```](https://github.com/uniqcle/JavaScript/wiki/if...else,-switch()#if), [```switch```](https://github.com/uniqcle/JavaScript/wiki/if...else,-switch()#switch)
@@ -18,9 +10,16 @@
   - BOM [```Window```](https://github.com/uniqcle/JavaScript/wiki/Window-Object), [```Document```](https://github.com/uniqcle/JavaScript/wiki/Document-Object), [```History```](https://github.com/uniqcle/JavaScript/wiki/History-Object),
 [```Location```](https://github.com/uniqcle/JavaScript/wiki/Location-Object), [```Navigator```](https://github.com/uniqcle/JavaScript/wiki/Navigator-Object), [```Screen```](https://github.com/uniqcle/JavaScript/wiki/Screen-Object), [```localStorage```](https://github.com/uniqcle/JavaScript/wiki/Local-Storage)
 
-
-
 </details>
+
+
+<details> 
+<summary> Массивы []</summary> 
+
+ - Изменяющие оригинальный массив: ```push(...items)```, ```pop()```, ```unshift(...items)```, ```shift()```, ```splice(start, deleteCount, ...items)```, ```sort([compareFunction])```
+ -  Не изменяющие массив: ```concat(...arrays/values)```, ```slice(start, end)```, ```join(separator)```, ```toString()```, ```toLocaleString()```, ```at(index)```
+
+</details> 
  
 
 <details open> 
