@@ -19,6 +19,9 @@
  - Изменяющие оригинальный массив: ```push(...items)```, ```pop()```, ```unshift(...items)```, ```shift()```, ```splice(start, deleteCount, ...items)```, ```sort([compareFunction])```
  -  Не изменяющие массив: ```concat(...arrays/values)```, ```slice(start, end)```, ```join(separator)```, ```toString()```, ```toLocaleString()```, ```at(index)```
  - Поиск и проверка условий: ```indexOf(searchElement, fromIndex)```, ```lastIndexOf(searchElement, fromIndex)```, ```includes(searchElement, fromIndex)```, ```find(callback)```, ```findIndex(callback)```, ```findLast(callback)```, ```findLastIndex(callback)```, ```some(callback)```, ```every(callback)```
+  - Трансформация и итерация: ```forEach(callback)```, ```map(callback)```, ```filter(callback)```, ```reduce(callback, initialValue)```, ```reduceRight(callback, initialValue)```, ```flat(depth)```, ```flatMap(callback)```
+ - Итераторы: ```keys()```, ```values()```, ```entries()```
+ - Новые неизменяемые методы: ```toSorted(compareFunction)```, ```toReversed()```, ```toSpliced(start, deleteCount, ...items)```, ```with(index, value)```
 
 </details> 
  
