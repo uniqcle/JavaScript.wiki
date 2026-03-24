@@ -8,7 +8,7 @@
 
 </details> 
 
-<details> 
+<details open> 
 <summary> Basics </summary> 
 
   - [vars](https://github.com/uniqcle/JavaScript/wiki/Variables), [```[]```](https://github.com/uniqcle/JavaScript/wiki/Arrays), [functions](https://github.com/uniqcle/JavaScript/wiki/Functions)
@@ -23,7 +23,7 @@
 </details>
  
 
-<details> 
+<details open> 
 <summary> Object Oriented JS, async JS </summary> 
 
   - [```{}```](https://github.com/uniqcle/JavaScript/wiki/Object), [```this```](https://github.com/uniqcle/JavaScript/wiki/Keyword-this-in-Object), [```prototype```](https://github.com/uniqcle/JavaScript/wiki/Prototypes)
@@ -37,7 +37,7 @@
 </details>
  
 
-<details> 
+<details open> 
 <summary> API DOM </summary> 
 
   - [Position Elements](https://github.com/uniqcle/JavaScript/wiki/position)
